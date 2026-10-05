@@ -67,30 +67,75 @@ This epic allows users to find public Wi-Fi hotspots based on their location and
 
 This epic covers creating and accessing a ConnectNYC account for features that require authentication, such as submitting reviews, ratings, reports and discussion posts.
 
+#### User Stories
+
+- As a visitor, I want to create an account, so that I can contribute ratings and reviews to ConnectNYC.
+- As a registered contributor, I want to log in, so that I can access contribution features under my own identity.
+- As a registered contributor, I want to log out, so that my account is protected when I finish using the site.
+- As a visitor, I want to browse hotspots and read reviews without an account, so that I am only asked to sign in when I want to contribute.
+- As an administrator, I want my account to have elevated permissions, so that I can manage official hotspot data and moderate content.
+
 ### E03 (Rate & Review Hotspots) - User
 
 This epic allows users to rate and review Wi-Fi hotspots based on factors such as reliability, accessibility, availability and overall usefulness.
+
+#### User Stories
+
+- As a registered contributor, I want to submit a rating and written review for a hotspot, so that I can share my first-hand Wi-Fi experience with others.
+- As a visitor, I want to see a hotspot's average rating, so that I can quickly judge the Wi-Fi quality before going there.
+- As a registered contributor, I want to edit my own rating or review, so that I can correct mistakes or update my experience.
+- As a registered contributor, I want to delete my own rating or review, so that I can remove content I no longer want to share.
+- As a visitor, I want to mark helpful reviews with an upvote, so that the most useful community feedback is easier to identify. (MLP)
 
 ### E04 (Maintain Official Hotspot Data) - Administrator
 
 This epic allows administrators to maintain accurate official hotspot information, including hotspot locations, providers, types and other relevant details.
 
+#### User Stories
+
+- As an administrator, I want to import official NYC Open Data hotspot records and view what is stored, so that the site has a complete catalog of public Wi-Fi hotspots.
+- As an administrator, I want to update or remove hotspot records, so that visitors only see accurate, current hotspots.
+- As a visitor, I want official hotspot data labeled separately from community content, so that I know which information comes from NYC and which comes from users.
+
 ### E05 (Moderate Community Content) - Administrator
 
 This epic allows administrators to review and moderate user-generated content, including reviews, ratings, reports and discussion posts. Moderation helps keep the platform accurate, respectful and useful.
+
+#### User Stories
+
+- As an administrator, I want to review ratings, reviews and flagged content, so that I can find content that may violate community guidelines.
+- As an administrator, I want to remove content that violates guidelines, so that the community stays useful and appropriate.
+- As a registered contributor, I want to flag inappropriate or misleading content, so that administrators can review it.
 
 ### E06 (Report Availability & Assess Reliability) - User & Administrator
 
 This epic allows users to report whether hotspots are available and reliable. These reports help other users make informed decisions and help administrators identify inaccurate or outdated hotspot information.
 
+#### User Stories
+
+- As a registered contributor, I want to report a hotspot as Working or Unavailable, so that others know its current status.
+- As a visitor, I want to see a hotspot's reliability score and how recent the reports are, so that I can judge whether it is likely to work.
+- As a visitor, I want to sort hotspots by rating or reliability, so that I can find the best options first.
+
 ### E07 (Follow Hotspots & Receive Updates) - User
 
 This is a planned later feature. It would allow users to follow specific hotspots and receive updates or notifications about changes in availability, reliability or other hotspot information. It is not included in the current context diagram or current MVP scope.
+
+#### User Stories
+
+- As a registered contributor, I want to follow and unfollow hotspots, so that I can keep track of the ones I regularly use.
+- As a registered contributor, I want to see a list of the hotspots I follow, so that I can quickly check on them.
+- As a registered contributor, I want to be notified about new reports or reviews on hotspots I follow, so that I stay informed.
 
 ### E08 (Discussion Forum & Community Interaction) - User & Administrator
 
 This epic provides a public discussion forum where users can discuss hotspot reliability, accessibility, availability, crowding and other community concerns. Users may contribute posts, comments and replies, while administrators may moderate inappropriate or inaccurate content. Direct messaging between users is outside the current scope and may be considered as a later feature.
 
+#### User Stories
+
+- As a user, I want to read and create discussion posts, so that I can share and learn about Wi-Fi connectivity experiences in NYC.
+- As a registered contributor, I want to comment on posts and reply to other users, so that I can take part in the conversation.
+- As a registered contributor, I want to upvote helpful contributions and report inappropriate ones, so that the forum stays useful and safe.
 
 ### Relationship to the original team sketch
 
