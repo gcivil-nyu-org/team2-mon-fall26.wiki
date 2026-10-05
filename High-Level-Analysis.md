@@ -8,8 +8,6 @@ Connect NYC helps people find public Wi-Fi in New York City and use community fe
 
 ## Sprint Goal
 
-[Sprint Goal card — #13](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/issues/gh/gcivil-nyu-org/team2-mon-fall26/13) · [GitHub record](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/13)
-
 Collaborate as a team to review project documents and produce agreed-upon project requirements in the form of user stories.
 
 For this requirements sprint, identify the main personas and epics, show their relationships in a context diagram, and create user stories for each epics.
