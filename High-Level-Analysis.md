@@ -20,18 +20,27 @@ The diagram shows three main relationships: users access product features, admin
 
 <img width="590" height="721" alt="Screenshot 2026-10-05 at 3 16 44 PM" src="https://github.com/user-attachments/assets/74eda9d0-0561-4cd5-a939-d20341d7f36e" />
 
+## User Personas
 
+### Students
 
-## Main User Personas
+Students need dependable public Wi-Fi for studying, completing assignments, attending online classes, and accessing educational resources. They may search for hotspots near their homes, campuses, libraries, or other study locations. They benefit from seeing hotspot reliability, availability, and information about whether a location is suitable for studying.
 
-| Persona | Need / goal | Related epics |
-| --- | --- | --- |
-| Student | Find accessible public Wi-Fi for study and coursework. | E01; E03; E08; planned E06/E07 |
-| Remote worker | Compare hotspots and community experiences before choosing a place to work. | E01; E03; E08; planned E06/E07 |
-| Job seeker | Locate public internet access for job searches and applications. | E01; E08; planned E06 |
-| Tourist / visitor | Find Wi-Fi around an unfamiliar location or landmark. | E01; E03; E08 |
-| Resident without reliable internet | Locate useful public connectivity and revisit frequently used hotspots. | E01; E08; planned E06/E07 |
-| Community administrator | Maintain official records and moderate inappropriate community content. | E04; E05; E08 |
+### Remote Workers
+
+Remote workers need reliable public Wi-Fi when they are working outside their homes or do not have dependable internet access. They may search for hotspots based on location, reliability, accessibility, and other characteristics that affect their ability to work.
+
+### Job Seekers
+
+Job seekers may use ConnectNYC to find reliable internet access for completing online applications, communicating with employers, attending virtual interviews, and preparing employment materials. They need current information so they do not travel to a hotspot that is unavailable or unreliable.
+
+### Tourists and Visitors
+
+Tourists and visitors need convenient public Wi-Fi for navigation, communication, accessing travel information, and using online services while exploring New York City. They may search for hotspots by neighborhood, borough, or nearby location and may need to view hotspot information without creating an account.
+
+### Community Administrators
+
+Community administrators are responsible for maintaining official hotspot information and monitoring community-generated content. They may review hotspot data, moderate inappropriate or inaccurate reviews and discussion posts, and analyze community reports to identify areas with unreliable or limited public Wi-Fi access.
 
 Personas describe users' needs. The diagram groups visitors and registered contributors as **User** for clarity. Their **permission roles** remain distinct: a visitor can search and read hotspot information, reviews and public discussions without signing in; a registered contributor can submit and manage their own contributions and participate in forum discussions; an administrator maintains data and moderates reviews and forum content. Students, tourists and other personas do not require different account types. NYC Open Data is an external data source, not a user persona.
 
@@ -90,28 +99,6 @@ Assign speakers and review the story set together before the demo. The sprint is
 - [ZenHub workspace](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
 
 The original team sketch is preserved above. The diagram represents the current project scope and corresponds to the main ConnectNYC epics documented below. Following hotspots and receiving notifications is planned as a later feature and is therefore not shown in the current diagram.
-
-## User Personas
-
-### Students
-
-Students need dependable public Wi-Fi for studying, completing assignments, attending online classes, and accessing educational resources. They may search for hotspots near their homes, campuses, libraries, or other study locations. They benefit from seeing hotspot reliability, availability, and information about whether a location is suitable for studying.
-
-### Remote Workers
-
-Remote workers need reliable public Wi-Fi when they are working outside their homes or do not have dependable internet access. They may search for hotspots based on location, reliability, accessibility, and other characteristics that affect their ability to work.
-
-### Job Seekers
-
-Job seekers may use ConnectNYC to find reliable internet access for completing online applications, communicating with employers, attending virtual interviews, and preparing employment materials. They need current information so they do not travel to a hotspot that is unavailable or unreliable.
-
-### Tourists and Visitors
-
-Tourists and visitors need convenient public Wi-Fi for navigation, communication, accessing travel information, and using online services while exploring New York City. They may search for hotspots by neighborhood, borough, or nearby location and may need to view hotspot information without creating an account.
-
-### Community Administrators
-
-Community administrators are responsible for maintaining official hotspot information and monitoring community-generated content. They may review hotspot data, moderate inappropriate or inaccurate reviews and discussion posts, and analyze community reports to identify areas with unreliable or limited public Wi-Fi access.
 
 ## Epics
 
