@@ -46,3 +46,31 @@ This epic allows users to find public Wi-Fi hotspots based on their location and
 - As a user, I want to filter hotspots by borough or neighborhood, so that I can narrow my search.
 - As a user, I want to filter hotspots by provider, so that I can choose a preferred provider.
 - As a user, I want to filter hotspots by hotspot type, so that I can find a location appropriate for my needs.
+
+### E02 (Account Registration & Access) - User
+
+This epic covers creating and accessing a ConnectNYC account for features that require authentication, such as submitting reviews, ratings, reports and discussion posts.
+
+### E03 (Rate & Review Hotspots) - User
+
+This epic allows users to rate and review Wi-Fi hotspots based on factors such as reliability, accessibility, availability and overall usefulness.
+
+### E04 (Maintain Official Hotspot Data) - Administrator
+
+This epic allows administrators to maintain accurate official hotspot information, including hotspot locations, providers, types and other relevant details.
+
+### E05 (Moderate Community Content) - Administrator
+
+This epic allows administrators to review and moderate user-generated content, including reviews, ratings, reports and discussion posts. Moderation helps keep the platform accurate, respectful and useful.
+
+### E06 (Report Availability & Assess Reliability) - User & Administrator
+
+This epic allows users to report whether hotspots are available and reliable. These reports help other users make informed decisions and help administrators identify inaccurate or outdated hotspot information.
+
+### E07 (Follow Hotspots & Receive Updates) - User
+
+This is a planned later feature. It would allow users to follow specific hotspots and receive updates or notifications about changes in availability, reliability or other hotspot information. It is not included in the current context diagram or current MVP scope.
+
+### E08 (Discussion Forum & Community Interaction) - User & Administrator
+
+This epic provides a public discussion forum where users can discuss hotspot reliability, accessibility, availability, crowding and other community concerns. Users may contribute posts, comments and replies, while administrators may moderate inappropriate or inaccurate content. Direct messaging between users is outside the current scope and may be considered as a later feature.
