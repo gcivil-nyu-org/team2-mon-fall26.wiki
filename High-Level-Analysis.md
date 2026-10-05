@@ -1,6 +1,6 @@
 # Connect NYC — High-Level Context Analysis
 
-Connect NYC helps people find public Wi-Fi in New York City and use community feedback to decide which hotspot to try. It combines official hotspot records with separately identified user ratings, reviews and, in planned enhancements, availability reports.
+Connect NYC helps people find public Wi-Fi in New York City and use community feedback to decide which hotspot to try. It combines official hotspot records with separately identified user ratings, reviews, public community discussions and, in planned enhancements, availability reports.
 
 **Status:** Requirements draft for team review · **Updated:** October 5, 2026. Publication of this page does not mean team approval or completed implementation.
 
@@ -16,7 +16,7 @@ For this requirements sprint, identify the main personas and epics, show their r
 
 ## High-Level Context Diagram
 
-Arrows show which roles use each capability, or which external source supplies data. This is a requirements context diagram, not a technical architecture or screen navigation diagram. E01–E05 are MVP capabilities; the “Planned MLP” labels identify future enhancements.
+Arrows show which roles use each capability, or which external source supplies data. This is a requirements context diagram, not a technical architecture or screen navigation diagram. E01–E05 and E08 are MVP capabilities; the “Planned MLP” labels identify future enhancements.
 
 
 ```mermaid
@@ -36,16 +36,20 @@ flowchart LR
         E05["E05 · Moderate Community Content"]
         E06["E06 · Report Availability & Assess Reliability<br/>Planned MLP"]
         E07["E07 · Follow Hotspots & Receive Updates<br/>Planned MLP"]
+        E08["E08 · Discussion Forum & Community Interaction"]
     end
 
     V --> E01
     V --> E02
+    V -->|Read discussions| E08
     C --> E01
     C --> E03
     C --> E06
     C --> E07
+    C -->|Participate| E08
     A --> E04
     A --> E05
+    A -->|Moderate discussions| E08
     D -->|Official hotspot records| E04
 
     classDef default fill:white,stroke:black,color:black;
@@ -57,18 +61,18 @@ flowchart LR
 
 | Persona | Need / goal | Related epics |
 | --- | --- | --- |
-| Student | Find accessible public Wi-Fi for study and coursework. | E01; E03; planned E06/E07 |
-| Remote worker | Compare hotspots and community experiences before choosing a place to work. | E01; E03; planned E06/E07 |
-| Job seeker | Locate public internet access for job searches and applications. | E01; planned E06 |
-| Tourist / visitor | Find Wi-Fi around an unfamiliar location or landmark. | E01; E03 |
-| Resident without reliable internet | Locate useful public connectivity and revisit frequently used hotspots. | E01; planned E06/E07 |
-| Community administrator | Maintain official records and moderate inappropriate community content. | E04; E05 |
+| Student | Find accessible public Wi-Fi for study and coursework. | E01; E03; E08; planned E06/E07 |
+| Remote worker | Compare hotspots and community experiences before choosing a place to work. | E01; E03; E08; planned E06/E07 |
+| Job seeker | Locate public internet access for job searches and applications. | E01; E08; planned E06 |
+| Tourist / visitor | Find Wi-Fi around an unfamiliar location or landmark. | E01; E03; E08 |
+| Resident without reliable internet | Locate useful public connectivity and revisit frequently used hotspots. | E01; E08; planned E06/E07 |
+| Community administrator | Maintain official records and moderate inappropriate community content. | E04; E05; E08 |
 
-Personas describe users' needs. The diagram uses three **permission roles**: a visitor can search and read without signing in; a registered contributor can submit and manage their own contributions; an administrator maintains data and moderates content. Students, tourists and other personas do not require different account types. NYC Open Data is an external data source, not a user persona.
+Personas describe users' needs. The diagram uses three **permission roles**: a visitor can search and read hotspot information, reviews and public discussions without signing in; a registered contributor can submit and manage their own contributions and participate in forum discussions; an administrator maintains data and moderates reviews and forum content. Students, tourists and other personas do not require different account types. NYC Open Data is an external data source, not a user persona.
 
 ## Epics and ZenHub Traceability
 
-Each row maps one diagram node to one native ZenHub Epic backed by a GitHub issue. Open the workspace to demonstrate the Epic cards; the links below also provide their readable GitHub records.
+Each row maps one diagram node to its corresponding Epic requirement and GitHub issue. Open the ZenHub workspace to demonstrate the Epic cards; the links below provide their readable GitHub records.
 
 | ID | Epic / card | Scope | Intended outcome |
 | --- | --- | --- | --- |
@@ -79,8 +83,9 @@ Each row maps one diagram node to one native ZenHub Epic backed by a GitHub issu
 | E05 | [Moderate Community Content — #5](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/5) | MVP support | Allow administrators to review and moderate inappropriate community content. |
 | E06 | [Report Availability & Assess Reliability — #6](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/6) | Planned MLP | Submit Working/Unavailable reports and interpret recent activity and community-derived reliability. |
 | E07 | [Follow Hotspots & Receive Updates — #7](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/7) | Planned MLP | Follow frequently used hotspots, access a personal list and receive relevant updates. |
+| E08 | [Discussion Forum & Community Interaction — #14](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/14) | MVP | Read public discussions; registered users create posts, comments and replies, upvote helpful contributions and report content; administrators moderate forum content. Private messaging is outside scope. |
 
-MVP means the essential usable product. MLP enhancements make it more useful and appealing after the core experience works; they are not all commitments for this sprint. Accessibility/seating tags, reliability sorting and helpful votes remain MLP enhancements to refine with their related epics. AI/MCP and advanced analytics remain future scope.
+MVP means the essential usable product. MLP enhancements make it more useful and appealing after the core experience works; they are not all commitments for this sprint. Accessibility/seating tags, reliability sorting and helpful votes on hotspot reviews remain MLP enhancements to refine with their related epics. AI/MCP and advanced analytics remain future scope.
 
 ### Relationship to the original team sketch
 
@@ -88,6 +93,7 @@ MVP means the essential usable product. MLP enhancements make it more useful and
 - Account registration maps to E02; ratings/reviews map to E03.
 - Data import and administrator data management are combined into E04; moderation maps to E05.
 - Availability reporting maps to planned E06. E07 captures the PRD's planned follow/notification capability.
+- E08 maps to the public discussion forum and community interaction capability documented on Home. It complements hotspot-specific ratings/reviews in E03 and uses the moderation capability in E05; private messaging is outside scope.
 - The [original sketch remains on Home](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Home) for comparison. The team should confirm this consolidation during review.
 
 ## One Epic for Detailed User Stories
@@ -98,7 +104,7 @@ MVP means the essential usable product. MLP enhancements make it more useful and
 
 ## Decisions to Confirm Together
 
-- Confirm the personas, seven-epic grouping and MVP/MLP boundary.
+- Confirm the personas, eight-epic grouping and MVP/MLP boundary.
 - Confirm the official dataset fields, including how neighborhood filtering is supported.
 - Confirm E01's first development scope. Nearby-distance/list search shown in UX concepts is a proposed extension until the team includes it in an agreed story.
 - Define reliability calculation, report freshness, tag provenance and notification delivery before implementing their MLP features. A listed hotspot or old positive report must not be presented as a guarantee of current availability.
