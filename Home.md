@@ -35,7 +35,7 @@ Community administrators are responsible for maintaining official hotspot inform
 
 ## Epics
 
-### E01 — Finding a Wi-Fi Hotspot — User
+### E01 (Finding a Wi-Fi Hotspot) - User
 
 This epic allows users to find public Wi-Fi hotspots based on their location and preferred search criteria. It includes viewing hotspots on a map, searching by location and filtering results by relevant hotspot characteristics.
 
