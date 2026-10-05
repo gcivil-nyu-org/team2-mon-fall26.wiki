@@ -16,10 +16,11 @@ For this requirements sprint, identify the main personas and epics, show their r
 
 ## High-Level Context Diagram
 
-Arrows show which roles use each capability, or which external source supplies data. This is a requirements context diagram, not a technical architecture or screen navigation diagram. Blue nodes are MVP capabilities; purple nodes are planned MLP enhancements.
+Arrows show which roles use each capability, or which external source supplies data. This is a requirements context diagram, not a technical architecture or screen navigation diagram. E01–E05 are MVP capabilities; the “Planned MLP” labels identify future enhancements.
 
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryTextColor":"#000000","primaryBorderColor":"#000000","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","lineColor":"#000000","textColor":"#000000","clusterBkg":"#ffffff","clusterBorder":"#000000","edgeLabelBackground":"#ffffff"}}}%%
 flowchart LR
     V["Visitor"]
     C["Registered Contributor"]
@@ -47,10 +48,9 @@ flowchart LR
     A --> E05
     D -->|Official hotspot records| E04
 
-    classDef mvp fill:#eaf4ff,stroke:#1762b5,color:#123960;
-    classDef mlp fill:#f4edff,stroke:#8056b3,color:#462b68;
-    class E01,E02,E03,E04,E05 mvp;
-    class E06,E07 mlp;
+    classDef default fill:white,stroke:black,color:black;
+    style SYSTEM fill:white,stroke:black,color:black;
+    linkStyle default stroke:black;
 ```
 
 ## Main User Personas
