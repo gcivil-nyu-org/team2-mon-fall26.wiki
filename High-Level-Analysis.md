@@ -48,57 +48,6 @@ Personas describe users' needs. The diagram groups visitors and registered contr
 
 Each row maps one diagram node to its corresponding Epic requirement and GitHub issue. Open the ZenHub workspace to demonstrate the Epic cards; the links below provide their readable GitHub records.
 
-| ID | Epic / card | Scope | Intended outcome |
-| --- | --- | --- | --- |
-| E01 | [Finding a Wi-Fi Hotspot — #1](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/1) | MVP · first epic for stories | Browse/search/filter official hotspots and inspect hotspot profiles with clearly identified community feedback. |
-| E02 | [Account Registration & Access — #2](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/2) | MVP | Sign up and sign in to contribute while keeping discovery and reading accessible to visitors. |
-| E03 | [Rate & Review Hotspots — #3](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/3) | MVP; helpful votes are MLP | Create ratings/reviews, read community experiences, and edit/delete one's own contributions. |
-| E04 | [Maintain Official Hotspot Data — #4](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/4) | MVP support | Import, update and remove official hotspot records with administrator controls. |
-| E05 | [Moderate Community Content — #5](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/5) | MVP support | Allow administrators to review and moderate inappropriate community content. |
-| E06 | [Report Availability & Assess Reliability — #6](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/6) | Planned MLP | Submit Working/Unavailable reports and interpret recent activity and community-derived reliability. |
-| E07 | [Follow Hotspots & Receive Updates — #7](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/7) | Planned MLP | Follow frequently used hotspots, access a personal list and receive relevant updates. |
-| E08 | [Discussion Forum & Community Interaction — #14](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/14) | MVP | Read public discussions; registered users create posts, comments and replies, upvote helpful contributions and report content; administrators moderate forum content. Private messaging is outside scope. |
-
-MVP means the essential usable product. MLP enhancements make it more useful and appealing after the core experience works; they are not all commitments for this sprint. Accessibility/seating tags, reliability sorting and helpful votes on hotspot reviews remain MLP enhancements to refine with their related epics. AI/MCP and advanced analytics remain future scope.
-
-### Relationship to the original team sketch
-
-- “Search & Browse WiFi Hotspots” and “View Hotspot Information” are combined into E01 because they form one discovery goal.
-- Account registration maps to E02; ratings/reviews map to E03.
-- Data import and administrator data management are combined into E04; moderation maps to E05.
-- Availability reporting maps to planned E06. E07 captures the PRD's planned follow/notification capability.
-- E08 maps to the public discussion forum and community interaction capability documented on Home. It complements hotspot-specific ratings/reviews in E03 and uses the moderation capability in E05; private messaging is outside scope.
-- The [original sketch remains on Home](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Home) for comparison. The team should confirm this consolidation during review.
-
-## One Epic for Detailed User Stories
-
-**Selected epic: [E01 — Finding a Wi-Fi Hotspot](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/1).** Discovery provides the first useful end-to-end experience and establishes the hotspot data/profile foundation for later contribution features. It needs an initial official dataset from E04, but public browsing does not depend on account registration.
-
-**The team maintains the user-story cards in ZenHub.** Link the agreed stories to E01 and use those live cards as the authoritative story set. This Wiki does not duplicate or replace teammates' story drafts. Each story should identify the user, goal and benefit, with testable acceptance criteria and any dependencies. Story scope, estimates and ownership require team agreement. Other epics stay at a high level for this assignment.
-
-## Decisions to Confirm Together
-
-- Confirm the personas, eight-epic grouping and MVP/MLP boundary.
-- Confirm the official dataset fields, including how neighborhood filtering is supported.
-- Confirm E01's first development scope. Nearby-distance/list search shown in UX concepts is a proposed extension until the team includes it in an agreed story.
-- Define reliability calculation, report freshness, tag provenance and notification delivery before implementing their MLP features. A listed hotspot or old positive report must not be presented as a guarantee of current availability.
-
-## Sprint Demo Sequence
-
-1. Explain the Sprint Goal and how the requirements work moved the project forward; show the Sprint Goal card in ZenHub.
-2. Show this Wiki diagram and explain personas/roles and epics; then show the matching Epic cards in ZenHub.
-3. Show and explain the user-story cards for **E01 only**, including their acceptance criteria and relationship to the epic.
-4. Answer **Yes or No** to “Did the team achieve the Sprint Goal?” Use the live card/checklist and team review outcome as evidence. Draft publication alone is not agreement.
-
-Assign speakers and review the story set together before the demo. The sprint is about agreed requirements; it does not imply these product features have already been implemented.
-
-## Requirements Sprint
-
-- [High Level Analysis — context diagram, personas and Epic mapping](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis)
-- [Sprint Goal card — #13](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/issues/gh/gcivil-nyu-org/team2-mon-fall26/13)
-- [ZenHub workspace](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
-
-The original team sketch is preserved above. The diagram represents the current project scope and corresponds to the main ConnectNYC epics documented below. Following hotspots and receiving notifications is planned as a later feature and is therefore not shown in the current diagram.
 
 ## Epics
 
@@ -141,3 +90,43 @@ This is a planned later feature. It would allow users to follow specific hotspot
 ### E08 (Discussion Forum & Community Interaction) - User & Administrator
 
 This epic provides a public discussion forum where users can discuss hotspot reliability, accessibility, availability, crowding and other community concerns. Users may contribute posts, comments and replies, while administrators may moderate inappropriate or inaccurate content. Direct messaging between users is outside the current scope and may be considered as a later feature.
+
+
+### Relationship to the original team sketch
+
+- “Search & Browse WiFi Hotspots” and “View Hotspot Information” are combined into E01 because they form one discovery goal.
+- Account registration maps to E02; ratings/reviews map to E03.
+- Data import and administrator data management are combined into E04; moderation maps to E05.
+- Availability reporting maps to planned E06. E07 captures the PRD's planned follow/notification capability.
+- E08 maps to the public discussion forum and community interaction capability documented on Home. It complements hotspot-specific ratings/reviews in E03 and uses the moderation capability in E05; private messaging is outside scope.
+- The [original sketch remains on Home](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Home) for comparison. The team should confirm this consolidation during review.
+
+## One Epic for Detailed User Stories
+
+**Selected epic: [E01 — Finding a Wi-Fi Hotspot](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/1).** Discovery provides the first useful end-to-end experience and establishes the hotspot data/profile foundation for later contribution features. It needs an initial official dataset from E04, but public browsing does not depend on account registration.
+
+**The team maintains the user-story cards in ZenHub.** Link the agreed stories to E01 and use those live cards as the authoritative story set. This Wiki does not duplicate or replace teammates' story drafts. Each story should identify the user, goal and benefit, with testable acceptance criteria and any dependencies. Story scope, estimates and ownership require team agreement. Other epics stay at a high level for this assignment.
+
+## Decisions to Confirm Together
+
+- Confirm the personas, eight-epic grouping and MVP/MLP boundary.
+- Confirm the official dataset fields, including how neighborhood filtering is supported.
+- Confirm E01's first development scope. Nearby-distance/list search shown in UX concepts is a proposed extension until the team includes it in an agreed story.
+- Define reliability calculation, report freshness, tag provenance and notification delivery before implementing their MLP features. A listed hotspot or old positive report must not be presented as a guarantee of current availability.
+
+## Sprint Demo Sequence
+
+1. Explain the Sprint Goal and how the requirements work moved the project forward; show the Sprint Goal card in ZenHub.
+2. Show this Wiki diagram and explain personas/roles and epics; then show the matching Epic cards in ZenHub.
+3. Show and explain the user-story cards for **E01 only**, including their acceptance criteria and relationship to the epic.
+4. Answer **Yes or No** to “Did the team achieve the Sprint Goal?” Use the live card/checklist and team review outcome as evidence. Draft publication alone is not agreement.
+
+Assign speakers and review the story set together before the demo. The sprint is about agreed requirements; it does not imply these product features have already been implemented.
+
+## Requirements Sprint
+
+- [High Level Analysis — context diagram, personas and Epic mapping](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis)
+- [Sprint Goal card — #13](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/issues/gh/gcivil-nyu-org/team2-mon-fall26/13)
+- [ZenHub workspace](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
+
+The original team sketch is preserved above. The diagram represents the current project scope and corresponds to the main ConnectNYC epics documented below. Following hotspots and receiving notifications is planned as a later feature and is therefore not shown in the current diagram.
