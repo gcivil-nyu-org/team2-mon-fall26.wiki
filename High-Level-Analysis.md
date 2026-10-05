@@ -12,7 +12,7 @@ Connect NYC helps people find public Wi-Fi in New York City and use community fe
 
 Collaborate as a team to review project documents and produce agreed-upon project requirements in the form of user stories.
 
-For this requirements sprint, identify the main personas and epics, show their relationships in a context diagram, and refine user stories for **one epic only: E01 — Finding a Wi-Fi Hotspot**. The current ZenHub sprint is September 28–October 11, 2026; this page does not set a separate class deadline.
+For this requirements sprint, identify the main personas and epics, show their relationships in a context diagram, and create user stories for each epics.
 
 ## High-Level Context Diagram
 
