@@ -32,3 +32,17 @@ Tourists and visitors need convenient public Wi-Fi for navigation, communication
 ### Community Administrators
 
 Community administrators are responsible for maintaining official hotspot information and monitoring community-generated content. They may review hotspot data, moderate inappropriate or inaccurate reviews and discussion posts, and analyze community reports to identify areas with unreliable or limited public Wi-Fi access.
+
+## Epics
+
+### E01 — Finding a Wi-Fi Hotspot — User
+
+This epic allows users to find public Wi-Fi hotspots based on their location and preferred search criteria. It includes viewing hotspots on a map, searching by location and filtering results by relevant hotspot characteristics.
+
+#### User Stories
+
+- As a user, I want to view Wi-Fi hotspots on an interactive map, so that I can identify nearby locations.
+- As a user, I want to search for hotspots by location, so that I can find Wi-Fi near a specific area.
+- As a user, I want to filter hotspots by borough or neighborhood, so that I can narrow my search.
+- As a user, I want to filter hotspots by provider, so that I can choose a preferred provider.
+- As a user, I want to filter hotspots by hotspot type, so that I can find a location appropriate for my needs.
