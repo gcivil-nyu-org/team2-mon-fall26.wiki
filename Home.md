@@ -1,4 +1,5 @@
-<img width="612" height="441" alt="Screenshot 2026-10-05 at 3 53 33 AM" src="https://github.com/user-attachments/assets/b5366953-e971-47ee-b758-1a1831737b3a" />
+<img width="613" height="475" alt="Screenshot 2026-10-05 at 2 23 31 PM" src="https://github.com/user-attachments/assets/c3f2fb89-3ff4-4cd9-83e0-594b87d0bc64" />
+
 
 ## Requirements Sprint
 
