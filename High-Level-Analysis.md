@@ -1,0 +1,111 @@
+# Connect NYC — High-Level Context Analysis
+
+Connect NYC helps people find public Wi-Fi in New York City and use community feedback to decide which hotspot to try. It combines official hotspot records with separately identified user ratings, reviews and, in planned enhancements, availability reports.
+
+**Status:** Requirements draft for team review · **Updated:** October 5, 2026. Publication of this page does not mean team approval or completed implementation.
+
+[ZenHub workspace](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) · [Original team context sketch](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Home)
+
+## Sprint Goal
+
+Collaborate as a team to review project documents and produce agreed-upon project requirements in the form of user stories.
+
+For this requirements sprint, identify the main personas and epics, show their relationships in a context diagram, and refine user stories for **one epic only: E01 — Finding a Wi-Fi Hotspot**. The current ZenHub sprint is September 28–October 11, 2026; this page does not set a separate class deadline.
+
+## High-Level Context Diagram
+
+Arrows show which roles use each capability, or which external source supplies data. This is a requirements context diagram, not a technical architecture or screen navigation diagram. Blue nodes are MVP capabilities; purple nodes are planned MLP enhancements.
+
+
+```mermaid
+flowchart LR
+    V["Visitor"]
+    C["Registered Contributor"]
+    A["Administrator"]
+    D[("NYC Open Data")]
+
+    subgraph SYSTEM["Connect NYC"]
+        direction TB
+        E01["E01 · Finding a Wi-Fi Hotspot"]
+        E02["E02 · Account Registration & Access"]
+        E03["E03 · Rate & Review Hotspots"]
+        E04["E04 · Maintain Official Hotspot Data"]
+        E05["E05 · Moderate Community Content"]
+        E06["E06 · Report Availability & Assess Reliability<br/>Planned MLP"]
+        E07["E07 · Follow Hotspots & Receive Updates<br/>Planned MLP"]
+    end
+
+    V --> E01
+    V --> E02
+    C --> E01
+    C --> E03
+    C --> E06
+    C --> E07
+    A --> E04
+    A --> E05
+    D -->|Official hotspot records| E04
+
+    classDef mvp fill:#eaf4ff,stroke:#1762b5,color:#123960;
+    classDef mlp fill:#f4edff,stroke:#8056b3,color:#462b68;
+    class E01,E02,E03,E04,E05 mvp;
+    class E06,E07 mlp;
+```
+
+## Main User Personas
+
+| Persona | Need / goal | Related epics |
+| --- | --- | --- |
+| Student | Find accessible public Wi-Fi for study and coursework. | E01; E03; planned E06/E07 |
+| Remote worker | Compare hotspots and community experiences before choosing a place to work. | E01; E03; planned E06/E07 |
+| Job seeker | Locate public internet access for job searches and applications. | E01; planned E06 |
+| Tourist / visitor | Find Wi-Fi around an unfamiliar location or landmark. | E01; E03 |
+| Resident without reliable internet | Locate useful public connectivity and revisit frequently used hotspots. | E01; planned E06/E07 |
+| Community administrator | Maintain official records and moderate inappropriate community content. | E04; E05 |
+
+Personas describe users' needs. The diagram uses three **permission roles**: a visitor can search and read without signing in; a registered contributor can submit and manage their own contributions; an administrator maintains data and moderates content. Students, tourists and other personas do not require different account types. NYC Open Data is an external data source, not a user persona.
+
+## Epics and ZenHub Traceability
+
+Each row maps one diagram node to one native ZenHub Epic backed by a GitHub issue. Open the workspace to demonstrate the Epic cards; the links below also provide their readable GitHub records.
+
+| ID | Epic / card | Scope | Intended outcome |
+| --- | --- | --- | --- |
+| E01 | [Finding a Wi-Fi Hotspot — #1](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/1) | MVP · first epic for stories | Browse/search/filter official hotspots and inspect hotspot profiles with clearly identified community feedback. |
+| E02 | [Account Registration & Access — #2](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/2) | MVP | Sign up and sign in to contribute while keeping discovery and reading accessible to visitors. |
+| E03 | [Rate & Review Hotspots — #3](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/3) | MVP; helpful votes are MLP | Create ratings/reviews, read community experiences, and edit/delete one's own contributions. |
+| E04 | [Maintain Official Hotspot Data — #4](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/4) | MVP support | Import, update and remove official hotspot records with administrator controls. |
+| E05 | [Moderate Community Content — #5](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/5) | MVP support | Allow administrators to review and moderate inappropriate community content. |
+| E06 | [Report Availability & Assess Reliability — #6](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/6) | Planned MLP | Submit Working/Unavailable reports and interpret recent activity and community-derived reliability. |
+| E07 | [Follow Hotspots & Receive Updates — #7](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/7) | Planned MLP | Follow frequently used hotspots, access a personal list and receive relevant updates. |
+
+MVP means the essential usable product. MLP enhancements make it more useful and appealing after the core experience works; they are not all commitments for this sprint. Accessibility/seating tags, reliability sorting and helpful votes remain MLP enhancements to refine with their related epics. AI/MCP and advanced analytics remain future scope.
+
+### Relationship to the original team sketch
+
+- “Search & Browse WiFi Hotspots” and “View Hotspot Information” are combined into E01 because they form one discovery goal.
+- Account registration maps to E02; ratings/reviews map to E03.
+- Data import and administrator data management are combined into E04; moderation maps to E05.
+- Availability reporting maps to planned E06. E07 captures the PRD's planned follow/notification capability.
+- The [original sketch remains on Home](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Home) for comparison. The team should confirm this consolidation during review.
+
+## One Epic for Detailed User Stories
+
+**Selected epic: [E01 — Finding a Wi-Fi Hotspot](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/1).** Discovery provides the first useful end-to-end experience and establishes the hotspot data/profile foundation for later contribution features. It needs an initial official dataset from E04, but public browsing does not depend on account registration.
+
+**The team maintains the user-story cards in ZenHub.** Link the agreed stories to E01 and use those live cards as the authoritative story set. This Wiki does not duplicate or replace teammates' story drafts. Each story should identify the user, goal and benefit, with testable acceptance criteria and any dependencies. Story scope, estimates and ownership require team agreement. Other epics stay at a high level for this assignment.
+
+## Decisions to Confirm Together
+
+- Confirm the personas, seven-epic grouping and MVP/MLP boundary.
+- Confirm the official dataset fields, including how neighborhood filtering is supported.
+- Confirm E01's first development scope. Nearby-distance/list search shown in UX concepts is a proposed extension until the team includes it in an agreed story.
+- Define reliability calculation, report freshness, tag provenance and notification delivery before implementing their MLP features. A listed hotspot or old positive report must not be presented as a guarantee of current availability.
+
+## Sprint Demo Sequence
+
+1. Explain the Sprint Goal and how the requirements work moved the project forward; show the Sprint Goal card in ZenHub.
+2. Show this Wiki diagram and explain personas/roles and epics; then show the matching Epic cards in ZenHub.
+3. Show and explain the user-story cards for **E01 only**, including their acceptance criteria and relationship to the epic.
+4. Answer **Yes or No** to “Did the team achieve the Sprint Goal?” Use the live card/checklist and team review outcome as evidence. Draft publication alone is not agreement.
+
+Assign speakers and review the story set together before the demo. The sprint is about agreed requirements; it does not imply these product features have already been implemented.
