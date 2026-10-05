@@ -1,3 +1,5 @@
+## High-Level Context Diagram
+
 <img width="613" height="475" alt="Screenshot 2026-10-05 at 2 23 31 PM" src="https://github.com/user-attachments/assets/c3f2fb89-3ff4-4cd9-83e0-594b87d0bc64" />
 
 
