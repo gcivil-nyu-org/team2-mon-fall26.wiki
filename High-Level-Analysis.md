@@ -16,41 +16,37 @@ For this requirements sprint, identify the main personas and epics, show their r
 
 ## High-Level Context Diagram
 
-Arrows show which roles use each capability, or which external source supplies data. This is a requirements context diagram, not a technical architecture or screen navigation diagram. E01–E05 and E08 are MVP capabilities; the “Planned MLP” labels identify future enhancements.
+The diagram shows three main relationships: users access product features, administrators manage data and community content, and NYC Open Data supplies official hotspot records. “User” includes visitors and registered contributors; contribution actions require sign-in. E01–E05 and E08 are MVP capabilities; E06 and E07 are planned MLP enhancements.
 
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryTextColor":"#000000","primaryBorderColor":"#000000","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","lineColor":"#000000","textColor":"#000000","clusterBkg":"#ffffff","clusterBorder":"#000000","edgeLabelBackground":"#ffffff"}}}%%
+%%{init: {"theme":"base","flowchart":{"nodeSpacing":18,"rankSpacing":80,"padding":12,"curve":"linear"},"themeVariables":{"primaryColor":"#ffffff","primaryTextColor":"#000000","primaryBorderColor":"#000000","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","lineColor":"#000000","textColor":"#000000","clusterBkg":"#ffffff","clusterBorder":"#000000","edgeLabelBackground":"#ffffff"}}}%%
 flowchart LR
-    V["Visitor"]
-    C["Registered Contributor"]
+    U["User<br/>Visitor / Registered Contributor"]
     A["Administrator"]
-    D[("NYC Open Data")]
+    D["NYC Open Data"]
 
     subgraph SYSTEM["Connect NYC"]
-        direction TB
         E01["E01 · Finding a Wi-Fi Hotspot"]
         E02["E02 · Account Registration & Access"]
         E03["E03 · Rate & Review Hotspots"]
-        E04["E04 · Maintain Official Hotspot Data"]
-        E05["E05 · Moderate Community Content"]
         E06["E06 · Report Availability & Assess Reliability<br/>Planned MLP"]
         E07["E07 · Follow Hotspots & Receive Updates<br/>Planned MLP"]
         E08["E08 · Discussion Forum & Community Interaction"]
+        E05["E05 · Moderate Community Content"]
+        E04["E04 · Maintain Official Hotspot Data"]
     end
 
-    V --> E01
-    V --> E02
-    V -->|Read discussions| E08
-    C --> E01
-    C --> E03
-    C --> E06
-    C --> E07
-    C -->|Participate| E08
-    A --> E04
+    U --> E01
+    U --> E02
+    U --> E03
+    U --> E06
+    U --> E07
+    U --> E08
+    A --> E08
     A --> E05
-    A -->|Moderate discussions| E08
-    D -->|Official hotspot records| E04
+    A --> E04
+    D --> E04
 
     classDef default fill:white,stroke:black,color:black;
     style SYSTEM fill:white,stroke:black,color:black;
@@ -68,7 +64,7 @@ flowchart LR
 | Resident without reliable internet | Locate useful public connectivity and revisit frequently used hotspots. | E01; E08; planned E06/E07 |
 | Community administrator | Maintain official records and moderate inappropriate community content. | E04; E05; E08 |
 
-Personas describe users' needs. The diagram uses three **permission roles**: a visitor can search and read hotspot information, reviews and public discussions without signing in; a registered contributor can submit and manage their own contributions and participate in forum discussions; an administrator maintains data and moderates reviews and forum content. Students, tourists and other personas do not require different account types. NYC Open Data is an external data source, not a user persona.
+Personas describe users' needs. The diagram groups visitors and registered contributors as **User** for clarity. Their **permission roles** remain distinct: a visitor can search and read hotspot information, reviews and public discussions without signing in; a registered contributor can submit and manage their own contributions and participate in forum discussions; an administrator maintains data and moderates reviews and forum content. Students, tourists and other personas do not require different account types. NYC Open Data is an external data source, not a user persona.
 
 ## Epics and ZenHub Traceability
 
