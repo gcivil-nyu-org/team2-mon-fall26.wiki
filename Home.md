@@ -9,7 +9,7 @@
 - [Sprint Goal card — #13](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/issues/gh/gcivil-nyu-org/team2-mon-fall26/13)
 - [ZenHub workspace](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
 
-The original team sketch is preserved above. The High Level Analysis page contains the proposed consolidated epics and marks planned MLP scope. Team review and user-story refinement are pending.
+The original team sketch is preserved above. The diagram represents the current project scope and corresponds to the main ConnectNYC epics documented below. Following hotspots and receiving notifications is planned as a later feature and is therefore not shown in the current diagram.
 
 ## User Personas
 
