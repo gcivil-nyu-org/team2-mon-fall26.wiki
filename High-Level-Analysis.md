@@ -18,40 +18,9 @@ For this requirements sprint, identify the main personas and epics, show their r
 
 The diagram shows three main relationships: users access product features, administrators manage data and community content, and NYC Open Data supplies official hotspot records. “User” includes visitors and registered contributors; contribution actions require sign-in. E01–E05 and E08 are MVP capabilities; E06 and E07 are planned MLP enhancements.
 
+<img width="590" height="721" alt="Screenshot 2026-10-05 at 3 16 44 PM" src="https://github.com/user-attachments/assets/74eda9d0-0561-4cd5-a939-d20341d7f36e" />
 
-```mermaid
-%%{init: {"theme":"base","flowchart":{"nodeSpacing":18,"rankSpacing":80,"padding":12,"curve":"linear"},"themeVariables":{"primaryColor":"#ffffff","primaryTextColor":"#000000","primaryBorderColor":"#000000","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","lineColor":"#000000","textColor":"#000000","clusterBkg":"#ffffff","clusterBorder":"#000000","edgeLabelBackground":"#ffffff"}}}%%
-flowchart LR
-    U["User<br/>Visitor / Registered Contributor"]
-    A["Administrator"]
-    D["NYC Open Data"]
 
-    subgraph SYSTEM["Connect NYC"]
-        E01["E01 · Finding a Wi-Fi Hotspot"]
-        E02["E02 · Account Registration & Access"]
-        E03["E03 · Rate & Review Hotspots"]
-        E06["E06 · Report Availability & Assess Reliability<br/>Planned MLP"]
-        E07["E07 · Follow Hotspots & Receive Updates<br/>Planned MLP"]
-        E08["E08 · Discussion Forum & Community Interaction"]
-        E05["E05 · Moderate Community Content"]
-        E04["E04 · Maintain Official Hotspot Data"]
-    end
-
-    U --> E01
-    U --> E02
-    U --> E03
-    U --> E06
-    U --> E07
-    U --> E08
-    A --> E08
-    A --> E05
-    A --> E04
-    D --> E04
-
-    classDef default fill:white,stroke:black,color:black;
-    style SYSTEM fill:white,stroke:black,color:black;
-    linkStyle default stroke:black;
-```
 
 ## Main User Personas
 
