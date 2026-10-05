@@ -7,3 +7,25 @@
 - [ZenHub workspace](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
 
 The original team sketch is preserved above. The High Level Analysis page contains the proposed consolidated epics and marks planned MLP scope. Team review and user-story refinement are pending.
+
+## User Personas
+
+### Students
+
+Students need dependable public Wi-Fi for studying, completing assignments, attending online classes, and accessing educational resources. They may search for hotspots near their homes, campuses, libraries, or other study locations. They benefit from seeing hotspot reliability, availability, and information about whether a location is suitable for studying.
+
+### Remote Workers
+
+Remote workers need reliable public Wi-Fi when they are working outside their homes or do not have dependable internet access. They may search for hotspots based on location, reliability, accessibility, and other characteristics that affect their ability to work.
+
+### Job Seekers
+
+Job seekers may use ConnectNYC to find reliable internet access for completing online applications, communicating with employers, attending virtual interviews, and preparing employment materials. They need current information so they do not travel to a hotspot that is unavailable or unreliable.
+
+### Tourists and Visitors
+
+Tourists and visitors need convenient public Wi-Fi for navigation, communication, accessing travel information, and using online services while exploring New York City. They may search for hotspots by neighborhood, borough, or nearby location and may need to view hotspot information without creating an account.
+
+### Community Administrators
+
+Community administrators are responsible for maintaining official hotspot information and monitoring community-generated content. They may review hotspot data, moderate inappropriate or inaccurate reviews and discussion posts, and analyze community reports to identify areas with unreliable or limited public Wi-Fi access.
