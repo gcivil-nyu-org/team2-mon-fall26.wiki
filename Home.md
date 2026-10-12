@@ -13,3 +13,15 @@ Collaborate as a team to review project documents and produce agreed-upon projec
 - [Sprint Goal Card](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/issues/gh/gcivil-nyu-org/team2-mon-fall26/13)
 - [High Level Analysis — Context Diagram, Personas & Epics](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis)
 - [ZenHub Board — Epics & User Stories](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
+
+## Week 4 — High Level Design & Backlog Grooming
+
+### Sprint Goal
+
+Produce the high-level design for E01 — Finding a Wi-Fi Hotspot, explain the use of UML, and groom high-value user stories with clear acceptance criteria and a Definition of Done for development in the next sprint.
+
+### Links
+
+- [High Level Design — Components, Sequence Diagrams & Deployment](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design)
+- [Week 4 Sprint Plan — Backlog Review, Definition of Done & Demo](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-4-Sprint-Plan)
+- [ZenHub Board — Product Backlog & Next Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
