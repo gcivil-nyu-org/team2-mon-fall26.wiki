@@ -11,26 +11,24 @@ Produce the high-level design for one central Epic, **E01 — Finding a Wi-Fi Ho
 ## 2. What this work contributes
 
 - A component overview assigns responsibilities to the browser, application, database and external services.
-- Two UML sequence diagrams describe search/filter and hotspot-detail interactions, including empty and failure paths.
+- Two UML sequence diagrams describe search/filter and hotspot-detail interactions, including no-match and no-rating outcomes.
 - A deployment view identifies runtime boundaries and external dependencies.
-- Proposed data and API contracts connect the design to the existing E01 stories.
+- Data responsibilities and logical read interfaces connect the design to the existing E01 stories.
 - The story review identifies missing decisions before implementation, rather than leaving search and filtering behavior implicit.
 
-## 3. Existing stories and proposed grooming
+## 3. Existing stories and implementation dependencies
 
-The following table maps E01 stories to proposed acceptance-criteria refinements.
+The following table maps E01 stories to their existing scope and implementation dependencies.
 
-| Story | Existing acceptance criteria cover | Proposed clarification / addition |
+| Story | Existing acceptance criteria cover | Implementation dependency |
 | --- | --- | --- |
-| [US01 / #8 — Interactive map](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/8) | Official hotspots, selectable markers, basic location information. | Allow anonymous access. Define displayed fields, initial view, loading/error behavior and partial-result wording. “Available” means catalogued, not verified working. |
-| [US02 / #9 — Location search](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/9) | Enter location/address, show related hotspots, selectable markers and an empty state. | Agree on geocoding provider, landmark support and search bounding box. Distinguish unresolved locations, resolved areas with zero hotspots and provider failures. |
-| [US03 / #10 — Area filter](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/10) | Select/change/remove borough or neighborhood; matching markers and empty state. | Validate area vocabulary and neighborhood coverage. Clear an incompatible neighborhood when the borough changes. |
-| [US04 / #11 — Provider filter](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/11) | Select/change/remove provider; matching markers and empty state. | Generate options from normalized stored provider values. Define All, missing provider values, combination with other filters and retry behavior. |
-| [US05 / #12 — Type filter](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/12) | Select/change/remove type; matching markers and empty state. | Choose the exact source field: Wi-Fi access type versus physical location category. Name the filter accordingly. |
+| [US01 / #8 — Interactive map](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/8) | Official hotspots, selectable markers and basic location information. | Official data and map rendering. Anonymous access is covered by #19. |
+| [US02 / #9 — Location search](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/9) | Enter location/address, show related hotspots and their locations, and show a no-results message. | Location matching; E01 also includes landmark search. |
+| [US03 / #10 — Area filter](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/10) | Select/change/remove borough or neighborhood; matching markers and a no-results message. | Geographic field mapping and neighborhood coverage. |
+| [US04 / #11 — Provider filter](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/11) | Select/change/remove provider; matching markers and a no-results message. | Provider data mapping and the map display from #8. |
+| [US05 / #12 — Type filter](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/12) | Select/change/remove type; matching markers and a no-results message. | A clear mapping between the user-facing type and its official source field. |
 
-**Shared proposed behavior:** selected categories combine with AND; selection uses a stable hotspot ID; returning from details preserves search state; zero matches is distinct from a failed request. Map/list switching and a full profile need agreed story coverage before they enter the sprint.
-
-**Existing dependencies:** [US16 / #26](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/26) covers official-data administration; [US12 / #22](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/22) covers average rating under E03; [US18 / #28](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/28) covers source labels under E04. Full profile and review-reading integration require additional story coverage.
+**Existing dependencies:** [US16 / #26](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/26) supplies official records. Hotspot profiles and existing review reading are included in E01; [US09 / #19](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/19) defines public access, [US12 / #22](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/22) defines average ratings, and [US18 / #28](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/28) defines source labels.
 
 ## 4. Proposed next-sprint backlog
 
@@ -41,30 +39,29 @@ The following table maps E01 stories to proposed acceptance-criteria refinements
 | 1 | US01 / #8 | Establishes the core public discovery experience. Requires a reproducible official-data fixture/import and map rendering. |
 | 2 | US04 / #11 | Makes the map useful for narrowing choices and exercises the complete UI → API → database path. Requires US01 and agreed provider normalization. |
 | Next candidate | US03 / #10 | Adds geographic relevance after validating area fields. |
-| Subsequent candidate | US02 / #9 | High user value, but geocoding and geographic search semantics must be settled before committing. Move it earlier if those dependencies are resolved and capacity allows. |
+| Subsequent candidate | US02 / #9 | High user value; readiness depends on the location-matching implementation. Priority can increase when that dependency and team capacity allow. |
 | Subsequent candidate | US05 / #12 | Adds a meaningful preference filter after its vocabulary is agreed. |
 
-This order combines business value with dependency readiness. **The proposed initial slice comprises #8 and #11** and depends on official-data preparation. Full data-administration functionality remains in #26.
+This order combines business value with dependency readiness. **The proposed initial slice comprises #8 and #11** and depends on official-data preparation. Full data-administration functionality remains in #26. The design describes the broader E01 profile-reading flow; the proposed #8/#11 increment focuses on the map, provider filter and basic marker information.
 
 **Proposed user journey:** open the map without signing in → view official markers → select a provider → select a marker → read basic information → clear the filter.
 
-### Concrete acceptance checks for the minimum candidate
+### Acceptance checks from existing requirements
 
-**US01 additions proposed for agreement:**
+**US01 / #8:**
 
-1. Given the documented official fixture, an anonymous visitor sees markers for valid-coordinate records in the loaded results.
-2. Selecting a marker displays the corresponding stable ID's name, location description and provider, with missing optional fields labeled “Not provided.”
-3. The UI identifies the official source and does not describe imported records as live connectivity status.
-4. Loading, a legitimate empty dataset and an API failure have distinct messages; Retry preserves the query.
-5. The UI makes partial loading explicit if results exceed the agreed page size. Invalid-coordinate records do not produce misleading markers.
+1. The map displays hotspot locations from the official NYC Wi-Fi dataset.
+2. Each hotspot has a selectable marker.
+3. Selecting a marker displays that hotspot's basic location information.
+4. Visitors can browse the map without signing in, as specified by #19.
 
-**US04 additions proposed for agreement:**
+**US04 / #11:**
 
-1. Given a fixture with at least two providers, selecting one returns only that provider's records and keeps every result selectable.
-2. Changing provider replaces the previous selection; All restores the unfiltered provider set while retaining other active conditions.
-3. Options use the agreed canonical provider values. Missing provider metadata appears in All but is not silently assigned to a named provider.
-4. When other filters are available, a hotspot must satisfy every selected condition. A zero-match response and service failure produce different UI states.
-5. The result count and markers correspond to the current request; a late response to an older selection cannot overwrite newer results.
+1. The user can select a Wi-Fi provider.
+2. Only hotspots matching that provider are displayed.
+3. Matching hotspots remain selectable markers.
+4. The user can change or remove the provider filter.
+5. A message appears when no hotspots match the selected provider.
 
 ### Story readiness criteria
 
