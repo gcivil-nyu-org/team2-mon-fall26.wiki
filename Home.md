@@ -23,5 +23,5 @@ Produce the high-level design for E01 — Finding a Wi-Fi Hotspot, explain the u
 ### Links
 
 - [High Level Design — Components, Sequence Diagrams & Deployment](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design)
-- [Week 4 Sprint Plan — Backlog Review, Definition of Done & Demo](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-4-Sprint-Plan)
+- [Week 4 Sprint Plan — Backlog Priorities & Definition of Done](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-4-Sprint-Plan)
 - [ZenHub Board — Product Backlog & Next Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
