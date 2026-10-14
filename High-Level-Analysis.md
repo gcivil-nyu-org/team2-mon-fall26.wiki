@@ -2,9 +2,9 @@
 
 Connect NYC helps people find public Wi-Fi in New York City and use community feedback to decide which hotspot to try. It combines official hotspot records with separately identified user ratings, reviews, public community discussions and, in planned enhancements, availability reports.
 
-**Status:** Requirements draft for team review · **Updated:** October 5, 2026. Publication of this page does not mean team approval or completed implementation.
+**Updated:** October 13, 2026.
 
-[ZenHub workspace](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) · [Original team context sketch](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Home)
+[ZenHub workspace](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) · [Weekly project log](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Home)
 
 ## Sprint Goal
 
@@ -12,7 +12,7 @@ Connect NYC helps people find public Wi-Fi in New York City and use community fe
 
 Collaborate as a team to review project documents and produce agreed-upon project requirements in the form of user stories.
 
-For this requirements sprint, identify the main personas and epics, show their relationships in a context diagram, and create user stories for each epics.
+For this requirements sprint, identify the main personas and epics, show their relationships in a context diagram, and define user stories for the product backlog.
 
 ## High-Level Context Diagram
 
@@ -46,7 +46,7 @@ Personas describe users' needs. The diagram groups visitors and registered contr
 
 ## Epics and ZenHub Traceability
 
-Each row maps one diagram node to its corresponding Epic requirement and GitHub issue. Open the ZenHub workspace to demonstrate the Epic cards; the links below provide their readable GitHub records.
+The Epic descriptions below define feature ownership and link community requirements to their GitHub story cards.
 
 
 ## Epics
@@ -77,15 +77,19 @@ This epic covers creating and accessing a ConnectNYC account for features that r
 
 ### E03 (Rate & Review Hotspots) - User
 
-This epic allows users to rate and review Wi-Fi hotspots based on factors such as reliability, accessibility, availability and overall usefulness.
+[E03 — #3](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/3) covers **first-hand experience ratings and reviews for one specific hotspot**. It owns the star rating, optional review text, average-rating calculation and the author's review management. E01 displays that information on the hotspot profile.
+
+A review answers “How was this hotspot when you used it?” E03 does not contain discussion threads or replies to reviews. Working/Unavailable observations are submitted separately through E06.
 
 #### User Stories
 
-- As a registered contributor, I want to submit a rating and written review for a hotspot, so that I can share my first-hand Wi-Fi experience with others.
-- As a visitor, I want to see a hotspot's average rating, so that I can quickly judge the Wi-Fi quality before going there.
-- As a registered contributor, I want to edit my own rating or review, so that I can correct mistakes or update my experience.
-- As a registered contributor, I want to delete my own rating or review, so that I can remove content I no longer want to share.
-- As a visitor, I want to mark helpful reviews with an upvote, so that the most useful community feedback is easier to identify. (MLP)
+- [US11 — Rate and Review a Hotspot (#21)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/21): submit a hotspot rating and optional experience review.
+- [US12 — View Average Rating on a Hotspot (#22)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/22): display the average of that hotspot's star ratings.
+- [US13 — Edit My Own Rating or Review (#23)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/23): update the author's existing rating or review.
+- [US14 — Delete My Own Rating or Review (#24)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/24): remove the author's rating or review.
+- [US15 — Upvote Helpful Reviews (#25)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/25): mark a hotspot review helpful. **MLP.** These votes do not change the hotspot's star rating.
+
+Content reporting and administrator moderation use E05; they are not separate E03 stories.
 
 ### E04 (Maintain Official Hotspot Data) - Administrator
 
@@ -97,15 +101,17 @@ This epic allows administrators to maintain accurate official hotspot informatio
 - As an administrator, I want to update or remove hotspot records, so that visitors only see accurate, current hotspots.
 - As a visitor, I want official hotspot data labeled separately from community content, so that I know which information comes from NYC and which comes from users.
 
-### E05 (Moderate Community Content) - Administrator
+### E05 (Moderate Community Content) - Contributor & Administrator
 
-This epic allows administrators to review and moderate user-generated content, including reviews, ratings, reports and discussion posts. Moderation helps keep the platform accurate, respectful and useful.
+[E05 — #5](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/5) provides **one shared content-reporting and moderation workflow** for E03 reviews and E08 forum posts, comments and replies. Contributors submit flags; only administrators inspect the moderation view and remove guideline violations. Authors deleting their own reviews remain under E03.
 
 #### User Stories
 
-- As an administrator, I want to review ratings, reviews and flagged content, so that I can find content that may violate community guidelines.
-- As an administrator, I want to remove content that violates guidelines, so that the community stays useful and appropriate.
-- As a registered contributor, I want to flag inappropriate or misleading content, so that administrators can review it.
+- [US19 — Review Ratings, Reviews and Flagged Content (#29)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/29): administrators inspect recent ratings/reviews and flagged community content.
+- [US20 — Remove Content That Violates Guidelines (#30)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/30): administrators remove guideline violations from reviews or forum content.
+- [US21 — Flag Inappropriate Content (#31)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/31): contributors flag reviews or forum posts/comments/replies through the same reporting capability.
+
+A content flag reports a contribution for moderation. It does not report whether a Wi-Fi hotspot is Working or Unavailable; that belongs to E06.
 
 ### E06 (Report Availability & Assess Reliability) - User & Administrator
 
@@ -127,15 +133,32 @@ This is a planned later feature. It would allow users to follow specific hotspot
 - As a registered contributor, I want to see a list of the hotspots I follow, so that I can quickly check on them.
 - As a registered contributor, I want to be notified about new reports or reviews on hotspots I follow, so that I stay informed.
 
-### E08 (Discussion Forum & Community Interaction) - User & Administrator
+### E08 (Discussion Forum & Community Interaction) - User
 
-This epic provides a public discussion forum where users can discuss hotspot reliability, accessibility, availability, crowding and other community concerns. Users may contribute posts, comments and replies, while administrators may moderate inappropriate or inaccurate content. Direct messaging between users is outside the current scope and may be considered as a later feature.
+[E08 — #15](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/15) covers **Wi-Fi questions, recommendation requests and topic-based discussions**. For example: “Where can I find a quiet place with public Wi-Fi near NYU?” Users browse or create topics, then exchange advice through comments and replies.
+
+A discussion may reference a hotspot, but has no star-rating field. Posts, comments, replies and forum votes do not create hotspot reviews, change average ratings or produce availability/reliability data. Specific hotspot ratings and experience reviews belong to E03; Working/Unavailable reports belong to E06. Private messaging is outside scope.
 
 #### User Stories
 
-- As a user, I want to read and create discussion posts, so that I can share and learn about Wi-Fi connectivity experiences in NYC.
-- As a registered contributor, I want to comment on posts and reply to other users, so that I can take part in the conversation.
-- As a registered contributor, I want to upvote helpful contributions and report inappropriate ones, so that the forum stays useful and safe.
+- [US28 — Browse and Create Wi-Fi Questions and Discussion Topics (#38)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/38): read public topics or create a question, recommendation request or discussion after signing in.
+- [US29 — Comment and Reply on Discussions (#39)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/39): contribute comments and replies within a discussion thread.
+- [US30 — Upvote Helpful Forum Content (#40)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/40): upvote a forum post, comment or reply, and withdraw the vote. **MVP forum scope.**
+
+E08 uses E05's existing #31 content-reporting story and #29/#30 administrator moderation; no second forum-reporting story is defined.
+
+### Feature ownership across community Epics
+
+| User action | Owning Epic / Story | Boundary |
+| --- | --- | --- |
+| Rate a specific hotspot and write a first-hand review | E03 / #21–#24 | Produces hotspot ratings/reviews and their average. |
+| Ask for recommendations or start a conversation | E08 / #38 | Produces a discussion topic, with no hotspot rating. |
+| Comment or reply within a topic | E08 / #39 | Produces forum conversation content; no replies to reviews. |
+| Mark a hotspot review helpful | E03 / #25 — MLP | Changes only the review's helpfulness votes. |
+| Mark a forum post/comment/reply helpful | E08 / #40 — MVP | Changes only that forum item's votes. |
+| Flag inappropriate content | E05 / #31 | One reporting capability shared by reviews and forum content. |
+| Inspect and remove guideline violations | E05 / #29–#30 | Administrator moderation, separate from an author deleting their own review. |
+| Report Working/Unavailable status | E06 / #32 — MLP | Records a time-stamped hotspot observation, separate from content flags and experience ratings. |
 
 ### Relationship to the original team sketch
 
@@ -143,30 +166,17 @@ This epic provides a public discussion forum where users can discuss hotspot rel
 - Account registration maps to E02; ratings/reviews map to E03.
 - Data import and administrator data management are combined into E04; moderation maps to E05.
 - Availability reporting maps to planned E06. E07 captures the PRD's planned follow/notification capability.
-- E08 maps to the public discussion forum and community interaction capability documented on Home. It complements hotspot-specific ratings/reviews in E03 and uses the moderation capability in E05; private messaging is outside scope.
-- The [original sketch remains on Home](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Home) for comparison. The team should confirm this consolidation during review.
+- E08 maps to public questions, recommendation requests and discussion threads. E03 owns hotspot-specific ratings/reviews; E05 owns shared content reporting and moderation.
 
-## One Epic for Detailed User Stories
+## First Development Epic
 
 **Selected epic: [E01 — Finding a Wi-Fi Hotspot](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/1).** Discovery provides the first useful end-to-end experience and establishes the hotspot data/profile foundation for later contribution features. It needs an initial official dataset from E04, but public browsing does not depend on account registration.
 
-**The team maintains the user-story cards in ZenHub.** Link the agreed stories to E01 and use those live cards as the authoritative story set. This Wiki does not duplicate or replace teammates' story drafts. Each story should identify the user, goal and benefit, with testable acceptance criteria and any dependencies. Story scope, estimates and ownership require team agreement. Other epics stay at a high level for this assignment.
+## Design Dependencies
 
-## Decisions to Confirm Together
-
-- Confirm the personas, eight-epic grouping and MVP/MLP boundary.
-- Confirm the official dataset fields, including how neighborhood filtering is supported.
-- Confirm E01's first development scope. Nearby-distance/list search shown in UX concepts is a proposed extension until the team includes it in an agreed story.
-- Define reliability calculation, report freshness, tag provenance and notification delivery before implementing their MLP features. A listed hotspot or old positive report must not be presented as a guarantee of current availability.
-
-## Sprint Demo Sequence
-
-1. Explain the Sprint Goal and how the requirements work moved the project forward; show the Sprint Goal card in ZenHub.
-2. Show this Wiki diagram and explain personas/roles and epics; then show the matching Epic cards in ZenHub.
-3. Show and explain the user-story cards for **E01 only**, including their acceptance criteria and relationship to the epic.
-4. Answer **Yes or No** to “Did the team achieve the Sprint Goal?” Use the live card/checklist and team review outcome as evidence. Draft publication alone is not agreement.
-
-Assign speakers and review the story set together before the demo. The sprint is about agreed requirements; it does not imply these product features have already been implemented.
+- Neighborhood filtering depends on the official dataset's field coverage or documented geographic enrichment.
+- Configurable nearby-distance/list search remains an extension to the first E01 implementation scope.
+- E06 reliability calculations depend on a defined formula, report freshness and tag provenance; E07 notifications depend on a defined delivery mechanism. Imported hotspot records and past reports do not guarantee current connectivity.
 
 ## Requirements Sprint
 
