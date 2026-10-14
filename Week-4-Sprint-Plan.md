@@ -1,7 +1,6 @@
 # Week 4 — Sprint Plan
 
-**Connect NYC · Design and backlog grooming · Prepared October 12, 2026**  
-**Status:** Design and grooming proposal. Team agreement, estimates, owners and final sprint selection remain pending. This page does not claim implementation completion or replace the live ZenHub backlog.
+**Connect NYC · Week 4 · Design and backlog proposal**
 
 [High Level Design](High-Level-Design) · [High Level Analysis](High-Level-Analysis) · [E01](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/1) · [ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
 
@@ -17,11 +16,9 @@ Produce the high-level design for one central Epic, **E01 — Finding a Wi-Fi Ho
 - Proposed data and API contracts connect the design to the existing E01 stories.
 - The story review identifies missing decisions before implementation, rather than leaving search and filtering behavior implicit.
 
-These are design deliverables. Publishing them does not establish that the team has agreed to them, that the application is deployed, or that any story is Done.
-
 ## 3. Existing stories and proposed grooming
 
-The five existing E01 child stories were open when reviewed. Proposed additions below should be discussed and copied into the relevant cards by the teammate maintaining Stories.
+The following table maps E01 stories to proposed acceptance-criteria refinements.
 
 | Story | Existing acceptance criteria cover | Proposed clarification / addition |
 | --- | --- | --- |
@@ -33,9 +30,7 @@ The five existing E01 child stories were open when reviewed. Proposed additions 
 
 **Shared proposed behavior:** selected categories combine with AND; selection uses a stable hotspot ID; returning from details preserves search state; zero matches is distinct from a failed request. Map/list switching and a full profile need agreed story coverage before they enter the sprint.
 
-**Existing dependencies:** [US16 / #26](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/26) covers official-data administration; [US12 / #22](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/22) covers average rating under E03; [US18 / #28](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/28) covers source labels under E04. Reuse these links instead of duplicating their requirements. Full profile and review-reading integration still need clear ownership and coverage.
-
-E01's statement that it is the only decomposed Epic is historical planning text: other Epics now have child stories. The story maintainer should reconcile this wording during grooming.
+**Existing dependencies:** [US16 / #26](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/26) covers official-data administration; [US12 / #22](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/22) covers average rating under E03; [US18 / #28](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/28) covers source labels under E04. Full profile and review-reading integration require additional story coverage.
 
 ## 4. Proposed next-sprint backlog
 
@@ -49,7 +44,9 @@ E01's statement that it is the only decomposed Epic is historical planning text:
 | Subsequent candidate | US02 / #9 | High user value, but geocoding and geographic search semantics must be settled before committing. Move it earlier if those dependencies are resolved and capacity allows. |
 | Subsequent candidate | US05 / #12 | Adds a meaningful preference filter after its vocabulary is agreed. |
 
-This order combines business value with dependency readiness. **#8 + #11 is a proposed minimum, not a capacity estimate or a team commitment.** Account for official-data preparation in task breakdowns and estimates. A fixture enabling discovery does not complete all of #26's administration requirements.
+This order combines business value with dependency readiness. **The proposed initial slice comprises #8 and #11** and depends on official-data preparation. Full data-administration functionality remains in #26.
+
+**Proposed user journey:** open the map without signing in → view official markers → select a provider → select a marker → read basic information → clear the filter.
 
 ### Concrete acceptance checks for the minimum candidate
 
@@ -69,12 +66,11 @@ This order combines business value with dependency readiness. **#8 + #11 is a pr
 4. When other filters are available, a hotspot must satisfy every selected condition. A zero-match response and service failure produce different UI states.
 5. The result count and markers correspond to the current request; a late response to an older selection cannot overwrite newer results.
 
-### Before a story enters the sprint
+### Story readiness criteria
 
 - The team agrees on behavior and acceptance criteria, estimates it and identifies an owner.
 - Required data, services and dependencies are available or included in the sprint work.
 - The story can be demonstrated end to end within the team's capacity.
-- The story maintainer updates ZenHub and places the agreed selection at the top of the backlog.
 
 ## 5. Proposed Definition of Done
 
@@ -86,33 +82,4 @@ This order combines business value with dependency readiness. **#8 + #11 is a pr
 - Source labels and unknown/missing information are represented honestly. No fabricated ratings or live-availability claims are used.
 - Remaining limitations and deferred requirements are recorded; the maintainer updates the board only after verification.
 
-Completing the selected stories does not complete E01 while other Epic requirements remain unfinished.
-
-## 6. Sprint retrospective preparation
-
-The Scrum Master should collect the team's actual observations before presenting. The following are **discussion prompts**, not invented meeting outcomes:
-
-| Topic | Evidence or prompt |
-| --- | --- |
-| Keep | E01 already groups five related discovery stories, providing a coherent starting point for design. Which collaboration practice helped produce them? |
-| Improve | Search-area semantics, type vocabulary and profile coverage are still implicit. Where did the team lose clarity or time? |
-| Next action | Agree on a short readiness check before coding and review the UI, data and acceptance criteria together. Choose an owner and date as a team. |
-
-## 7. Required demo sequence — 9 minutes + 3 minutes Q&A
-
-| Time | Presenter | What to show and explain |
-| --- | --- | --- |
-| 0:00–1:00 | Scrum Master | Actual Sprint Retrospective: what helped, what should improve and an agreed next action. |
-| 1:00–4:00 | Scrum Master | High Level Design Wiki: selected Epic, component responsibilities, two sequence diagrams, deployment view and UML rationale. |
-| 4:00–5:00 | Product Owner | How design and clarified requirements prepare the team to build the first demonstrable increment. |
-| 5:00–7:00 | Product Owner | Open ZenHub; show groomed story cards, acceptance criteria, dependencies and business-value reasoning. |
-| 7:00–9:00 | Product Owner | Show the agreed next-sprint stories at the top of the backlog; explain scope, capacity and Definition of Done. |
-| 9:00–12:00 | Team | Q&A. |
-
-For the next functionality demo, the proposed minimum flow is: **open anonymously → view official markers → select provider → select marker → read basic information → clear filter**. Show the agreed empty/error behavior as well.
-
-## 8. Status before class
-
-Prepared here: design document, diagrams, API/data proposal, backlog review, proposed Definition of Done and presentation outline.
-
-Still requiring team work: design discussion and agreement, actual retrospective observations, final estimates/owners/capacity, and updating the selected Stories and their ordering in ZenHub. The Week 4 sprint goal should only be reported as achieved when these items are completed as well.
+Story completion is assessed individually against these criteria; Epic completion requires all stories in its agreed scope.
