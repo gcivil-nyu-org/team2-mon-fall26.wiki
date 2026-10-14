@@ -1,5 +1,3 @@
-# E01 Support: Official Data and Field Mapping (#42)
-
 ## 1. Source and acquisition
 
 | Item | Value |
