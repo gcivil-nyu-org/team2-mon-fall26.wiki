@@ -51,15 +51,15 @@ Boqing coordinates integration and delivery as E01 owner. Boqing and Jiahao impl
 1. **Data and model foundation:** Kavya and Suvan supply official data, field mappings and the ERD. Boqing and Jiahao connect the application to the data and document the location-matching implementation. Xiaoqi derives expected results from the same data.
 2. **Discovery:** Boqing implements the map; Jiahao implements search and the three filter stories. Each query path is checked against known hotspot records, including a no-match case.
 3. **Profile and community reads:** Boqing implements #41 and #28 while Jiahao implements #22 and supports the profile read API. Existing review fixtures include multiple hotspots, ratings with and without text, and a hotspot with no ratings.
-4. **Integration and verification:** Xiaoqi verifies the complete anonymous journey and retests reported defects. Boqing and Jiahao resolve implementation failures. Boqing checks the delivery evidence against the Definition of Done.
+4. **Integration and verification:** Xiaoqi verifies the complete anonymous journey and retests reported defects. Boqing and Jiahao resolve implementation failures. Completion is assessed against the Definition of Done.
 
 These steps organize the full sprint scope. Search, area/type filters and profiles are included in this sprint rather than deferred candidates.
 
 ### Acceptance verification matrix
 
-The matrix verifies story-specific behavior. The shared Definition of Done in Section 5 establishes the quality and evidence required for every completed item.
+The matrix verifies story-specific behavior. The shared Definition of Done in Section 5 establishes the quality required for every completed item.
 
-| Requirement | Acceptance verification | Evidence to retain |
+| Requirement | Acceptance verification | Verification method |
 | --- | --- | --- |
 | #8 — Official map | Official records appear as selectable markers; selecting each tested marker displays that record's basic location information. | Fixture-to-marker comparison and UI verification. |
 | #9 and E01 — Location/address/landmark search | Known queries return the expected hotspots and location information under the documented matching method. Results remain selectable; a query with no matching hotspots shows a message. | Search cases with expected hotspot identifiers and actual results. |
@@ -75,13 +75,14 @@ For the rating check, a deterministic fixture can use ratings **[1, 3] → avera
 
 ## 5. Definition of Done
 
-1. **Acceptance criteria pass:** Every applicable acceptance criterion for the completed story is verified. Results and implementation PRs are linked to the story; partial work is not marked complete.
+1. **Acceptance criteria pass:** Every applicable acceptance criterion for the completed story is verified. Partial work is not marked complete.
 2. **The application works end to end:** The affected browser, application and data components work together for the completed story in the demo environment. Results correspond to the selected hotspot and query. Epic completion also requires the full anonymous discovery-to-profile journey to pass.
 3. **Data and setup are reproducible:** Source data, field mappings, the ERD, setup and data-loading instructions are documented. Official records retain their identity; review fixtures are clearly identified as test/demo data. Another contributor can reproduce the verification.
-4. **Checks and QA pass:** Relevant automated tests cover search/filter correctness, hotspot associations and rating aggregation. Xiaoqi records manual acceptance results, defects and retest evidence. No unresolved defect prevents an acceptance criterion from passing.
-5. **Code is reviewed and integrated:** Implementation is reviewed and merged, and configured CI checks pass. The verified build is the one used for the demo.
+4. **Checks and QA pass:** Relevant automated tests cover search/filter correctness, hotspot associations and rating aggregation. Xiaoqi verifies acceptance criteria, records defects and retests fixes. No unresolved defect prevents an acceptance criterion from passing.
+5. **Code is reviewed and integrated:** Implementation is reviewed and merged. Any CI checks already configured for the repository pass. The verified build is the one used for the demo.
 6. **Information is represented accurately:** Official and community information are distinguished. Missing ratings are not shown as a zero score, and official records are not presented as a live connectivity check. Known limitations and remaining work are recorded.
-7. **Completion is evidence-based:** Boqing checks the evidence as E01 owner and updates the applicable story/Epic statuses only after verification. E01 is complete when all its included stories and profile integrations satisfy their acceptance criteria and this Definition of Done.
+
+E01 is complete when all its included stories and profile integrations satisfy their acceptance criteria and this Definition of Done.
 
 ## 6. Cross-Epic completion boundaries
 
