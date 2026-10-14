@@ -20,6 +20,10 @@ Collaborate as a team to review project documents and produce agreed-upon projec
 
 Produce the high-level design for E01 — Finding a Wi-Fi Hotspot, explain the use of UML, and groom high-value user stories with clear acceptance criteria and a Definition of Done for development in the next sprint.
 
+### Sprint Retrospective
+
+<img width="505" height="290" alt="image" src="https://github.com/user-attachments/assets/83e4085e-2d12-4b19-bfc8-d1734db1841b" />
+
 ### Links
 
 - [High Level Design — Components, Sequence Diagrams & Deployment](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design)
