@@ -1,7 +1,7 @@
 # High Level Design
 
 **Connect NYC · Week 4 · E01 — Finding a Wi-Fi Hotspot**  
-**Status:** Proposed design for team review, prepared October 12, 2026. The diagrams describe intended behavior, not deployed functionality. Framework, hosting, estimates and sprint commitments require team agreement.
+**Proposed high-level design · October 12, 2026**
 
 This design turns the public hotspot-discovery journey into component responsibilities, interactions and data contracts. The first implementation should let a visitor find an official hotspot and inspect its basic information without creating an account.
 
@@ -17,7 +17,7 @@ This design turns the public hotspot-discovery journey into component responsibi
 | [US04 / #11 — Provider](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/11) | Select, combine and clear provider filters. |
 | [US05 / #12 — Hotspot type](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/12) | Filter on an agreed source field and vocabulary. |
 
-**Integration and story coverage:** full hotspot profiles and reading existing reviews need clearer E01 story coverage. Average ratings already have [US12 / #22 under E03](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/22), and source labels have [US18 / #28 under E04](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/28); link their E01 integration criteria rather than creating duplicate stories. A map/list switch and restoring search state are proposed interaction refinements; they must be added to acceptance criteria before they become a sprint commitment.
+**Integration and story coverage:** full hotspot profiles and reading existing reviews need clearer E01 story coverage. Average ratings already have [US12 / #22 under E03](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/22), and source labels have [US18 / #28 under E04](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/28). E01 integrates these existing stories. A map/list switch and restoring search state are proposed interaction refinements requiring additional acceptance-criteria coverage.
 
 **Outside this design:** registration, review creation/editing/deletion, moderation, availability reports, reliability scoring, favorites, notifications and configurable nearby-radius search. E04 supplies official records; E03 owns community contributions. Their internals are not designed here.
 
@@ -61,7 +61,7 @@ flowchart TB
 | External map tiles | Supply the visual base map. Tile availability does not determine whether hotspot records exist. |
 | E04 import dependency | Load a validated official snapshot before the discovery demo; refresh outside the visitor search request. |
 
-Searches read the local database. They do not download the entire NYC dataset on every interaction. The first demo may use a documented official-data fixture; that does not complete the administrative import Epic.
+Searches read the local database. They do not download the entire NYC dataset on every interaction. A documented official-data fixture supports the initial discovery implementation; data administration belongs to E04.
 
 ## 3. User interaction and state
 
@@ -71,11 +71,11 @@ Searches read the local database. They do not download the entire NYC dataset on
 4. Selecting a result or marker highlights that hotspot and opens its profile. Back to results restores the query, filters, loaded page and map position.
 5. Reset clears the location, filters and selection, then reloads the initial NYC view.
 
-**Proposed search semantics:** a location resolves to a map bounding box. Results are inside that box, not distance-ranked and not guaranteed to be within a circular radius. A point-only geocoder result uses a configured default viewport; its size and user-facing wording must be agreed before US02 is ready. The initial map must show the search area clearly. Panning alone does not silently change the active search.
+**Proposed search semantics:** a location resolves to a map bounding box. Results are inside that box, not distance-ranked and not guaranteed to be within a circular radius. A point-only geocoder result uses a configured default viewport; its size and user-facing wording remain open design choices for US02. The initial map must show the search area clearly. Panning alone does not silently change the active search.
 
 Filter categories combine with **AND**. Each category initially accepts one value or “All.” A neighborhood selection is cleared if it conflicts with a newly selected borough. Missing optional metadata is displayed as “Not provided”; it is not guessed.
 
-The proposed results API uses pages of 100 records, ordered by stable hotspot ID. Map and list show the same loaded records. “Showing X of Y” and a Load more control make partial loading explicit. A new query clears both views and ignores late responses from an older query. These limits are design defaults, not measured performance claims.
+The proposed results API uses pages of 100 records, ordered by stable hotspot ID. Map and list show the same loaded records. “Showing X of Y” and a Load more control make partial loading explicit. A new query clears both views and ignores late responses from an older query. The page size is a proposed design default.
 
 | Situation | UI behavior |
 | --- | --- |
@@ -164,7 +164,7 @@ sequenceDiagram
     UI->>UI: Restore filters, results and map position
 ```
 
-*Figure 3: Basic marker information is covered by US01. The full profile and community-read integration need additional acceptance criteria/story coverage. Browsing does not require E02 login. If the review module is not integrated, label that section unavailable in the demo instead of claiming there are no reviews. Review creation and management stay in E03.*
+*Figure 3: Basic marker information is covered by US01. The full profile and community-read integration need additional acceptance criteria/story coverage. Browsing does not require E02 login. When E03 is not integrated, the community section displays “Unavailable”; an integrated module with zero reviews displays “No reviews yet.” Review creation and management stay in E03.*
 
 ## 6. Data design and source transparency
 
@@ -178,7 +178,7 @@ The official source is [NYC Wi-Fi Hotspot Locations](https://data.cityofnewyork.
 | `latitude`, `longitude` | Valid coordinates are required for a map marker; quarantine invalid rows during import. |
 | `borough`, `provider` | Normalize values while preserving source identity; build filter choices from stored data. |
 | `wifi_access_type`, `location_type` | Keep access type and physical location type separate; do not collapse them into one ambiguous field. |
-| `neighborhood` | Nullable; confirm the source field or documented geographic enrichment before promising neighborhood filtering. |
+| `neighborhood` | Nullable; neighborhood filtering depends on source-field coverage or documented geographic enrichment. |
 | `source_updated_at`, `imported_at` | Source update time only when supplied; import time is our snapshot time, not a live connectivity check. |
 
 Existing reviews, when integrated, refer to `hotspot_id`. The profile computes the visible review count and average rating through the E03 read contract. With zero reviews, the average is `null`. Moderated/deleted reviews are excluded according to E03/E05 rules. Source identity changes and retirement policy remain E04 decisions; discovery does not delete records.
@@ -187,7 +187,7 @@ The public UI groups official fields and community feedback separately. Neither 
 
 ## 7. Proposed read API contracts
 
-These contracts guide implementation; these endpoints do not yet exist in the repository.
+The following contracts specify the proposed discovery API.
 
 | Endpoint | Input | Successful response |
 | --- | --- | --- |
@@ -195,7 +195,7 @@ These contracts guide implementation; these endpoints do not yet exist in the re
 | `GET /api/hotspots` | Optional `bbox=west,south,east,north`, `borough`, `neighborhood`, `provider`, `hotspot_type`; `limit` 1–100, `offset` >= 0 | `200 {items:[...], total, next_offset}`; zero matches is a successful empty response. |
 | `GET /api/hotspot-filters` | No required input | Distinct borough, neighborhood, provider and agreed type options from imported data. |
 | `GET /api/hotspots/{id}` | Stable hotspot ID | Official record plus `community_status` (`available` or `not_integrated`) and rating summary when available. |
-| `GET /api/hotspots/{id}/reviews` | `limit` 1–100, `offset` >= 0 | Existing visible reviews and count; proposed E03 integration, not part of the first demo commitment. |
+| `GET /api/hotspots/{id}/reviews` | `limit` 1–100, `offset` >= 0 | Existing visible reviews and count; proposed E03 integration beyond the initial map/provider-filter slice. |
 
 `items` include ID, display name, location text, coordinates, normalized filter values and source attribution. Pagination has stable ID ordering. `next_offset` is `null` when all matching records have been returned. Initial queries without a bounding box search the imported NYC catalog. Filter values come from the filter endpoint; malformed bounds, unknown filter values and invalid pagination return `400`.
 
@@ -229,31 +229,28 @@ flowchart LR
     class WEB,APP,STORE,JOB,MAP,GEOCODE,DATA mono;
 ```
 
-*Figure 4: Deployment view with nodes grouped by runtime location. Mermaid flowchart notation is used rather than claiming this is a strict UML deployment model.*
+*Figure 4: Deployment view expressed in Mermaid flowchart notation, with nodes grouped by runtime location.*
 
-The browser does not connect directly to the database. Application configuration holds database and provider credentials outside source control. Development and demo environments use separate configuration and data. A controlled import precedes the demo; automatic refresh scheduling is not required for the initial E01 slice. Hosting provider, framework, database product and geocoding/tile providers remain team decisions. No deployment is claimed by this diagram.
+The browser does not connect directly to the database. Application configuration holds database and provider credentials outside source control. Development and demo environments use separate configuration and data. A controlled import precedes the demo; automatic refresh scheduling is not required for the initial E01 slice. Hosting provider, framework, database product and geocoding/tile providers remain open design choices.
 
 ## 9. Why these diagrams
 
 - **UML sequence diagrams** make request order, component responsibility and success/error branches explicit. They directly support search and profile acceptance checks.
 - **Component overview** explains responsibilities and external dependencies without committing to a framework prematurely.
 - **Deployment view** explains runtime boundaries and network connections needed for the next sprint.
-- **No separate activity diagram in this version:** the numbered user flow, state table and sequence alternatives already cover the selected journey. Add one if team discussion reveals a branching workflow that these views do not explain clearly.
+- **No separate activity diagram in this version:** the numbered user flow, state table and sequence alternatives already cover the selected journey.
 - **No detailed class diagram yet:** the field table and API contracts describe the necessary data boundary without inventing a full implementation model.
 
 All diagrams use a black-and-white style for readability and consistency with the project Wiki.
 
-## 10. Implementation readiness and remaining decisions
+## 10. Open design decisions
 
-The current repository has no application implementation to constrain the stack. This document is a proposal, not evidence that functionality is done.
-
-Before coding, agree on:
+The architecture leaves the following implementation choices open:
 
 1. A frontend/backend framework, database and demo host.
 2. A validated official fixture/import contract with E04, including stable source identity and handling missing coordinates.
 3. The meaning of “hotspot type,” borough normalization and neighborhood coverage.
 4. Geocoding provider, search-area default, ambiguous results and service limits for US02.
 5. Story coverage for full profiles, map/list interaction and reading reviews, plus integration criteria with existing rating story #22 and source-label story #28.
-6. The shared Definition of Done, estimates, owners and a feasible sprint commitment.
 
-The [Week 4 Sprint Plan](Week-4-Sprint-Plan) contains story-specific grooming recommendations, a proposed minimal demo, Definition of Done and the required presentation sequence. These decisions should be discussed as a team before the backlog is described as agreed or ready.
+The [Week 4 Sprint Plan](Week-4-Sprint-Plan) maps the design to proposed story refinements, development priorities and the Definition of Done.
