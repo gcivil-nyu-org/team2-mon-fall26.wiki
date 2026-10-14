@@ -111,14 +111,6 @@ The Scrum Master should collect the team's actual observations before presenting
 
 For the next functionality demo, the proposed minimum flow is: **open anonymously → view official markers → select provider → select marker → read basic information → clear filter**. Show the agreed empty/error behavior as well.
 
-### Short speaking notes
-
-**Scrum Master — design:** “Our design focuses on finding a Wi-Fi hotspot. The browser manages the map and filters, the application handles discovery requests, and the database stores imported official records. The sequence diagrams explain search and detail requests, including failure cases. The deployment view shows where these components would run. We use sequence diagrams because they make responsibilities and request order clear.”
-
-**Product Owner — progress and proposed priority:** “This work connects our user stories to a concrete design. We propose starting with the map and provider filter because they form a small, useful journey that we can demonstrate end to end. Location search remains valuable, but we need to settle its geocoding and search-area behavior before committing it. We will use the agreed acceptance criteria and Definition of Done to judge completion.”
-
-Once the team has made decisions, update these speaking notes to reflect the actual agreement. Do not describe proposed priorities, estimates or retrospective actions as already approved.
-
 ## 8. Status before class
 
 Prepared here: design document, diagrams, API/data proposal, backlog review, proposed Definition of Done and presentation outline.
