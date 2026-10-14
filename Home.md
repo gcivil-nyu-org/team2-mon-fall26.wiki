@@ -20,12 +20,9 @@ Collaborate as a team to review project documents and produce agreed-upon projec
 
 Produce the high-level design for E01 — Finding a Wi-Fi Hotspot, explain the use of UML, and groom high-value user stories with clear acceptance criteria and a Definition of Done for development in the next sprint.
 
-### Sprint Retrospective
-
-<img width="505" height="290" alt="image" src="https://github.com/user-attachments/assets/83e4085e-2d12-4b19-bfc8-d1734db1841b" />
-
 ### Links
 
 - [High Level Design — Components, Sequence Diagrams & Deployment](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design)
 - [Week 4 Sprint Plan — Backlog Priorities & Definition of Done](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-4-Sprint-Plan)
+- [Week 4 Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-4-Retrospective)
 - [ZenHub Board — Product Backlog & Next Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
