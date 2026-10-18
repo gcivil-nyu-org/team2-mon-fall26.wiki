@@ -1,6 +1,7 @@
 # Connect NYC — Weekly Project Log
 
 This page records each week's sprint goal and provides links to the team's work.
+- [Daily Scrum Notes](https://docs.google.com/spreadsheets/d/1Yp4W8BOdUJ5yKbNnxlUhwDWMsM6uHoPWwEsIgHyb_u8/edit?gid=0#gid=0)
 
 ## Week 3 — Requirements & User Stories
 
