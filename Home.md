@@ -27,3 +27,17 @@ Produce the high-level design for E01 — Finding a Wi-Fi Hotspot, explain the u
 - [Week 4 Sprint Plan — Backlog Priorities & Definition of Done](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-4-Sprint-Plan)
 - [Week 4 Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-4-Retrospective)
 - [ZenHub Board — Product Backlog & Next Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
+
+## Week 5 — E01 Implementation Sprint (October 13–19)
+
+### Sprint Goal
+
+Deliver the full E01 experience. Without signing in, a visitor can browse official NYC hotspot markers, search by location/address or landmark, filter by borough/neighborhood, provider or hotspot type, and open a profile showing official information, existing written reviews and average ratings with clear source labels.
+
+### Links
+
+- [ZenHub Sprint Milestone](<ZenHub milestone URL>)
+- [Production instance](<production URL>)
+- [PR #47 — Foundation, map, profiles and source labels](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/47)
+- [PR #48 — Search, filters and average-rating checks](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/48)
+- [Week 5 Sprint Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-5-Sprint-Retrospective)
