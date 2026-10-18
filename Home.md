@@ -36,8 +36,8 @@ Deliver the full E01 experience. Without signing in, a visitor can browse offici
 
 ### Links
 
-- [ZenHub Sprint Milestone](<ZenHub milestone URL>)
 - [Production instance](<production URL>)
-- [PR #47 — Foundation, map, profiles and source labels](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/47)
-- [PR #48 — Search, filters and average-rating checks](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/48)
-- [Week 5 Sprint Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-5-Sprint-Retrospective)
+- [Week 5 Sprint Goal — To-do Checklist](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/NUMBER)
+- [Week 5 Sprint Plan — Forecast, Results & Next Sprint Goal](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-5-Sprint-Plan)
+- [Week 5 Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-5-Sprint-Retrospective)
+- [ZenHub Board — Week 5 Milestone](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
