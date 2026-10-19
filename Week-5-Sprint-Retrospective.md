@@ -8,8 +8,8 @@
 
 | IDEAS | TO-DO NEXT SPRINT |
 | --- | --- |
-| Merge smaller pull requests earlier so QA can start mid-sprint. | Implement E02 account access: sign up, log in, log out, sign-in for contributions and administrator access. |
-| Require at least one approving review before merging into `main`. | Implement E03 contributions: rate and review a hotspot, edit or delete your own review, and helpful-review upvotes. |
-| Deploy early in the sprint and redeploy after each merge. | Set up CI to run the test suite on every pull request. |
-| Estimate every story in ZenHub during Sprint Planning. | Start acceptance checks as soon as each story is merged, not only at the end. |
-| Document setup steps for every operating system the team uses. | Keep the production deployment up to date and demo from it. |
+| Merge smaller pull requests earlier so QA can start mid-sprint. | Set up CI to run the test suite on every pull request. |
+| Require at least one approving review before merging into `main`. | Start acceptance checks as soon as each story is merged, not only at the end. |
+| Deploy early in the sprint and redeploy after each merge. | Keep the production deployment up to date and demo from it. |
+| Estimate every story in ZenHub during Sprint Planning. | |
+| Document setup steps for every operating system the team uses. | |
