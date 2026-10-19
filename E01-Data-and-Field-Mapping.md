@@ -85,24 +85,29 @@ Not carried over (internal or redundant): `x`, `y`, `borough` (code), `borocode`
 | Reliability score | Planned MLP (E06), not part of this mapping |
 | Source label ("official" vs "community") | Every `hotspot` row is `official`. Community content is labeled in the review tables. |
 
-## 4. Keys, uniqueness, and reloading official data
+## 4. ERD
+
+<img width="1091" height="625" alt="Screenshot 2026-10-19 at 8 16 33 AM" src="https://github.com/user-attachments/assets/5aaea0a7-9294-4ceb-9015-734f1cbae357" />
+
+
+## 5. Keys, uniqueness, and reloading official data
 
 - **Primary key:** `hotspot_id` from `doitt_id` (unique, no nulls in this snapshot).
 - **Relationship for the ERD:** one `hotspot` to many `review` (a review belongs to exactly one hotspot). A hotspot can exist with zero reviews.
 - **Reloads:** match on `hotspot_id` and update existing rows. Do not delete and recreate, or reviews lose their hotspot. If a hotspot disappears from a later export, mark it inactive instead of deleting it.
 - **Open assumption to verify:** that `doitt_id` stays the same across future exports. The Open Data dictionary file (`Data_Dictionary_WiFi_Hotspots.xlsx`, attached on the dataset page) should be checked to confirm.
 
-## 5. Display rules (from the Definition of Done, section 6)
+## 6. Display rules (from the Definition of Done, section 6)
 
 - Official hotspot records show as **official** information and are never presented as a live connectivity check. The source was last updated in 2019.
 - A hotspot with no reviews shows "no ratings yet," never a rating of 0.
 - Known limitations are the gaps listed in section 2.
 
-## 6. Verification
+## 7. Verification
 
 Checked against the full 3,319-row export acquired 2026-10-14: row count, column count, null rates per field, distinct counts, key uniqueness, and borough code consistency. Anyone can reproduce this by running `verify_hotspot_data.py` (included). The sample CSV was drawn from the same file.
 
-## 7. Definition of Done check (Week 4 Sprint Plan, section 5)
+## 8. Definition of Done check (Week 4 Sprint Plan, section 5)
 
 | DoD item | Status |
 |---|---|
