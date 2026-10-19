@@ -37,7 +37,7 @@ Deliver the full E01 experience. Without signing in, a visitor can browse offici
 
 ### Links
 
-- [Production instance](<production URL>)
+- [Production instance](http://connectnyc-integration.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
 - [Week 5 Sprint Goal — To-do Checklist](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/49)
 - [Week 5 Sprint Plan — Forecast, Results & Next Sprint Goal](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-5-Sprint-Plan)
 - [Week 5 Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-5-Sprint-Retrospective)
