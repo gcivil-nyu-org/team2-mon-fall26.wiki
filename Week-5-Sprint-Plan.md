@@ -22,7 +22,7 @@
 | [US12 / #22 — Average rating](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/22) | Jiahao | 1 | Closed |
 | [US31 / #41 — Hotspot profile and existing reviews](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/41) | Boqing | 2 | Closed |
 | [#42 — Official data, field mapping and ERD](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/42) | Kavya, Suvan | 2 | Closed |
-| [#43 — Acceptance checks and demo verification](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/43) | Xiao Qi | 3 | Open |
+| [#43 — Acceptance checks and demo verification](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/43) | Xiao Qi | 3 | Closed |
 
 - **Sprint forecast:** 19 points across 7 user stories and 2 support tasks.
 - **Points closed:** 16 of 19 points. All 7 user stories (14 points) and the data task are closed; acceptance verification (#43, 3 points) remains open.
