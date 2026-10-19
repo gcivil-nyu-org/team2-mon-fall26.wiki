@@ -35,8 +35,8 @@ Work was delivered in [PR #47](https://github.com/gcivil-nyu-org/team2-mon-fall2
 
 | Epic | Story | Points |
 | --- | --- | --- |
-| [E02 — Account Registration & Access](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/2) | [US06 / #16 — Sign up](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/16) | 2 |
-| E02 | [US07 / #17 — Log in](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/17) | 3 |
+| [E02 — Account Registration & Access](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/2) | [US06 / #16 — Sign up](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/16) | 5 |
+| E02 | [US07 / #17 — Log in](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/17) | 2 |
 | E02 | [US08 / #18 — Log out](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/18) | 1 |
 | E02 | [US09 / #19 — Sign in for contributions](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/19) | 1 |
 | E02 | [US10 / #20 — Administrator access](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/20) | 1 |
