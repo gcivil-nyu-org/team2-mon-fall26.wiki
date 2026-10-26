@@ -23,13 +23,13 @@ On October 26, two E04 official-data management stories were added as separate, 
 
 [PR #55 — Travis CI and branch-based deployment](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/55), contributed by Xiao Qi Lee (`xiaoqilee`), was reviewed, approved and merged into `main` at [`730d427`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/730d4273d7e6e48ac5d4288e3b4ad7b6b97dc006). [Travis PR build 279060202](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279060202) built the Docker application and passed all **92 Django tests**. The review found no blocking issues; reusing the existing test helper to restrict database grants is a follow-up improvement.
 
-The configuration targets `connectnyc-integration` from `develop` and `connectnyc-production` from `main`. Pull-request builds skip deployment, so the passing PR check establishes build/test success only. After the subsequent E04 merge, [Travis main build 279062478](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279062478) started for revision `6510446`. Its deployment result and application acceptance remain unconfirmed. This merge does not close product stories or add story points.
+The configuration targets `connectnyc-integration` from `develop` and `connectnyc-production` from `main`. Pull-request builds skip deployment, so the passing PR check establishes build/test success only. After the subsequent E04 merge, [Travis main build 279062478](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279062478) passed for revision `6510446`: all **114 tests** passed, and the production deployment step exited successfully. The integration provider was correctly skipped on `main`. Because the configuration does not wait for AWS deployment completion, remote application health and acceptance remain separate checks. This merge does not close product stories or add story points.
 
 [PR #56](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/56) synchronized the pre-E04 `main` into `develop`, merged by `xiaoqilee` on October 26 at [`f36759b`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/f36759be28040ada510efd34268c0f6139ee8ea2). [Travis develop build 279062394](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279062394) passed; the integration deployment result has not been verified from its log. That synchronization occurred before PR #54 merged and does not establish that E04 is on `develop`.
 
-**Production instance:** [Connect NYC](http://connectnyc-integration.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
+**Integration demo:** [Connect NYC](http://connectnyc-integration.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
 
-**Production verification:** The earlier October 26 check of the linked demo instance returned 404 for `/accounts/login/`. E02/E03 code is merged and locally verified, but production deployment and acceptance are pending. Deployment is being handled by the team. The live demonstration must use the updated production build after deployment.
+**Deployed verification:** The latest October 26 read-only check of the integration demo returned **HTTP 200** for `/accounts/login/`, resolving the earlier missing-route result. This confirms that the login page is available; it does not verify the authenticated account-to-review journey. The production revision, environment health and story acceptance remain unconfirmed. Complete those checks on the deployed build used for the live demonstration.
 
 The production demonstration follows the same user journey:
 
@@ -51,7 +51,7 @@ The production demonstration follows the same user journey:
 
 The [E04 policy](E04-Official-Data-Management) retains reviews and votes when a hotspot is retired, hides retired records from public routes, and prevents later imports from silently restoring them. US18 / #28 was already closed with E01 and is not additional work in this increment. [PR #54](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/54) implements both stories and passed the full 114-test suite on MySQL 8.4, including 22 new E04 tests. Django system checks passed, and no new migration is required. Local browser checks covered administrator access, search, edit and retirement, including confirmation/cancellation, public-profile blocking and retained reviews/votes; command-line reimport preserved retirement. A separate self-review pass found no blocking issues. The 92-test result above remains the earlier E02/E03 verification result.
 
-PR #54 was initially blocked pending independent approval. Kavya subsequently approved the reviewed head, and the PR merged into `main` on October 26 at [`6510446`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/65104466b3b80b1b7a321832bd5c276a8b53ba99). The 114-test application code is unchanged; the base gained the Travis configuration from PR #55. The main pipeline has started, but deployment verification and production acceptance remain pending.
+PR #54 was initially blocked pending independent approval. Kavya subsequently approved the reviewed head, and the PR merged into `main` on October 26 at [`6510446`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/65104466b3b80b1b7a321832bd5c276a8b53ba99). The 114-test application code is unchanged; the base gained the Travis configuration from PR #55. The main CI build passed all 114 tests and completed its production deployment step; deployed application verification and production acceptance remain pending.
 
 ## 3. Sprint Forecast
 
@@ -80,9 +80,9 @@ The estimate source is the previous sprint's next-backlog table, cross-checked a
 | Remaining estimated points | 19 points |
 | Original forecast stories with code merged | 9 of 9 |
 | Additional unestimated work | 2 E04 stories added October 26; locally verified and merged in PR #54, awaiting deployment verification and production acceptance |
-| Sprint Goal outcome | Partially achieved: all originally forecast E02/E03 code is reviewed, merged and locally verified; production deployment and acceptance remain pending. |
+| Sprint Goal outcome | Partially achieved: all originally forecast E02/E03 code is reviewed and merged; the integrated main build passed CI and completed its deployment step, but deployed acceptance remains pending. |
 
-All nine stories remain open in Review/QA pending deployment and production acceptance. Closed points follow the sprint's accepted and closed stories in ZenHub; a merged PR alone does not establish production delivery. The Epic containers, merged PRs and US12 are not counted as additional story points. The two additional E04 stories are unestimated and excluded from these point totals; they are not zero-point completed stories.
+All nine stories remain open in Review/QA pending deployed verification and acceptance. Closed points follow the sprint's accepted and closed stories in ZenHub; a merged PR alone does not establish production delivery. The Epic containers, merged PRs and US12 are not counted as additional story points. The two additional E04 stories are unestimated and excluded from these point totals; they are not zero-point completed stories.
 
 ## 5. Lessons Learned
 
@@ -94,6 +94,6 @@ The [Week 6 Retrospective](Week-6-Sprint-Retrospective) records what worked, dif
 
 This builds on the account roles and review contributions delivered this sprint. The first candidates are [US21 / #31 — Flag inappropriate content](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/31), [US19 / #29 — Review content and flags](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/29), and [US20 / #30 — Remove violations](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/30), all within E05. The shared reporting workflow can support E08 content when that feature becomes available; discussion features are not duplicated here.
 
-Complete any remaining production verification first. Maintain the Travis CI workflow merged in PR #55, verify its post-merge deployment results, and keep the deployed build aligned with reviewed code. E04 administrator import/listing and edit/retirement work (#26–#27) was started separately on October 26. Its data-retention policy is now defined: preserve reviews and votes, hide retired hotspots from public routes, and do not reactivate them during reimport. Verify the deployment of merged PR #54 and complete production acceptance before treating those stories as done.
+Complete any remaining production verification first. Maintain the Travis CI workflow merged in PR #55, verify the deployed application after successful builds, and keep the deployed build aligned with reviewed code. E04 administrator import/listing and edit/retirement work (#26–#27) was started separately on October 26. Its data-retention policy is now defined: preserve reviews and votes, hide retired hotspots from public routes, and do not reactivate them during reimport. Verify the deployment of merged PR #54 and complete production acceptance before treating those stories as done.
 
 Final scope and estimates will be confirmed during the next Sprint Planning.

@@ -37,7 +37,7 @@ Deliver the full E01 experience. Without signing in, a visitor can browse offici
 
 ### Links
 
-- [Production instance](http://connectnyc-integration.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
+- [Integration demo](http://connectnyc-integration.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
 - [Week 5 Sprint Goal — To-do Checklist](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/49)
 - [Week 5 Sprint Plan — Forecast, Results & Next Sprint Goal](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-5-Sprint-Plan)
 - [Week 5 Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-5-Sprint-Retrospective)
@@ -49,11 +49,16 @@ Deliver the full E01 experience. Without signing in, a visitor can browse offici
 
 Enable visitors to become contributors: sign up, log in and log out, then rate and review hotspots, manage their own contributions, and mark other reviews as helpful. Keep public discovery open and administrator access restricted.
 
+### Progress
+
+E02/E03 and the additional E04 administrator data-management work are merged. Travis CI passed all **114 tests** for `main` revision `6510446`, and its production deployment step completed successfully. Deployed application acceptance remains pending. The recorded forecast is **19 points**; **0 points are closed**. The two additional E04 stories are unestimated.
+
 ### Links
 
 - [Week 6 Milestone — Sprint Goal and Scope](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/2)
 - [Week 6 Sprint Plan — Forecast, Results and Next Goal](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-6-Sprint-Plan)
 - [Week 6 Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-6-Sprint-Retrospective)
 - [E04 — Official Data Management (additional October 26 work)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/E04-Official-Data-Management)
+- [Travis CI — Main Build and Deployment Step](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279062478)
 - [ZenHub — Week 6 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTQ5)
-- [Production instance](http://connectnyc-integration.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
+- [Integration demo](http://connectnyc-integration.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
