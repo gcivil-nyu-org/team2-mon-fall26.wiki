@@ -51,7 +51,7 @@ Enable visitors to become contributors: sign up, log in and log out, then rate a
 
 ### Progress
 
-E02/E03 and the additional E04 administrator data-management work are merged. Travis CI passed all **114 tests** for `main` revision `6510446`, and its production deployment step completed successfully. Deployed application acceptance remains pending. The recorded forecast is **19 points**; **0 points are closed**. The two additional E04 stories are unestimated.
+On October 26, the team accepted the E02/E03 and additional E04 implementation based on reviewed, merged code, local functional checks and **114 passing CI tests**. The three Epics and **11 stories are closed**. The nine estimated stories account for **19 forecast points, 19 closed and 0 remaining**; the other two E04 stories are unestimated and excluded from point totals. Production verification is recorded separately as a deferred follow-up; it has not been marked passed.
 
 ### Links
 

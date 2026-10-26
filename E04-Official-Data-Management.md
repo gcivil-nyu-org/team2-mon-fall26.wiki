@@ -10,11 +10,13 @@ Allow authorized administrators to maintain the official hotspot records used by
 
 | Story | Increment | Status |
 | --- | --- | --- |
-| [US16 / #26 — Import and list official hotspots](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/26) | Manually upload a compatible official-data CSV and inspect the stored hotspot records in the administrator area. | Review/QA — locally verified and merged through PR #54; deployment verification and production acceptance pending. |
-| [US17 / #27 — Update or remove official hotspots](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/27) | Edit official fields or confirm retirement of a hotspot from public discovery. | Review/QA — locally verified and merged through PR #54; deployment verification and production acceptance pending. |
+| [US16 / #26 — Import and list official hotspots](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/26) | Manually upload a compatible official-data CSV and inspect the stored hotspot records in the administrator area. | Closed — implementation accepted on October 26 using merged code, local checks and CI; production verification deferred separately. |
+| [US17 / #27 — Update or remove official hotspots](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/27) | Edit official fields or confirm retirement of a hotspot from public discovery. | Closed — implementation accepted on October 26 using merged code, local checks and CI; production verification deferred separately. |
 | [US18 / #28 — Distinguish official information from community content](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/28) | Existing source labels separate official hotspot information from user contributions. | Already closed with E01; not counted again. |
 
 US16 and US17 are assigned to Boqing (`jay-den-21`). They are additional, unestimated work added on October 26; they do not change the original Week 6 forecast of 19 points for E02/E03.
+
+**Acceptance decision — October 26:** The team accepted the E04 implementation based on reviewed and merged code, the local administrator workflow checks and the 114-test passing main CI build. E04 and US16/US17 are closed. US18 was already closed with E01. Production verification remains a separate deferred follow-up and has not been recorded as passed.
 
 ## Administrator Workflow
 
@@ -40,4 +42,4 @@ A later CSV import does not reactivate a retired hotspot. This increment support
 
 **Merge status:** PR #54 was initially blocked by the required independent approval. After Kavya approved the reviewed head, it merged into `main` on October 26 at [`6510446`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/65104466b3b80b1b7a321832bd5c276a8b53ba99). The application code is unchanged from the locally verified version; the base had gained the Travis configuration from PR #55.
 
-**Production status:** [Travis main build 279062478](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279062478) passed for merge `6510446`, including all **114 tests** and the production deployment step. The configuration does not wait for AWS deployment completion, so this result does not establish that the deployed application is healthy or that its acceptance criteria are satisfied. US16 and US17 remain open in Review/QA pending deployed acceptance.
+**Production status:** [Travis main build 279062478](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279062478) passed for merge `6510446`, including all **114 tests** and the production deployment step. The configuration does not wait for AWS deployment completion, so this result does not establish that the deployed application is healthy or that its acceptance criteria are satisfied. US16 and US17 are closed under the October 26 implementation acceptance decision. The [deferred production checks](Week-6-Sprint-Plan#deferred-production-verification) remain open separately.
