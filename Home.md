@@ -51,7 +51,7 @@ Enable visitors to become contributors: sign up, log in and log out, then rate a
 
 ### Progress
 
-On October 26, the team accepted the E02/E03 and additional E04 implementation based on reviewed, merged code, local functional checks and **114 passing CI tests**. The three Epics and **11 stories are closed**. The nine estimated stories account for **19 forecast points, 19 closed and 0 remaining**; the other two E04 stories are unestimated and excluded from point totals. Production verification is recorded separately as a deferred follow-up; it has not been marked passed.
+**Week 6 is 100% complete.** The Sprint Goal and all current-sprint work are complete, including E02 account access, E03 hotspot reviews and the additional E04 administrator tools. Boqing confirmed production acceptance on October 26. The three Epics and **11 of 11 stories are closed**. The nine estimated stories account for **19 forecast points, 19 closed and 0 remaining**; the other two E04 stories are unestimated and excluded from point totals. Reviewed, merged code, local functional checks and **114 passing CI tests** support this delivery.
 
 ### Links
 
@@ -61,4 +61,4 @@ On October 26, the team accepted the E02/E03 and additional E04 implementation b
 - [E04 — Official Data Management (additional October 26 work)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/E04-Official-Data-Management)
 - [Travis CI — Main Build and Deployment Step](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279062478)
 - [ZenHub — Week 6 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTQ5)
-- [Integration demo](http://connectnyc-integration.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
+- [Production application](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
