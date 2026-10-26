@@ -45,4 +45,6 @@ Work was delivered in [PR #47](https://github.com/gcivil-nyu-org/team2-mon-fall2
 | E03 | [US14 / #24 — Delete my own rating or review](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/24) | 1 |
 | E03 | [US15 / #25 — Upvote helpful reviews](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/25) | 1 |
 
-**Next sprint forecast:** 18 points across 9 stories.
+**Next sprint forecast:** 19 points across 9 stories.
+
+*Arithmetic correction recorded October 26: the nine estimates already listed above sum to 19, not 18. No individual story estimate was changed.*

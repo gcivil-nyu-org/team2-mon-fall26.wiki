@@ -42,3 +42,17 @@ Deliver the full E01 experience. Without signing in, a visitor can browse offici
 - [Week 5 Sprint Plan — Forecast, Results & Next Sprint Goal](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-5-Sprint-Plan)
 - [Week 5 Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-5-Sprint-Retrospective)
 - [ZenHub Board — Week 5 Milestone](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
+
+## Week 6 — Account Access and Hotspot Reviews (October 20–26)
+
+### Sprint Goal
+
+Enable visitors to become contributors: sign up, log in and log out, then rate and review hotspots, manage their own contributions, and mark other reviews as helpful. Keep public discovery open and administrator access restricted.
+
+### Links
+
+- [Week 6 Milestone — Sprint Goal and Scope](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/2)
+- [Week 6 Sprint Plan — Forecast, Results and Next Goal](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-6-Sprint-Plan)
+- [Week 6 Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-6-Sprint-Retrospective)
+- [ZenHub — Week 6 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTQ5)
+- [Production instance](http://connectnyc-integration.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
