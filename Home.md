@@ -54,5 +54,6 @@ Enable visitors to become contributors: sign up, log in and log out, then rate a
 - [Week 6 Milestone — Sprint Goal and Scope](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/2)
 - [Week 6 Sprint Plan — Forecast, Results and Next Goal](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-6-Sprint-Plan)
 - [Week 6 Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-6-Sprint-Retrospective)
+- [E04 — Official Data Management (additional October 26 work)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/E04-Official-Data-Management)
 - [ZenHub — Week 6 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTQ5)
 - [Production instance](http://connectnyc-integration.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)

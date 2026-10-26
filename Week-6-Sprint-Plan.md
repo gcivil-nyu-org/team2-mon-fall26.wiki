@@ -10,6 +10,8 @@ Enable visitors to become contributors: users can sign up, log in and log out, t
 
 The sprint covers E02 (US06–US10) and the E03 contribution stories (US11, US13–US15). Existing average-rating behavior (US12) is integrated and regression-tested; it is not counted again as new sprint work. E01 discovery, the October 19 closeout work, discussions, moderation, availability reports and following hotspots are outside this sprint's new implementation scope.
 
+On October 26, two E04 official-data management stories were added as separate, unestimated implementation work assigned to Boqing (`jay-den-21`). This addition does not change the original E02/E03 Sprint Goal or its 19-point forecast; see the [E04 scope and data-retention policy](E04-Official-Data-Management).
+
 ## 2. Delivered Increment and Production Verification
 
 - [PR #52 — E02 implementation](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/52) merged on October 24: account registration, login/logout, sign-in and return, contributor access checks, administrator roles and the protected administrator area.
@@ -31,6 +33,17 @@ The production demonstration follows the same user journey:
 | Manage own content | Edit the user's own rating/review, then show deletion confirmation and the resulting updated profile. |
 | Helpful feedback | Upvote another user's review and remove the upvote; helpful votes do not change the star average. |
 | Access control | Show logout and sign-in requirements. Demonstrate the protected administrator area using an administrator account. |
+
+### Additional E04 Work — October 26
+
+| Story | Scope | Owner | Estimate | Delivery status |
+| --- | --- | --- | --- | --- |
+| [US16 / #26](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/26) | Administrator CSV upload and listing of official hotspot records. | Boqing Xin (`jay-den-21`) | Unestimated | Review/QA — locally verified in PR #54; approval, merge and production acceptance pending. |
+| [US17 / #27](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/27) | Administrator editing and confirmed, non-destructive retirement. | Boqing Xin (`jay-den-21`) | Unestimated | Review/QA — locally verified in PR #54; approval, merge and production acceptance pending. |
+
+The [E04 policy](E04-Official-Data-Management) retains reviews and votes when a hotspot is retired, hides retired records from public routes, and prevents later imports from silently restoring them. US18 / #28 was already closed with E01 and is not additional work in this increment. [PR #54](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/54) implements both stories and passed the full 114-test suite on MySQL 8.4, including 22 new E04 tests. Django system checks passed, and no new migration is required. Local browser checks covered administrator access, search, edit and retirement, including confirmation/cancellation, public-profile blocking and retained reviews/votes; command-line reimport preserved retirement. A separate self-review pass found no blocking issues. The 92-test result above remains the earlier E02/E03 verification result.
+
+PR #54 is not merged: branch protection requires approval from another team member, and the author's comment review cannot satisfy it. Automatic merging is disabled. E04 has not been deployed to AWS; the team handles production deployment after the required approval and merge.
 
 ## 3. Sprint Forecast
 
@@ -57,10 +70,11 @@ The estimate source is the previous sprint's next-backlog table, cross-checked a
 | Recorded forecast | 19 points |
 | Closed estimated points | 0 points |
 | Remaining estimated points | 19 points |
-| Stories with code merged | 9 of 9 |
-| Sprint Goal outcome | Partially achieved: all planned code is reviewed, merged and locally verified; production deployment and acceptance remain pending. |
+| Original forecast stories with code merged | 9 of 9 |
+| Additional unestimated work | 2 E04 stories added October 26; locally verified in PR #54, awaiting another team member’s approval, merge and production acceptance |
+| Sprint Goal outcome | Partially achieved: all originally forecast E02/E03 code is reviewed, merged and locally verified; production deployment and acceptance remain pending. |
 
-All nine stories remain open in Review/QA pending deployment and production acceptance. Closed points follow the sprint's accepted and closed stories in ZenHub; a merged PR alone does not establish production delivery. The Epic containers, merged PRs and US12 are not counted as additional story points.
+All nine stories remain open in Review/QA pending deployment and production acceptance. Closed points follow the sprint's accepted and closed stories in ZenHub; a merged PR alone does not establish production delivery. The Epic containers, merged PRs and US12 are not counted as additional story points. The two additional E04 stories are unestimated and excluded from these point totals; they are not zero-point completed stories.
 
 ## 5. Lessons Learned
 
@@ -72,6 +86,6 @@ The [Week 6 Retrospective](Week-6-Sprint-Retrospective) records what worked, dif
 
 This builds on the account roles and review contributions delivered this sprint. The first candidates are [US21 / #31 — Flag inappropriate content](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/31), [US19 / #29 — Review content and flags](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/29), and [US20 / #30 — Remove violations](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/30), all within E05. The shared reporting workflow can support E08 content when that feature becomes available; discussion features are not duplicated here.
 
-Complete any remaining production verification first. Add GitHub Actions to run the existing test suite on pull requests, and keep the deployed build aligned with reviewed code. E04 administrator data-import/listing and update/removal stories (#26–#27) remain separate backlog candidates; the policy for reviews on removed hotspots must be decided before #27 is implemented.
+Complete any remaining production verification first. Add GitHub Actions to run the existing test suite on pull requests, and keep the deployed build aligned with reviewed code. E04 administrator import/listing and edit/retirement work (#26–#27) was started separately on October 26. Its data-retention policy is now defined: preserve reviews and votes, hide retired hotspots from public routes, and do not reactivate them during reimport. Obtain the required team-member approval for PR #54, merge normally, and complete production acceptance before treating those stories as done.
 
 Final scope and estimates will be confirmed during the next Sprint Planning.

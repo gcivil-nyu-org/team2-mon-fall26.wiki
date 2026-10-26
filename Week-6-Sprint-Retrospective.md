@@ -8,8 +8,9 @@
 | --- | --- |
 | E02 account access and E03 review contributions were integrated through reviewed PRs #52 and #53. Contributors can manage their own reviews, and administrator access is restricted. | E02 merged late on October 24 and E03 on October 26, concentrating integration and verification near the end of the sprint. |
 | Shared account permission checks allowed E03 to reuse the sign-in and role checks. Public discovery continues to work without an account. | Existing review data needed an upgrade check before the new uniqueness constraint. Duplicate legacy rows could otherwise cause MySQL migration failure after partial schema changes. |
-| The combined application passed 92 automated tests on MySQL 8.4, including two new migration regression tests. Browser checks exercised the contribution journey locally. | Merged code, local verification and production acceptance are separate steps. The production login route still returned 404 on October 26, so the new contribution journey could not yet be accepted on the production instance. |
+| The E02/E03 build passed 92 automated tests on MySQL 8.4, including two new migration regression tests. Browser checks exercised the contribution journey locally. | Merged code, local verification and production acceptance are separate steps. The production login route still returned 404 on October 26, so the new contribution journey could not yet be accepted on the production instance. |
 | An isolated Docker environment supported local review without changing the existing demo database. | Sprint documents and workflow states lagged behind implementation; the previous next-sprint forecast summary did not match its story table. GitHub Actions was not yet configured. |
+| E04 reused administrator role checks and the official-data importer. Its retirement policy preserves hotspot records, reviews and votes. The branch passed 114 MySQL tests, including 22 new E04 tests, plus local browser and reimport checks. | E04 added two unestimated stories on October 26. PR #54 remains unmerged because branch protection requires another team member’s approval; self-review cannot satisfy that requirement. Production deployment and acceptance are also pending. |
 
 | IDEAS | ACTIONS FOR THE NEXT SPRINT |
 | --- | --- |
@@ -18,5 +19,6 @@
 | Make the existing regression suite part of the regular delivery process. | Configure GitHub Actions to run tests on pull requests. Continue using Docker for local development and verification. |
 | Maintain one consistent record of sprint scope and estimates. | Record estimates during Sprint Planning, reconcile totals, and update milestone membership and story status as work is accepted. |
 | Verify the same build that will be demonstrated. | Record the deployed revision and run the account-to-review journey on the production instance before the live demo. |
+| Decide how removing official data affects community contributions before changing records. | Preserve E04 retirement/reimport regression coverage, obtain the required team-member approval for PR #54, then merge and verify the deployed behavior before accepting its stories. |
 
 The proposed next product goal is recorded in the [Sprint Plan](Week-6-Sprint-Plan#6-likely-next-sprint-goal); these retrospective actions improve how that work is delivered.
