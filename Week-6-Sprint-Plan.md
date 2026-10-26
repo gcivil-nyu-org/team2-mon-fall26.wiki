@@ -19,9 +19,15 @@ On October 26, two E04 official-data management stories were added as separate, 
 - Review added a preflight check that detects legacy duplicate reviews before MySQL schema changes. It preserves existing content and requires an explicit data decision instead of deleting duplicates automatically.
 - All **92 automated tests passed on isolated MySQL 8.4**. Django system checks and migration consistency checks also passed. Local browser checks covered registration and return, validation with preserved input, review creation/editing, updated averages, helpful-vote add/remove, and deletion confirmation/cancellation. Actual deletion and ownership enforcement are covered by automated tests.
 
+### CI and Deployment Automation — October 26
+
+[PR #55 — Travis CI and branch-based deployment](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/55), contributed by Xiao Qi Lee (`xiaoqilee`), was reviewed, approved and merged into `main` at [`730d427`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/730d4273d7e6e48ac5d4288e3b4ad7b6b97dc006). [Travis PR build 279060202](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279060202) built the Docker application and passed all **92 Django tests**. The review found no blocking issues; reusing the existing test helper to restrict database grants is a follow-up improvement.
+
+The configuration targets `connectnyc-integration` from `develop` and `connectnyc-production` from `main`. Pull-request builds skip deployment, so the passing PR check establishes build/test success only. The post-merge check has not yet found a Travis build for `730d427`, so deployment start and application acceptance remain unconfirmed. This merge does not close product stories or add story points.
+
 **Production instance:** [Connect NYC](http://connectnyc-integration.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
 
-**Production verification:** The production instance does not yet expose the new account flow: `/accounts/login/` returned 404 on October 26. E02/E03 code is merged and locally verified, but production deployment and acceptance are pending. Deployment is being handled by the team. The live demonstration must use the updated production build after deployment.
+**Production verification:** The earlier October 26 check of the linked demo instance returned 404 for `/accounts/login/`. E02/E03 code is merged and locally verified, but production deployment and acceptance are pending. Deployment is being handled by the team. The live demonstration must use the updated production build after deployment.
 
 The production demonstration follows the same user journey:
 
@@ -86,6 +92,6 @@ The [Week 6 Retrospective](Week-6-Sprint-Retrospective) records what worked, dif
 
 This builds on the account roles and review contributions delivered this sprint. The first candidates are [US21 / #31 — Flag inappropriate content](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/31), [US19 / #29 — Review content and flags](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/29), and [US20 / #30 — Remove violations](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/30), all within E05. The shared reporting workflow can support E08 content when that feature becomes available; discussion features are not duplicated here.
 
-Complete any remaining production verification first. Add GitHub Actions to run the existing test suite on pull requests, and keep the deployed build aligned with reviewed code. E04 administrator import/listing and edit/retirement work (#26–#27) was started separately on October 26. Its data-retention policy is now defined: preserve reviews and votes, hide retired hotspots from public routes, and do not reactivate them during reimport. Obtain the required team-member approval for PR #54, merge normally, and complete production acceptance before treating those stories as done.
+Complete any remaining production verification first. Maintain the Travis CI workflow merged in PR #55, verify its post-merge deployment results, and keep the deployed build aligned with reviewed code. E04 administrator import/listing and edit/retirement work (#26–#27) was started separately on October 26. Its data-retention policy is now defined: preserve reviews and votes, hide retired hotspots from public routes, and do not reactivate them during reimport. Obtain the required team-member approval for PR #54, merge normally, and complete production acceptance before treating those stories as done.
 
 Final scope and estimates will be confirmed during the next Sprint Planning.
