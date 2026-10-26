@@ -10,8 +10,8 @@ Allow authorized administrators to maintain the official hotspot records used by
 
 | Story | Increment | Status |
 | --- | --- | --- |
-| [US16 / #26 — Import and list official hotspots](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/26) | Manually upload a compatible official-data CSV and inspect the stored hotspot records in the administrator area. | Review/QA — implemented and locally verified in PR #54; approval, merge and production acceptance pending. |
-| [US17 / #27 — Update or remove official hotspots](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/27) | Edit official fields or confirm retirement of a hotspot from public discovery. | Review/QA — implemented and locally verified in PR #54; approval, merge and production acceptance pending. |
+| [US16 / #26 — Import and list official hotspots](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/26) | Manually upload a compatible official-data CSV and inspect the stored hotspot records in the administrator area. | Review/QA — locally verified and merged through PR #54; deployment verification and production acceptance pending. |
+| [US17 / #27 — Update or remove official hotspots](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/27) | Edit official fields or confirm retirement of a hotspot from public discovery. | Review/QA — locally verified and merged through PR #54; deployment verification and production acceptance pending. |
 | [US18 / #28 — Distinguish official information from community content](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/28) | Existing source labels separate official hotspot information from user contributions. | Already closed with E01; not counted again. |
 
 US16 and US17 are assigned to Boqing (`jay-den-21`). They are additional, unestimated work added on October 26; they do not change the original Week 6 forecast of 19 points for E02/E03.
@@ -31,13 +31,13 @@ A later CSV import does not reactivate a retired hotspot. This increment support
 
 ## Verification and Delivery
 
-[PR #54 — E04 official hotspot data management](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/54) contains US16 and US17 on branch `boqing-E04-US16-17`. Implementation commit: [`2b73222`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/2b73222). The latest commit, [`2586a98`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/2586a98), updates documentation only.
+[PR #54 — E04 official hotspot data management](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/54) contains US16 and US17 on branch `boqing-E04-US16-17`. Implementation commit: [`2b73222`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/2b73222). The reviewed head, [`2586a98`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/2586a98), updates documentation only.
 
 - The full suite passed **114 automated tests on MySQL 8.4**, including **22 new E04 tests**. Django system checks passed; no new database migration is required.
 - Local browser checks verified administrator access, search, editing, cancellation and confirmation of retirement, and a 404 response from the retired hotspot's public profile. The checked retired record retained all four reviews and its helpful vote.
 - A command-line reimport confirmed that the retired hotspot remained retired. The implementation reuses administrator role checks and the existing official-data importer.
 - A separate self-review pass found no blocking issues. The review was recorded as a comment; it is not approval from another team member.
 
-**Merge status:** PR #54 is open and has not been merged. Branch protection requires one approving review from another team member, which the author cannot supply through self-review. Automatic merging is disabled. The next step is the required team-member approval followed by a normal merge.
+**Merge status:** PR #54 was initially blocked by the required independent approval. After Kavya approved the reviewed head, it merged into `main` on October 26 at [`6510446`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/65104466b3b80b1b7a321832bd5c276a8b53ba99). The application code is unchanged from the locally verified version; the base had gained the Travis configuration from PR #55.
 
-**Production status:** E04 has not been deployed to AWS. Production deployment is handled by the team. US16 and US17 remain open in Review/QA until approval, merge and production acceptance meet the applicable Definition of Done.
+**Production status:** [Travis main build 279062478](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279062478) started for merge `6510446`; its deployment result and the production application have not yet been accepted. US16 and US17 remain open in Review/QA until deployed acceptance meets the applicable Definition of Done.
