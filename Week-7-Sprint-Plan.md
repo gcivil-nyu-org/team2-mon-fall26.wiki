@@ -1,92 +1,106 @@
 # Week 7 — Sprint Plan and Results
 
-**Connect NYC · October 27–November 2, 2026 · Content moderation, availability and hotspot following**
+**Connect NYC · October 27–November 2, 2026**
 
-[Week 7 Milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/3) · [ZenHub Milestone Goal](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/milestones) · [ZenHub Sprint Burndown](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUw) · [Week 7 Retrospective](Week-7-Sprint-Retrospective) · [Previous Sprint Plan](Week-6-Sprint-Plan)
+[Milestone — Sprint Goal](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/3) · [ZenHub Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUw) · [Production application](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
 
-## 1. Sprint Goal
+## 1. CI and Coverage — Scrum Master
 
-Give contributors a way to flag inappropriate hotspot reviews and administrators a protected workflow to inspect reports and remove content that violates the community guidelines.
+**CI — main:** [![Travis CI main](https://app.travis-ci.com/gcivil-nyu-org/team2-mon-fall26.svg?branch=main)](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds)
 
-This E05 goal follows the proposal recorded at the end of Week 6. The core stories are US21 / #31 (flag content), US19 / #29 (inspect content and flags), and US20 / #30 (remove violations). E06 availability/reliability and E07 following were additional work this week; they are tracked separately from the original goal. E08 discussions and E07 notifications remain outside this increment.
+**Coverage — develop:** [![Coveralls develop](https://coveralls.io/repos/github/gcivil-nyu-org/team2-mon-fall26/badge.svg?branch=develop)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop)
 
-## 2. Delivered Increment and Production Demonstration
+The verified main build passes, and the develop coverage badge reports **98%**. Coverage uses the repository's configured `--source=.` scope, including tests and migrations. A separate main coverage badge currently returns unknown, so coverage is labeled with its actual branch.
 
-| Increment | Implementation and integration | Production status on November 2 |
+## 2. Travis Build History — Scrum Master
+
+Open the [Travis build history](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds), then [main build 279108564](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279108564).
+
+- Revision: `5953300`, merged through [PR #71](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/71).
+- Result: **passed; 223 automated tests**. Black, Flake8 and the configured MySQL test/coverage steps are part of the pipeline.
+- The main build completed its configured production deployment stage. Pull-request checks skip deployment; develop targets integration and main targets production.
+- After PR #71, main and develop have identical file contents. Main has two additional merge-history commits.
+
+Build success supports the release. Acceptance also checks the running application's behavior.
+
+## 3. Sprint Goal — Product Owner
+
+**Enable contributors to flag inappropriate hotspot reviews and administrators to inspect and remove guideline violations, while preserving public hotspot discovery and role-based access.**
+
+Show this goal on [Week 7 milestone #3](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/3) in GitHub/ZenHub. This preserves the E05 goal proposed at the Week 6 review.
+
+E06 availability/reliability, E07 following, E08 discussions and CI improvements were additional work delivered during the period. They do not replace the original goal or establish a missing planning forecast.
+
+| Scope | Stories | Current result |
 | --- | --- | --- |
-| E05 — Content moderation | [PR #60](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/60) merged into `develop`. Includes contributor flags, administrator queues, confirmed removal and moderation logs. Review fixes protect moderation decisions from concurrent author edits and require confirmation for bulk removal. | Not promoted to `main`; production acceptance remains outstanding. |
-| E06 — Availability and reliability | [PR #61](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/61) merged into `develop`. The three E06 stories are closed in the backlog. | Not promoted to `main`; production acceptance remains outstanding. |
-| E07 — Follow and personal list | [PR #57](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/57) integrated US25/US26. [PR #62](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/62) promoted them to `main`, preserved E04 routes and fixed login continuation for expired sessions. | The latest controls were not observed in the November 2 production check; deployment completion and acceptance remain outstanding. |
+| E05 — Moderation | US19–US21 / [#29](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/29), [#30](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/30), [#31](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/31) | Reviewed, merged into main and all three Stories closed. Production moderation pages and controls are visible. |
+| E06 — Availability and reliability | US22–US24 / [#32](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/32), [#33](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/33), [#34](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/34) | Merged into main; owner closed all three Stories (11 points). Production availability controls are visible. |
+| E07 — Following | US25–US26 / [#35](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/35), [#36](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/36) | Merged into main; Stories remain in Review/QA pending completion of acceptance. |
+| E08 — Discussions (additional delivery) | US28–US30 / [#38](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/38), [#39](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/39), [#40](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/40) | Merged through [PR #64](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/64); public forum is available. Stories remain open. Tracked separately from the eight-story Week 7 milestone. |
+| CI and release integration | [#63](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/63), [#66](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/66), [#67](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/67), [#68](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/68), [#70](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/70), [#71](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/71) | Quality/coverage checks, regression fixes and branch synchronization merged. No extra story points assigned to PRs. |
 
-**Production application:** [Connect NYC](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/).
+## 4. Production Live Demonstration — Product Owner
 
-The November 2 read-only production check still showed the earlier review interface. The signed-in session did not show **My followed hotspots**, the Bryant Park profile did not show a **Follow** button, and availability reporting was not visible. A merge or a local test result does not establish that the production instance is running that revision.
+Use the [production application](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/). The main journey demonstrates the E05 goal; the remaining journeys show the additional increment.
 
-### Production Demo Journey
+| Journey | Actions in the application | How it moves the project forward |
+| --- | --- | --- |
+| Public discovery | Search/filter the map and open a hotspot profile. | Confirms that existing public discovery still works alongside the contribution features. |
+| E05 contributor reporting | On another user's written review, select **Flag**, choose a reason and submit a designated demonstration report. | Contributors can identify inappropriate content for administrator review. |
+| E05 administrator moderation | Open **Admin → Open moderation**. Inspect the flagged item and reasons, review the confirmation for a justified decision, then show the moderation log and public result. | Administrators can enforce community guidelines through restricted actions and recorded decisions. |
+| E06 availability | Open **Availability reports**. Submit a designated **Working** or **Unavailable** report, show its timestamp and explain the reliability display. | Users can distinguish recent availability feedback from overall experience ratings. |
+| E07 following | Follow a hotspot, open **My followed hotspots**, return to the profile and unfollow it. | Users can return to frequently used locations. Notifications are still future scope. |
+| E08 discussions | Open **Discussions**; show a topic, reply and helpful upvote using designated demonstration content. | Wi-Fi questions and conversations have a separate space from hotspot ratings and reviews. |
 
-| Step | Behavior to demonstrate once the corresponding release is verified |
+**Current production observations:** the hotspot profile exposes following, availability and review-flag controls; the administrator area exposes the moderation queue and log; the forum page loads. These checks were read-only. Full write/decision acceptance for this increment has not been recorded in this review.
+
+**Demo data:** the forum currently has no topics. Bryant Park currently has one availability reporter; the reliability percentage requires at least three different reporters within the recent reporting window. Explain the insufficient-data state unless suitable genuine or clearly designated demonstration reports exist.
+
+**Goal assessment:** the E05 implementation is merged and its Stories are closed. The deployed interface is available. Complete the production reporting-to-moderation journey to establish the full live-delivery result; E07 and E08 acceptance remain open.
+
+## 5. Sprint Forecast — Scrum Master
+
+**Original Sprint Planning forecast: not recorded.**
+
+The week's scope was reconstructed from commits, merged PRs and existing Stories. Sprint/milestone membership was reconciled on November 2. This delivery record cannot recover the original number of points committed during planning.
+
+| Stories | Existing estimates | State |
+| --- | --- | --- |
+| E05 US19–US21 | Not estimated | Closed |
+| E06 US22 | 3 | Closed |
+| E06 US23 | 5 | Closed |
+| E06 US24 | 3 | Closed |
+| E07 US25–US26 | Not estimated | Review/QA |
+
+The **11 recorded points** are the current estimated scope, not a reconstructed historical forecast. E08's three open, unestimated Stories are listed as additional delivery outside the milestone count.
+
+## 6. Points Actually Closed — Scrum Master
+
+Show the [ZenHub Week 7 Sprint Burndown](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUw).
+
+| Measure | Current record |
 | --- | --- |
-| Contributor reporting | Open another user's review and submit a content flag with a reason. |
-| Administrator inspection | Open the moderation area and inspect the flagged content, reason and report information. |
-| Moderation decision | Show removal confirmation, cancel without changing content, then use a designated demonstration item to show a confirmed decision and its log. |
-| Availability feedback | Submit Working or Unavailable and show the report time, resulting reliability information and relevant sort option. |
-| Personal following | Follow a hotspot, open My followed hotspots, return to its profile and unfollow it. |
+| Recorded points closed | **11** (US22: 3 + US23: 5 + US24: 3) |
+| Recorded estimated points remaining | **0** |
+| Milestone Stories closed | **6 of 8 (75%)** |
+| Milestone Stories still open | **2** — US25 and US26, both unestimated and in Review/QA |
+| Original forecast completion rate | Unavailable because the original forecast was not recorded |
 
-The production demonstration is ready when these journeys are verified on the released build. Integration and local checks are recorded separately as implementation evidence.
+ZenHub's **100% of estimated points** excludes unestimated work. It does not mean all Stories or production acceptance are complete.
 
-### Validation
+## 7. Lessons Learned — Scrum Master
 
-- The reviewed E05 revision passed **184 tests on isolated MySQL 8.4**. The independent regressions for concurrent editing and bulk confirmation passed after the teammate's fixes.
-- The E07 production candidate passed **126 tests on isolated MySQL 8.4**, including existing E04 behavior and follow/unfollow login-return-retry regressions. Django system and migration consistency checks passed.
-- The E06 author reported **204 tests on SQLite**. This is separate from the independently run MySQL results and does not verify a production deployment.
-- PR #63 remains open; its CI work is not counted as completed delivery. Current deployment and CI results must be assessed for the actual release revision.
+Show the **Week 7** tab of the [cumulative Sprint Retrospectives](https://docs.google.com/spreadsheets/d/1420b1DwvdfyisvdteebHwq0M5TEYmajqVbHRS9CEH_Q/edit#gid=2040261828) and the [Week 7 Retrospective](Week-7-Sprint-Retrospective). The cumulative report preserves Week 4–7 in separate tabs; add a new tab for each later sprint.
 
-Each test result applies to the revision and environment identified above.
+- Review found concurrency, confirmation, login-return and discussion edge cases; retain the regression tests added for these failures.
+- Keep CI configuration, coverage attribution and production acceptance distinguishable. Verify the branch behind each reported result.
+- Integrate smaller PRs earlier, keep main/develop aligned and reserve time for the production journey.
+- Record estimates and the original forecast during planning. Keep later additions explicit and update workflow states when acceptance is complete.
 
-## 3. Sprint Forecast
+## 8. Likely Next Sprint Goal — Product Owner
 
-**Original Sprint Planning forecast: not recorded in the available sprint records.**
+**Enable contributors to receive relevant updates for followed hotspots and open the related report or review directly.**
 
-The October 27–November 2 ZenHub sprint existed without story membership when the presentation records were reconciled. The Week 6 next-sprint proposal identified E05, but stated that final scope and estimates would be confirmed during Sprint Planning. A historical forecast cannot be reconstructed by treating work completed later as the original commitment.
+The likely next product increment is **E07 US27 / [#37](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/37)**. Groom its acceptance criteria and estimate it before planning. Confirm the follow/list journeys and complete E08 acceptance as carryover work. Preserve the shared E05 moderation boundary when planning forum moderation integration.
 
-The current backlog provides the following story-level record:
-
-| Scope | Story | Recorded points | Current issue state |
-| --- | --- | ---: | --- |
-| E05 core goal | [US19 / #29 — Inspect content and flags](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/29) | Unestimated | Open |
-| E05 core goal | [US20 / #30 — Remove violations](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/30) | Unestimated | Open |
-| E05 core goal | [US21 / #31 — Flag inappropriate content](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/31) | Unestimated | Open |
-| E06 additional work | [US22 / #32 — Report Working/Unavailable](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/32) | 3 | Closed |
-| E06 additional work | [US23 / #33 — Reliability and report recency](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/33) | 5 | Closed |
-| E06 additional work | [US24 / #34 — Sort by rating/reliability](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/34) | 3 | Closed |
-| E07 additional work | [US25 / #35 — Follow/unfollow](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/35) | Unestimated | Open |
-| E07 additional work | [US26 / #36 — My followed hotspots](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/36) | Unestimated | Open |
-
-The three recorded E06 estimates total **11 points**; the five E05/E07 stories are unestimated. The eight stories are assigned to both the October 27–November 2 ZenHub sprint and the Week 7 milestone. The five open E05/E07 stories are in Review/QA; the three E06 stories retain their existing Closed state and estimates. This scope was reconciled from the week’s commits and PRs on November 2, not captured as an original planning baseline.
-
-## 4. Points Closed and Sprint Outcome
-
-| Measure | Verified record |
-| --- | --- |
-| Original planning forecast | Not recorded |
-| Closed estimated points | **11 points**, from E06 #32, #33 and #34 |
-| Closed stories | **3** |
-| Open stories in this increment | **5**, covering E05 #29–#31 and E07 #35–#36 |
-| Total implemented stories tracked | **8** |
-| Goal outcome | E05 implementation is integrated, but production delivery and acceptance are not complete. |
-
-**The Sprint Goal is not yet fully achieved as a production-delivery goal.** The team made substantial implementation progress, but the core E05 flow still needs a verified production release. Closed issue points describe backlog workflow; they do not by themselves prove deployed acceptance. A forecast completion percentage is not available without the original planning forecast. A report showing all 11 estimated points closed excludes the five unestimated open stories; it does not mean the whole increment is complete.
-
-The [Definition of Done](Week-4-Sprint-Plan#5-definition-of-done) requires acceptance criteria, end-to-end behavior, relevant tests, reviewed/integrated code, configured CI checks and an accurately represented demonstration build. Existing Week 6 acceptance remains unchanged; this assessment concerns the new Week 7 increment.
-
-## 5. Lessons Learned
-
-The [Week 7 Retrospective](Week-7-Sprint-Retrospective) records the outcomes and improvements. Code review caught concurrency, confirmation and login-continuation defects before the associated release. The main delivery lessons are to synchronize branches earlier, verify the production revision, and record sprint scope and estimates during planning rather than at presentation time.
-
-## 6. Likely Next Sprint Goal
-
-**Proposed goal:** Complete production delivery and acceptance of the integrated community features, so contributors can report content and availability, administrators can moderate safely, and users can reliably manage followed hotspots.
-
-Priorities are to promote the integrated E05/E06 increment, verify its CI/deployment and production journey, synchronize the E07 login fix back into `develop`, and reconcile story closure against acceptance. Keep the existing public discovery, account, review and E04 retirement behavior working.
-
-After this delivery gap is closed, E07 notifications (US27 / #37) and the first E08 discussion story are candidates for planning. They are not commitments for the next sprint until scope, acceptance criteria and estimates are agreed.
+Initial E08 implementation and main/develop synchronization are already delivered, so they are not presented as new implementation goals. The next Sprint's dates, estimates and commitment will be recorded during planning.

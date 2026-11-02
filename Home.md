@@ -63,20 +63,23 @@ Enable visitors to become contributors: sign up, log in and log out, then rate a
 - [ZenHub — Week 6 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTQ5)
 - [Production application](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
 
-## Week 7 — Moderation, Availability and Following (October 27–November 2)
+## Week 7 — Moderation, Availability, Following and Discussions (October 27–November 2)
 
 ### Sprint Goal
 
-Give contributors a way to flag inappropriate hotspot reviews and administrators a protected workflow to inspect reports and remove guideline violations. Availability/reliability and hotspot following were additional work this week.
+Give contributors a way to flag inappropriate hotspot reviews and administrators a protected workflow to inspect reports and remove guideline violations. Availability/reliability, following, discussions and CI improvements were additional work this week.
 
 ### Progress
 
-E05 and E06 are integrated into `develop`, and E07 US25/US26 has reached `main`. Production delivery and acceptance of the new increment remain outstanding. The current backlog records **3 closed E06 stories totaling 11 points** and **5 open E05/E07 stories**. The original planning forecast was not recorded; five E05/E07 stories remain unestimated.
+E05, E06, E07 US25/US26 and E08 US28–US30 are merged into main. Main/develop file contents are synchronized; main CI passed **223 tests**. The eight-story milestone has **6 closed Stories, 2 in Review/QA and 11 recorded closed points**. The original forecast was not recorded. E08 is additional implementation outside that milestone; its Stories remain open. Production interfaces are visible; full write/decision acceptance remains to be completed.
 
 ### Links
 
+- [Week 7 Presentation — Required Eight-Part Sequence](Week-7-Sprint-Plan)
 - [Week 7 Milestone — Sprint Goal and Scope](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/3)
-- [Week 7 Sprint Plan — Goal, Demo, Forecast, Results and Next Goal](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-7-Sprint-Plan)
-- [Week 7 Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-7-Sprint-Retrospective)
+- [CI Build History](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) · [Passing Main Build](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279108564)
+- [Coverage — develop](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop)
+- [Week 7 Retrospective](Week-7-Sprint-Retrospective)
+- [Cumulative Sprint Retrospectives — Week 4–7 Tabs](https://docs.google.com/spreadsheets/d/1420b1DwvdfyisvdteebHwq0M5TEYmajqVbHRS9CEH_Q/edit#gid=2040261828)
 - [ZenHub — Week 7 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUw)
 - [Production application](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
