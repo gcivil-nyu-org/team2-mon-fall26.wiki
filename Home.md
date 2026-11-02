@@ -80,6 +80,6 @@ E05, E06, E07 US25/US26 and E08 US28–US30 are merged into main. Main/develop f
 - [CI Build History](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) · [Passing Main Build](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279108564)
 - [Coverage — develop](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop)
 - [Week 7 Retrospective](Week-7-Sprint-Retrospective)
-- [Cumulative Sprint Retrospectives — Week 4–7 Tabs](https://docs.google.com/spreadsheets/d/1420b1DwvdfyisvdteebHwq0M5TEYmajqVbHRS9CEH_Q/edit#gid=2040261828)
+- [Sprint Retrospectives — Weekly Archive](Sprint-Retrospectives)
 - [ZenHub — Week 7 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUw)
 - [Production application](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)

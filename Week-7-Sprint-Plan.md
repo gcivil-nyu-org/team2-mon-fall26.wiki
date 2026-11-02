@@ -90,7 +90,7 @@ ZenHub's **100% of estimated points** excludes unestimated work. It does not mea
 
 ## 7. Lessons Learned — Scrum Master
 
-Show the **Week 7** tab of the [cumulative Sprint Retrospectives](https://docs.google.com/spreadsheets/d/1420b1DwvdfyisvdteebHwq0M5TEYmajqVbHRS9CEH_Q/edit#gid=2040261828) and the [Week 7 Retrospective](Week-7-Sprint-Retrospective). The cumulative report preserves Week 4–7 in separate tabs; add a new tab for each later sprint.
+Show the [Week 7 Retrospective](Week-7-Sprint-Retrospective) directly in the Wiki. It contains the sprint outcome, what went well, difficulties, ideas and actions for the next sprint. The [Sprint Retrospectives archive](Sprint-Retrospectives) keeps all weekly reports together, with a separate page for each sprint.
 
 - Review found concurrency, confirmation, login-return and discussion edge cases; retain the regression tests added for these failures.
 - Keep CI configuration, coverage attribution and production acceptance distinguishable. Verify the branch behind each reported result.

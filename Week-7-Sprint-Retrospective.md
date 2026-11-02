@@ -2,7 +2,7 @@
 
 **Connect NYC · October 27–November 2, 2026**
 
-[Sprint Plan and Results](Week-7-Sprint-Plan) · [Milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/3) · [Cumulative Sprint Retrospectives — Week 7 tab](https://docs.google.com/spreadsheets/d/1420b1DwvdfyisvdteebHwq0M5TEYmajqVbHRS9CEH_Q/edit#gid=2040261828)
+[Sprint Plan and Results](Week-7-Sprint-Plan) · [Milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/3) · [All Sprint Retrospectives](Sprint-Retrospectives)
 
 **Outcome:** moderation, availability/reliability, following and discussions are merged into main. Main and develop have identical file contents after PR #71. The main CI build passed **223 tests**, and the new production interfaces are visible. The eight-story milestone records **6 closed Stories, 2 in Review/QA and 11 closed points**. Full production write/decision acceptance is still to be completed for this increment. The original Sprint Planning forecast was not recorded. E08 is additional delivered implementation outside the eight-story milestone.
 

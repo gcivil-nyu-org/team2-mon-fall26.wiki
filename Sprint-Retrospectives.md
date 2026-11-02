@@ -1,0 +1,12 @@
+# Connect NYC — Sprint Retrospectives
+
+The team records each sprint's outcome, what went well, difficulties and actions for the next sprint. Earlier reports are retained as the project progresses.
+
+| Sprint | Focus | Retrospective |
+| --- | --- | --- |
+| Week 4 | High-level design and backlog grooming | [Week 4 Retrospective](Week-4-Retrospective) |
+| Week 5 — October 13–19, 2026 | E01 hotspot discovery | [Week 5 Retrospective](Week-5-Sprint-Retrospective) |
+| Week 6 — October 20–26, 2026 | Account access, hotspot reviews and official-data administration | [Week 6 Retrospective](Week-6-Sprint-Retrospective) |
+| Week 7 — October 27–November 2, 2026 | Moderation, availability, following and discussions | [Week 7 Retrospective](Week-7-Sprint-Retrospective) |
+
+[Weekly Project Log](Home)
