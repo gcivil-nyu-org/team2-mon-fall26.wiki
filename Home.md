@@ -62,3 +62,21 @@ Enable visitors to become contributors: sign up, log in and log out, then rate a
 - [Travis CI — Main Build and Deployment Step](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279062478)
 - [ZenHub — Week 6 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTQ5)
 - [Production application](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
+
+## Week 7 — Moderation, Availability and Following (October 27–November 2)
+
+### Sprint Goal
+
+Give contributors a way to flag inappropriate hotspot reviews and administrators a protected workflow to inspect reports and remove guideline violations. Availability/reliability and hotspot following were additional work this week.
+
+### Progress
+
+E05 and E06 are integrated into `develop`, and E07 US25/US26 has reached `main`. Production delivery and acceptance of the new increment remain outstanding. The current backlog records **3 closed E06 stories totaling 11 points** and **5 open E05/E07 stories**. The original planning forecast was not recorded; five E05/E07 stories remain unestimated.
+
+### Links
+
+- [Week 7 Milestone — Sprint Goal and Scope](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/3)
+- [Week 7 Sprint Plan — Goal, Demo, Forecast, Results and Next Goal](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-7-Sprint-Plan)
+- [Week 7 Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-7-Sprint-Retrospective)
+- [ZenHub — Week 7 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUw)
+- [Production application](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
