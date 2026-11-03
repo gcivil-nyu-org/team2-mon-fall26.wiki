@@ -71,7 +71,7 @@ Give contributors a way to flag inappropriate hotspot reviews and administrators
 
 ### Progress
 
-E05, E06, E07 US25/US26 and E08 US28–US30 are merged into main. Main/develop file contents are synchronized; main CI passed **223 tests**. The eight-story milestone has **6 closed Stories, 2 in Review/QA and 11 recorded closed points**. The original forecast was not recorded. E08 is additional implementation outside that milestone; its Stories remain open. Production interfaces are visible; full write/decision acceptance remains to be completed.
+E05, E06, E07 US25/US26 and E08 US28–US30 are merged into main. The integrated main CI build passed **223 tests**. The milestone now has **8 of 8 Stories closed and 11 recorded closed points**. Production acceptance of follow/unfollow, the personal list, profile navigation and the empty state passed on November 2; US25/US26 are closed. They remain unestimated, so the point total is unchanged. The original forecast was not recorded. E08 is additional implementation outside this milestone; its three Stories remain in Review/QA.
 
 ### Links
 
