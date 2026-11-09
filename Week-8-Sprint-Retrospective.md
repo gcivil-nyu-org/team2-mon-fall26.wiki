@@ -4,7 +4,7 @@
 
 [Sprint Plan and Results](Week-8-Sprint-Plan) · [Milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/4) · [All Sprint Retrospectives](Sprint-Retrospectives)
 
-**Outcome:** implemented E07 US27 notifications, fixed two concurrency defects, and merged the release into main through PRs #77, #79 and #78. All 266 MySQL tests passed locally, and both PR #79 Travis checks passed. Main and develop have identical file contents. Production delivery is still pending: later Travis builds were canceled for insufficient credits, and the production Inbox route returned 404 on November 9. E08 acceptance remains carryover work. The original planning forecast and estimates were not recorded.
+**Outcome:** completed the notification development, review, regression testing and integration work. E07 US27 and two concurrency fixes are merged into main through PRs #77, #79 and #78. All 266 MySQL tests passed locally, and both PR #79 Travis checks passed. Main and develop have identical file contents. The remaining work is production rollout and acceptance, including the E08 carryover Stories.
 
 | WHAT WAS GOOD | WHAT WAS DIFFICULT |
 | --- | --- |

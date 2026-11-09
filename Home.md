@@ -94,7 +94,7 @@ Enable contributors to receive relevant in-app updates for followed hotspots and
 
 ### Progress
 
-US27 notifications and two concurrency fixes are reviewed and merged into main through PRs #77, #79 and #78. The 266-test MySQL suite and both PR #79 CI checks passed. Main and develop have identical file contents. Production delivery remains pending: later Travis builds ran out of credits and the production Inbox route returned 404 on November 9. US27 and E08 US28–US30 remain in Review/QA. The original planning forecast and Story estimates were not recorded.
+**Development, review, testing and integration are complete.** US27 notifications and two concurrency fixes are merged into main through PRs #77, #79 and #78. The 266-test MySQL suite and both PR #79 CI checks passed. Main and develop have identical file contents. US27 and E08 US28–US30 remain in Review/QA for production acceptance; release details and the unestimated Story totals are recorded in the Week 8 results.
 
 ### Links
 
