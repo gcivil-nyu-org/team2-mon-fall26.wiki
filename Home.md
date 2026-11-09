@@ -1,7 +1,9 @@
 # Connect NYC — Weekly Project Log
 
 This page records each week's sprint goal and provides links to the team's work.
+
 - [Daily Scrum Notes](https://docs.google.com/spreadsheets/d/1Yp4W8BOdUJ5yKbNnxlUhwDWMsM6uHoPWwEsIgHyb_u8/edit?gid=0#gid=0)
+- [Current Project Status — Epics, Stories and Release](Project-Status)
 
 ## Week 3 — Requirements & User Stories
 
@@ -83,3 +85,24 @@ E05, E06, E07 US25/US26 and E08 US28–US30 are merged into main. The integrated
 - [Sprint Retrospectives — Weekly Archive](Sprint-Retrospectives)
 - [ZenHub — Week 7 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUw)
 - [Production application](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
+
+## Week 8 — Followed Hotspot Notifications (November 3–9)
+
+### Sprint Goal
+
+Enable contributors to receive relevant in-app updates for followed hotspots and open the related review, availability report or discussion. Carry forward E08 production acceptance.
+
+### Progress
+
+US27 notifications and two concurrency fixes are reviewed and merged into main through PRs #77, #79 and #78. The 266-test MySQL suite and both PR #79 CI checks passed. Main and develop have identical file contents. Production delivery remains pending: later Travis builds ran out of credits and the production Inbox route returned 404 on November 9. US27 and E08 US28–US30 remain in Review/QA. The original planning forecast and Story estimates were not recorded.
+
+### Links
+
+- [Week 8 Milestone — Sprint Goal and To-do Checklist](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/4)
+- [Week 8 Presentation — Required Eight-Part Sequence](Week-8-Sprint-Plan)
+- [Week 8 Retrospective](Week-8-Sprint-Retrospective)
+- [E07 — Following and Notifications](E07-Following-and-Notifications)
+- [Current Project Status](Project-Status)
+- [ZenHub — Week 8 Sprint and Story Status](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUx)
+- [ZenHub Board — Product Backlog](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
+- [Sprint Retrospectives — Weekly Archive](Sprint-Retrospectives)
