@@ -5,6 +5,7 @@ This page records each week's sprint goal and provides links to the team's work.
 - [Daily Scrum Notes](https://docs.google.com/spreadsheets/d/1Yp4W8BOdUJ5yKbNnxlUhwDWMsM6uHoPWwEsIgHyb_u8/edit?gid=0#gid=0)
 - [Current Project Status — Epics, Stories and Release](Project-Status)
 - [Testing Guide — Scenario Coverage and Final Validation](Testing-Guide)
+- [Testing Document — Google Docs for the Class](https://docs.google.com/document/d/1RbQKHzmnVlltGw1ojPHgFF4fweVBL6OCjVZ9zQqBzek/edit?usp=sharing)
 
 ## Week 3 — Requirements & User Stories
 
@@ -108,7 +109,7 @@ Enable contributors to receive relevant in-app updates for followed hotspots and
 - [ZenHub Board — Product Backlog](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
 - [Sprint Retrospectives — Weekly Archive](Sprint-Retrospectives)
 
-## Week 9 — Testing Preparation and Final Integration (November 10–16)
+## Week 9 — Testing Party Preparation and Final Integration (November 10–16)
 
 ### Sprint Goal
 
@@ -118,16 +119,19 @@ Prepare Connect NYC for the testing party and final delivery by documenting the 
 
 **This week we improved the full NYC map with clustering:** all plotted locations participate in numbered groups, which expand as users zoom in. Search, filters and individual hotspot selection remain available across the 3,319-record dataset. Clustering (PR #82) and forum moderation (PR #83) reached main through PR #85; PR #86 repaired the static-asset test. Main build #77 passes **294 tests with 98% reported coverage**, and production now loads clustering.
 
-The Testing Document is complete with 59 scenarios across all eight Epics. All 31 existing User Stories are closed; US27–US30 closed in Week 8. Final work focuses on interactive acceptance, recording test results and resolving testing-party feedback.
+The current Google Testing Document lists **seven test accounts and 57 scenarios** across all eight Epics. This week's presentation follows the Testing Party sequence: PO-led production demonstration and testing instructions, supported by Scrum Master forecast, closed points, velocity and retrospective. The format is **12 minutes plus 3 minutes of Q&A**, and main coverage is **98%**, above the required **85%**. All 31 existing User Stories are closed. Final work focuses on account readiness, interactive acceptance, recording test results and resolving feedback.
 
 ### Links
 
 - [Week 9 Milestone — Sprint Goal and Checklist](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/5)
 - [Week 9 Sprint Goal and Final-Delivery To-do List](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/84)
 - [ZenHub — Week 9 Sprint, Completed PRs and Remaining Checklist](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUy)
-- [Week 9 Presentation — Required Eight-Part Sequence](Week-9-Sprint-Plan)
+- [Testing Document — Application, Repository, Test Accounts and Scenarios](https://docs.google.com/document/d/1RbQKHzmnVlltGw1ojPHgFF4fweVBL6OCjVZ9zQqBzek/edit?usp=sharing)
+- [Week 9 Presentation — Testing Party Sequence and Page Links](Week-9-Sprint-Plan)
 - [Map Clustering — Full NYC Map and User Interaction](Week-9-Sprint-Plan#map-clustering--e01--us01)
 - [Week 9 Retrospective](Week-9-Sprint-Retrospective)
 - [Testing Guide — Coverage and Supplemental Cases](Testing-Guide)
+- [Testing Scope — What to Test and What Not to Test](Testing-Guide#what-to-test)
+- [ZenHub — Team Velocity](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/velocity)
 - [Current Project Status](Project-Status)
 - [ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)

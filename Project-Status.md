@@ -13,7 +13,7 @@
 | Main CI | [Build #77 / 279201816](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279201816) passed on November 16: 294 tests and 98% reported coverage. Both PR #86 checks also passed. |
 | New increment | All 294 tests pass locally on isolated MySQL 8.4 with production manifest storage; formatting, lint, migration consistency and static-file collection pass. |
 | Production observations, November 16 | The map now serves the clustering script and stylesheet; the API returns 3,319 hotspots. Earlier public checks also verified the forum and anonymous Inbox sign-in redirect. These are public-route checks, not a complete interactive acceptance run. |
-| Testing preparation | Completed 59-scenario Testing Document covering E01–E08; six supplemental map/forum-moderation cases are recorded in the Wiki. Manual execution results are still to be collected. |
+| Testing preparation | [Current Google Testing Document](https://docs.google.com/document/d/1RbQKHzmnVlltGw1ojPHgFF4fweVBL6OCjVZ9zQqBzek/edit?usp=sharing): seven test accounts and 57 scenarios across E01–E08. Six supplemental cases and testing boundaries are in the Wiki. Production account verification and manual execution results must be recorded. |
 
 ## Epics and Stories
 

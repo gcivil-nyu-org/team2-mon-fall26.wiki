@@ -1,115 +1,147 @@
-# Week 9 — Sprint Plan and Results
+# Week 9 — Testing Party Preparation and Sprint Demo
 
 **Connect NYC · November 10–16, 2026**
 
-[Sprint Goal — Milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/5) · [ZenHub Week 9 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUy) · [Retrospective](Week-9-Sprint-Retrospective) · [Testing Guide](Testing-Guide) · [Project Status](Project-Status)
+[Testing Document — Google Docs](https://docs.google.com/document/d/1RbQKHzmnVlltGw1ojPHgFF4fweVBL6OCjVZ9zQqBzek/edit?usp=sharing) · [Testing Guide and Scope](Testing-Guide) · [Sprint Goal in ZenHub](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/issues/gh/gcivil-nyu-org/team2-mon-fall26/84) · [Retrospective](Week-9-Sprint-Retrospective)
 
-[Sprint Goal and Final-Delivery Checklist — #84](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/84)
+**Format:** 12-minute presentation and 3-minute Q&A. The Product Owner presents the product and testing instructions. The Scrum Master assists and presents the sprint metrics and retrospective.
 
-**Result:** the team prepared 59 manual test scenarios across all eight Epics, added clustering across the main map, and extended shared moderation to forum content. These improvements reached main through PR #85; PR #86 fixed the static-asset test that blocked CI. Main build #77 passes all 294 tests, and the production map now loads clustering. All 31 existing User Stories are closed. Recording testing-party results and resolving feedback are the final follow-up work.
+**Outcome:** the current Google document lists seven test accounts and 57 scenarios across all eight Epics. Clustering and forum moderation are in main. Main build #77 passes 294 tests, the main coverage badge reports 98%, and production displays numbered map clusters. The testing party focuses on executing scenarios and recording feedback.
 
-## 1. CI and Coverage — Scrum Master
+## Presentation order
 
-[![Travis main](https://app.travis-ci.com/gcivil-nyu-org/team2-mon-fall26.svg?branch=main)](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds)
-[![Coveralls develop](https://coveralls.io/repos/github/gcivil-nyu-org/team2-mon-fall26/badge.svg?branch=develop)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop)
+| Step | Presenter | Content | Page to show |
+| --- | --- | --- | --- |
+| 1 | Product Owner | Green default-branch CI badge | [GitHub main README](https://github.com/gcivil-nyu-org/team2-mon-fall26/tree/main#readme) |
+| 2 | Product Owner | Main coverage badge; minimum 85% | [Coveralls — main](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=main) |
+| 3 | Product Owner | Production release and main build history | [Main build #77](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279201816), [Travis history](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds), [production](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/) |
+| 4 | Product Owner | How the sprint moves the project forward | Section 4 below |
+| 5 | Product Owner | Sprint Goal in ZenHub | [Week 9 goal card](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/issues/gh/gcivil-nyu-org/team2-mon-fall26/84) |
+| 6 | Product Owner | Live production demonstration | [Production application](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/) |
+| 7 | Product Owner | Connect the demonstration to the Sprint Goal | Section 7 below |
+| 8 | Product Owner | Testing-party focus: what to test and what not to test | [Google Testing Document](https://docs.google.com/document/d/1RbQKHzmnVlltGw1ojPHgFF4fweVBL6OCjVZ9zQqBzek/edit?usp=sharing), [Wiki Testing Guide](Testing-Guide) |
+| 9 | Scrum Master | Sprint Forecast | [Nov 10–16 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUy) |
+| 10 | Scrum Master | Points Actually Closed and completed functions | The same Sprint, then section 10 below |
+| 11 | Scrum Master | Team Velocity report | [ZenHub Team Velocity](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/velocity) |
+| 12 | Scrum Master | Lessons Learned | [Week 9 Retrospective](Week-9-Sprint-Retrospective) |
+| 13 | Product Owner | Likely next Sprint Goal | Section 13 below |
 
-The latest verified passing main build, [#77 / 279201816](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279201816), ran **294 tests** and reported **98% coverage** on November 16 at main `66c8c12`. Both PR #86 checks also passed. Coverage reflects the configured `--source=.` scope, including test and migration files; it is not a manual acceptance percentage. The develop badge reflects that branch's separately reported coverage.
+## 1. Green CI Badge — Product Owner
 
-The release repair was also checked locally on isolated MySQL 8.4: all 294 tests, Black, Flake8, Django checks, migration consistency and static-file collection passed. The map asset test now resolves Django's actual static URLs, supporting both hashed production filenames and development filenames.
+[![Travis main](https://app.travis-ci.com/gcivil-nyu-org/team2-mon-fall26.svg?branch=main)](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279201816)
 
-## 2. Travis Build History — Scrum Master
+The repository's default branch is **main**. Its badge is passing, and verified main build #77 passed all **294 automated tests**. Open the main README and its build link.
 
-| Build | Date | Result |
-| --- | --- | --- |
-| [#68 / 279163642](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279163642) | November 10 | Passed on main `ecb2093`. |
-| [#69 / 279172372](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279172372) | November 11 | Passed: 266 tests, 99% reported coverage. |
-| [#70 / 279180908](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279180908) | November 12 | Canceled; the job log explicitly reports insufficient credits balance. |
-| [#71 / 279201629](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279201629) and [#72 / 279201700](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279201700) | November 16 | PR #85 and main each failed one map asset test because it expected unhashed filenames. |
-| [#74 / 279201775](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279201775) and [#75 / 279201779](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279201779) | November 16 | Both checks passed for repair PR #86. |
-| [#77 / 279201816](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279201816) | November 16 | Passed on main `66c8c12`: 294 tests and 98% reported coverage. |
+## 2. Main Coverage — Product Owner
 
-The November 16 test failure was fixed in PR #86. It is separate from the earlier November 12 credit-related cancellation.
+[![Coveralls main](https://coveralls.io/repos/github/gcivil-nyu-org/team2-mon-fall26/badge.svg?branch=main)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=main)
 
-## 3. Sprint Goal — Product Owner
+The **main** coverage badge reports **98%**, above the course requirement of **85%**. This uses the project's configured `--source=.` scope, including tests and migrations. Automated coverage and manual scenario results measure different things.
+
+## 3. Production Release and Main Build History — Product Owner
+
+| Release reference | Evidence |
+| --- | --- |
+| Main revision | [`66c8c12`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/66c8c12465eae4a56c078333cb1d6272350d5e97), containing the week's feature integration and CI repair. |
+| Passing main build | [#77 / 279201816](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279201816), November 16: 294 tests, 98% coverage, deployment stage run, final exit code 0. |
+| Production instance | [Connect NYC production](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/); the map renders numbered clusters across the 3,319-record dataset. |
+| Release changes | [#82 — clustering](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/82) and [#83 — forum moderation](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/83), promoted by [#85](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/85); CI repair [#86](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/86). |
+
+Show the passing main build and its deployment stage alongside production. The earlier #71/#72 asset-test failure was repaired in #86; both repair-PR checks and the subsequent main build passed.
+
+## 4. How This Sprint Moves the Project Forward — Product Owner
+
+- **Testing preparation:** the Google document gives classmates the application URL, repository URL, seven test accounts, and 57 scenarios with expected outcomes.
+- **Discovery at city scale:** clustering makes the full NYC map easier to explore while preserving search, filters and individual hotspot selection.
+- **Consistent moderation:** E05's workflow now covers discussion posts, comments and replies; E08 continues to own discussions.
+- **Release validation:** the production static-file test was repaired and main CI passes, providing an automated baseline for manual testing.
+
+## 5. Sprint Goal — Product Owner
 
 **Prepare Connect NYC for the testing party and final delivery by documenting the full user journey, improving map readability with the complete NYC dataset, and extending shared moderation to discussion content.**
 
-Show the [Week 9 milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/5), also available through the connected repository in ZenHub. This goal and work summary were recorded on November 16 from the week's delivery records; they are not a reconstructed point forecast.
+Show [Sprint Goal #84 in ZenHub](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/issues/gh/gcivil-nyu-org/team2-mon-fall26/84). The same goal is recorded in the [Week 9 milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/5).
 
-| Completed work | Related scope | Project value |
+Testing-party readiness includes seven usable production accounts: one for the professor, one for the TA, and five for classmates. Credentials are in the Google document. Verify production sign-in for each account before use and record the result.
+
+## 6. Production Live Demonstration — Product Owner
+
+Use the [production application](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/) and designated test content.
+
+| Journey | Live actions | Expected behavior |
 | --- | --- | --- |
-| Testing Document: 59 scenarios with actions and expected outcomes | E01–E08 | Gives testers a repeatable journey across public, contributor and administrator functions. |
-| [PR #82 — map clustering](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/82), promoted to main in #85 | E01 / US01 #8 | Groups nearby markers across the full NYC map; users zoom in to explore individual locations. |
-| [PR #83 — forum moderation](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/83), promoted to main in #85 | E05 / US19–US21 #29–#31 | Extends existing reporting, holds, administrator decisions and audit logs to posts, comments and replies. |
-| [PR #80 — branch synchronization](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/80) | Integration maintenance | Brings the released main history into develop before the final increment. |
-| [PR #85 — main promotion](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/85) and [PR #86 — CI repair](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/86) | Release validation | Integrates the week's improvements and restores passing checks with production static-file handling. |
-
-E08 continues to own discussions; E05 provides their shared moderation. No duplicate discussion or review Stories were introduced.
+| Discovery and clustering | Expand a numbered cluster, select a hotspot, search/filter, and open a profile. | Less marker overlap; consistent selection, filters and hotspot details. |
+| Accounts and contributions | Sign in, submit/edit a review, mark another user's review helpful, and report availability. | Validation, ownership and visible feedback work; ratings remain separate from availability. |
+| Following and notifications | Follow a hotspot; generate an eligible event with a second test account; open Inbox and its notification. | The correct user receives an update and reaches the related content. |
+| Discussions and moderation | Create a topic/comment, flag designated content, and show the decision using an authorized administrator session. | Shared moderation controls visibility and records decisions. |
 
 ### Map Clustering — E01 / US01
 
-**All plotted locations on the main map now participate in clustering.** With 3,319 hotspot records in the full NYC dataset, this makes dense areas easier to browse and select.
+**All plotted locations on the main map participate in clustering.** With 3,319 hotspot records, this makes dense areas easier to browse and select.
 
-- At a citywide zoom level, nearby map markers appear as numbered clusters.
-- Clicking a cluster or zooming in expands it into smaller groups and individual location pins. Zooming out groups nearby pins again.
-- Search and filters determine which hotspots appear; clustering applies to those matching results.
-- Selecting a hotspot from the chooser reveals its marker and opens its popup, connecting the map to the correct hotspot details.
-- Locations shared by multiple hotspot records retain a popup listing the separate records. A hotspot profile keeps its single-location map.
+- Nearby markers appear as numbered clusters at citywide zoom levels.
+- Clicking a cluster or zooming in expands it into smaller groups and individual pins; zooming out groups nearby markers again.
+- Search and filters control displayed results; clustering applies to those matching locations.
+- Choosing a hotspot reveals its marker and opens its popup.
+- Shared-coordinate popups retain separate hotspot choices; the profile retains its single-location map.
 
-**User journey:** open Explore map → select a numbered cluster → zoom in → choose a hotspot → open its profile. Apply a borough or provider filter to explore a smaller set of clustered results.
+## 7. Demonstration Results and the Sprint Goal — Product Owner
 
-This improves the existing US01 map experience and does not create a new estimated Story or duplicate its earlier points.
+The clustered map demonstrates the goal of making the complete dataset usable. Shared forum moderation demonstrates consistent handling of community content. The testing document turns these features into repeatable tasks, including successful actions, invalid input, permissions and empty states.
 
-## 4. Production Live Demonstration — Product Owner
+Development integration, the testing document and automated checks are complete. Account-readiness verification and manual execution supply the remaining readiness checks and feedback for final delivery.
 
-[Open production](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/).
+## 8. Testing-Party Focus — Product Owner
 
-| Sequence | Show | Explain |
+Open the [Google Testing Document](https://docs.google.com/document/d/1RbQKHzmnVlltGw1ojPHgFF4fweVBL6OCjVZ9zQqBzek/edit?usp=sharing) and [Wiki Testing Guide](Testing-Guide). The online document has **57 scenarios**; the Wiki adds six clustering/forum-moderation cases.
+
+**What to test:** discovery and clustering; account validation and sign-in; review creation/editing/deletion and helpful votes; availability and reliability; following and notifications; discussion topics/replies/votes; administrator data maintenance and moderation using authorized accounts and designated records. Include invalid input, ownership restrictions, duplicates, empty states and navigation between related features.
+
+**What not to test:** physical Wi-Fi speed or connectivity; completeness or real-time accuracy of third-party source data; unimplemented seating/accessibility tags, scheduled synchronization, and email/SMS/push notification channels. Load testing and automated security scanning are outside this classroom functional session.
+
+Use your own test contributions. Administrator import, editing, retirement and removal scenarios use team-designated test records. Record steps, expected versus actual outcomes, and the affected page for defects. One team member shares the Google document link with the class; this Wiki supplies supplemental scope and release information.
+
+## 9. Sprint Forecast — Scrum Master
+
+**Original Week 9 planning forecast: not recorded.** This week focused on existing-feature improvements and testing preparation; no points are assigned retrospectively.
+
+Show the [Nov 10–16 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUy). Its recorded PR/checklist items are unestimated, so ZenHub cannot generate a point burndown for this sprint.
+
+## 10. Points Actually Closed — Scrum Master
+
+**New estimated Story points closed this week: 0 recorded. All 31 existing User Stories are closed cumulatively.** Improvements to closed Stories are not counted twice.
+
+| Story / scope | Completed work | Accounting |
 | --- | --- | --- |
-| 1 | Open the full NYC map, expand a numbered cluster, select a hotspot, then apply a filter and open a profile. | Clustering makes 3,319 hotspot records easier to explore while preserving selection, search, filters and access to official details. |
-| 2 | On designated demo content, show ratings/reviews, availability and following. | Community feedback and personal follow lists support decisions beyond finding a location. |
-| 3 | Open Inbox using the designated contributor session and follow a notification to related content. | US27 connects followed hotspots to updates. The route now redirects anonymous visitors to sign-in rather than returning 404. |
-| 4 | Browse discussions and demonstrate a topic, reply and helpful vote. | US28–US30 support conversation while remaining separate from hotspot ratings. |
-| 5 | Open the Testing Guide. | Explain that 59 prepared scenarios cover normal, invalid-input, permission and empty-state cases. |
+| US01 / #8 | Full-map clustering, filtered clusters and selected-hotspot reveal through #82. | Existing Story improvement, promoted to main; no new estimate. |
+| US19–US21 / #29–#31 | Moderation extended to forum posts, comments and replies through #83. | Existing E05 scope extension, promoted to main; no new estimate. |
+| Release and testing preparation | Main promotion #85, CI repair #86, Google document and Wiki guidance. | Unestimated integration/testing work. |
+| US27–US30 / #37–#40 | Notifications, discussion topics, comments/replies and helpful forum votes. | Closed November 9 in Week 8; excluded from this week's points. |
 
-**Release check, November 16:** main `66c8c12` includes clustering, forum moderation and the CI repair; main build #77 passed. The production map now serves the clustering script and stylesheet, and its API returns 3,319 hotspots. Full interactive acceptance and the 59-case manual execution record remain separate from these read-only checks.
+## 11. Team Velocity — Scrum Master
 
-## 5. Sprint Forecast — Scrum Master
+Show [ZenHub → Reports → Team Velocity](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/velocity).
 
-**Original Week 9 Sprint Planning forecast: not recorded.** The week concentrated on improvements to existing functionality and testing preparation. No retrospective estimates are assigned to PRs or documentation tasks.
+| Sprint | Recorded closed points | Interpretation |
+| --- | ---: | --- |
+| Week 6 | 19 | Estimated Stories completed in that sprint. |
+| Week 7 | 11 | Recorded estimates closed; other completed work was unestimated. |
+| Week 8 | 0 recorded | Four closed Stories were unestimated. |
+| Week 9 | 0 recorded | Feature improvements and testing preparation were unestimated. |
 
-Use the [Week 9 milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/5) and [ZenHub November 10–16 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUy) to show the work. Sprint membership was reconciled on November 16: PRs #80, #82 and #83 are Closed; checklist #84 is In Progress for release validation and test execution. All four records are unestimated, so ZenHub cannot plot a point burndown. Completed PRs are not counted as new User Story points. US27–US30 closed on November 9 and stay in the Week 8 milestone.
+Velocity measures completed estimated work. Unestimated Stories, PRs and documentation remain visible in the work records but do not contribute points. Explain the live report with this context; PR counts, test counts and cumulative Story closure are separate metrics.
 
-## 6. Points Actually Closed — Scrum Master
+## 12. Lessons Learned — Scrum Master
 
-**New estimated User Story points closed during November 10–16: 0 recorded. All 31 existing User Stories are closed cumulatively.** This week delivered improvements to already closed Stories, rather than a new set of estimated Stories.
+Show the [Week 9 Retrospective](Week-9-Sprint-Retrospective), retained in the [retrospective archive](Sprint-Retrospectives).
 
-| Story / scope | Specific completed functionality | Accounting |
-| --- | --- | --- |
-| US01 / #8 | All plotted map locations now participate in clustering through PR #82, including filtered results and selected-hotspot reveal. | Promoted to main in #85; the Story's earlier points are not counted again. |
-| US19–US21 / #29–#31 | Existing moderation gained forum posts/comments/replies, holds, reporting and administrator decisions through PR #83. | Promoted to main in #85; no new estimate was recorded. |
-| US27 / #37 | Inbox, unread state, notification preferences and links to hotspot updates. | Closed November 9 in Week 8; unestimated. |
-| US28–US30 / #38–#40 | Discussion topics, comments/replies and helpful vote add/remove. | Closed November 9 in Week 8; unestimated. |
-| Testing preparation | 59 manual scenarios across E01–E08. | Documentation deliverable; not converted into story points. |
+- Realistic data volumes exposed map overlap and motivated clustering.
+- Shared moderation needs checks across visibility, replies, notifications and administrator decisions.
+- Production static-file settings exposed the hashed-filename mismatch in the test.
+- Test preparation, account readiness and recorded execution are separate deliverables. Capture estimates during planning so velocity is meaningful.
 
-Week 6's 19 points and Week 7's 11 points remain in their original sprint records. The cumulative closure count does not imply that unimplemented optional scope, such as seating/accessibility tags, has been delivered.
+## 13. Likely Next Sprint Goal — Product Owner
 
-## 7. Lessons Learned — Scrum Master
+**Use testing-party feedback to fix and retest the highest-impact defects, complete production acceptance, and prepare a stable final handoff.**
 
-[Week 9 Retrospective](Week-9-Sprint-Retrospective) · [Cumulative Retrospective Archive](Sprint-Retrospectives).
-
-- Realistic data volume matters: 3,319 hotspots made map readability a practical usability concern.
-- Reusing E05 for forum moderation kept reporting rules and administrator tools consistent.
-- A useful test guide includes permissions, invalid input, duplicates and empty states as well as successful actions.
-- Test with production static-file settings: asset URLs include content hashes after collection, so checks must resolve the actual URLs.
-- Record the deployed version and test results separately from development completion; reserve CI capacity for release verification.
-
-## 8. Likely Next Sprint Goal — Product Owner
-
-**Complete testing-party feedback and final release validation, fix the highest-impact defects, and prepare a stable production handoff.**
-
-1. Complete interactive production acceptance of clustering and forum moderation, and synchronize the CI repair back to develop.
-2. Execute the prepared scenarios and the supplemental map/moderation cases; record actual results and reproducible defects.
-3. Fix and retest high-priority issues, check the complete user journey, and update the final project documentation.
-
-Testing preparation, main integration and automated validation are complete. The production map serves clustering; recorded interactive acceptance, manual test execution and feedback resolution remain the final follow-up work.
+Execute the scenarios and supplemental cases, record actual outcomes, prioritize defects by user impact, verify fixes on production, and finish project documentation. Synchronize the main CI repair back to develop as release maintenance.
