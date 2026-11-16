@@ -103,20 +103,27 @@ Use your own test contributions. Administrator import, editing, retirement and r
 
 ## 9. Sprint Forecast — Scrum Master
 
-**Original Week 9 planning forecast: not recorded.** This week focused on existing-feature improvements and testing preparation; no points are assigned retrospectively.
+**Week 9 focused on preparing Connect NYC for the testing party through map usability improvements, shared moderation, release integration and testing preparation.**
 
-Show the [Nov 10–16 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUy). Its recorded PR/checklist items are unestimated, so ZenHub cannot generate a point burndown for this sprint.
+- **Map clustering — E01 / US01:** applied clustering to all plotted main-map locations in the 3,319-record dataset. Nearby hotspots appear as numbered groups, reducing marker overlap while preserving search, filters and individual hotspot selection. Delivered through [PR #82](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/82) and promoted to main in [PR #85](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/85).
+- **Shared forum moderation — E05 / US19–US21:** extended the existing workflow to discussion posts, comments and replies through [PR #83](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/83).
+- **Release stability:** integrated the improvements into main and repaired the production static-asset test through [PR #86](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/86).
+- **Testing preparation:** completed the Google testing document with 57 scenarios across all eight Epics and added Wiki guidance for clustering and forum moderation.
+
+**Forecast record:** these improvement, release and testing items were tracked without a numerical story-point forecast recorded during planning. The [Nov 10–16 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUy) contains unestimated PR/checklist items, so it has no point burndown. The delivered scope above is reported separately from planning estimates.
 
 ## 10. Points Actually Closed — Scrum Master
 
-**New estimated Story points closed this week: 0 recorded. All 31 existing User Stories are closed cumulatively.** Improvements to closed Stories are not counted twice.
+**This week delivered full-map clustering, expanded forum moderation, main release integration, a CI repair and the testing-party document.** Across the project, all 31 existing User Stories are closed.
 
-| Story / scope | Completed work | Accounting |
+| Story / scope | Completed this week | Delivery reference |
 | --- | --- | --- |
-| US01 / #8 | Full-map clustering, filtered clusters and selected-hotspot reveal through #82. | Existing Story improvement, promoted to main; no new estimate. |
-| US19–US21 / #29–#31 | Moderation extended to forum posts, comments and replies through #83. | Existing E05 scope extension, promoted to main; no new estimate. |
-| Release and testing preparation | Main promotion #85, CI repair #86, Google document and Wiki guidance. | Unestimated integration/testing work. |
-| US27–US30 / #37–#40 | Notifications, discussion topics, comments/replies and helpful forum votes. | Closed November 9 in Week 8; excluded from this week's points. |
+| US01 / #8 | Clustering across all plotted main-map locations, filtered clusters and selected-hotspot reveal. | [#82](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/82), promoted to main by [#85](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/85). |
+| US19–US21 / #29–#31 | Shared moderation extended to forum posts, comments and replies. | [#83](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/83), promoted to main by #85. |
+| Release integration and CI | Main promotion and repair of the manifest-hashed static-asset test. | [#85](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/85), [#86](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/86); main build #77 passes 294 tests with 98% coverage. |
+| Testing-party preparation | Google document with 57 scenarios across all eight Epics, plus Wiki guidance for testing scope and the new improvements. | [Testing document](https://docs.google.com/document/d/1RbQKHzmnVlltGw1ojPHgFF4fweVBL6OCjVZ9zQqBzek/edit?usp=sharing), [Testing Guide](Testing-Guide). Scenario preparation is complete; manual execution and account verification are tracked separately. |
+
+**Story-point accounting:** 0 newly estimated Story points were recorded this week because these deliveries were tracked as unestimated enhancements and release/testing work. Earlier Story estimates are not counted again. US27–US30 closed on November 9 and remain part of Week 8's results.
 
 ## 11. Team Velocity — Scrum Master
 
