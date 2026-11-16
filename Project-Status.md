@@ -8,22 +8,22 @@
 
 | Item | Current evidence |
 | --- | --- |
-| Main | `ecb2093`: includes notifications and the reviewed concurrency fixes. |
-| Develop | `5683888`: five commits ahead of main, including map clustering (PR #82) and forum moderation (PR #83). |
-| Main CI | Build #69 / 279172372 passed on November 11: 266 tests and 99% reported coverage. The later November 12 build #70 was canceled for insufficient credits. |
-| New increment | PR #82 reports 268 passing SQLite tests; PR #83's implementation commit reports 294, including 26 new forum-moderation tests. Current-develop CI and MySQL verification are not established by those reports. |
-| Production observations, November 16 | Map and forum HTTP 200; API returns 3,319 hotspots; anonymous Inbox request redirects to login. The map does not yet load the new clustering plugin. These are public-route checks, not a complete interactive acceptance run. |
+| Main | `66c8c12`: PR #85 promotes map clustering and forum moderation; PR #86 repairs the manifest-aware asset test. |
+| Develop | `5683888`: contains clustering and forum moderation; the main CI repair still needs synchronization. |
+| Main CI | [Build #77 / 279201816](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279201816) passed on November 16: 294 tests and 98% reported coverage. Both PR #86 checks also passed. |
+| New increment | All 294 tests pass locally on isolated MySQL 8.4 with production manifest storage; formatting, lint, migration consistency and static-file collection pass. |
+| Production observations, November 16 | The map now serves the clustering script and stylesheet; the API returns 3,319 hotspots. Earlier public checks also verified the forum and anonymous Inbox sign-in redirect. These are public-route checks, not a complete interactive acceptance run. |
 | Testing preparation | Completed 59-scenario Testing Document covering E01–E08; six supplemental map/forum-moderation cases are recorded in the Wiki. Manual execution results are still to be collected. |
 
 ## Epics and Stories
 
 | Epic | Completed scope | Final follow-up |
 | --- | --- | --- |
-| E01 — Finding a Wi-Fi Hotspot | Map, search, filters and profiles; Epic and Stories closed. | Deploy and regression-test this week's map clustering. |
+| E01 — Finding a Wi-Fi Hotspot | Map, search, filters and profiles; Epic and Stories closed. All plotted main-map locations now participate in clustering. | Record production acceptance of cluster expansion, filtering, selected-pin reveal and shared-location choices. |
 | E02 — Account Registration & Access | Registration, login/logout, contribution access and administrator permissions; closed. | Include permissions and invalid input in final regression testing. |
 | E03 — Rate & Review Hotspots | Ratings, reviews, ownership, deletion and helpful votes; closed. | Preserve the distinction between experience ratings and availability. |
 | E04 — Maintain Official Hotspot Data | Import, browse, edit, retirement and source labels; closed. | Recheck import validation and contribution preservation using test records. |
-| E05 — Moderate Community Content | Review moderation Stories US19–US21 are closed. Shared forum moderation is now implemented and merged into develop through PR #83. | Promote, deploy and verify the forum integration; the wider Epic remains open for this release work. |
+| E05 — Moderate Community Content | Review moderation Stories US19–US21 are closed. Shared forum moderation from PR #83 reached main in #85. | Verify the complete forum-moderation journey on production; the wider Epic remains open for this acceptance work. |
 | E06 — Availability & Reliability | US22–US24 are closed: reports, reliability/recency and sorting. | Optional seating/accessibility tags remain unimplemented in the broader Epic scope. They are not part of the completed 31-Story baseline. |
 | E07 — Follow Hotspots & Receive Updates | Epic and US25–US27 are closed; notifications are in main and the production Inbox route is available behind sign-in. | Recheck notification delivery, preferences and links during final regression testing. |
 | E08 — Discussion Forum | Epic and US28–US30 are closed: topics, comments/replies and helpful votes. | Include the discussion journey in final testing; shared moderation remains owned by E05. |
@@ -32,7 +32,7 @@
 
 Tracked in [Week 9 checklist #84](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/84).
 
-1. Validate and promote the latest develop increment, confirm production deployment, and verify clustering and forum moderation.
+1. Complete interactive production acceptance of clustering and forum moderation; synchronize the CI repair back to develop.
 2. Execute the prepared test scenarios, record actual outcomes and fix/retest high-impact defects.
 3. Finalize the production demonstration and handoff documentation.
 

@@ -116,7 +116,9 @@ Prepare Connect NYC for the testing party and final delivery by documenting the 
 
 ### Progress
 
-**Testing preparation is complete:** the Testing Document contains 59 scenarios across all eight Epics. Map clustering (PR #82) and forum moderation (PR #83) are merged into develop. All 31 existing User Stories are closed; US27–US30 closed in Week 8. Main CI passed 266 tests with 99% reported coverage on November 11. The new develop increment still needs production promotion, followed by execution of the prepared test cases and resolution of testing-party feedback.
+**This week we improved the full NYC map with clustering:** all plotted locations participate in numbered groups, which expand as users zoom in. Search, filters and individual hotspot selection remain available across the 3,319-record dataset. Clustering (PR #82) and forum moderation (PR #83) reached main through PR #85; PR #86 repaired the static-asset test. Main build #77 passes **294 tests with 98% reported coverage**, and production now loads clustering.
+
+The Testing Document is complete with 59 scenarios across all eight Epics. All 31 existing User Stories are closed; US27–US30 closed in Week 8. Final work focuses on interactive acceptance, recording test results and resolving testing-party feedback.
 
 ### Links
 
@@ -124,6 +126,7 @@ Prepare Connect NYC for the testing party and final delivery by documenting the 
 - [Week 9 Sprint Goal and Final-Delivery To-do List](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/84)
 - [ZenHub — Week 9 Sprint, Completed PRs and Remaining Checklist](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUy)
 - [Week 9 Presentation — Required Eight-Part Sequence](Week-9-Sprint-Plan)
+- [Map Clustering — Full NYC Map and User Interaction](Week-9-Sprint-Plan#map-clustering--e01--us01)
 - [Week 9 Retrospective](Week-9-Sprint-Retrospective)
 - [Testing Guide — Coverage and Supplemental Cases](Testing-Guide)
 - [Current Project Status](Project-Status)

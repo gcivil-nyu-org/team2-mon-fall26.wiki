@@ -25,7 +25,7 @@ The team's **Testing Document.pdf** is complete and contains **59 manual test sc
 
 - On November 16, public production map and forum pages returned HTTP 200; the hotspot API returned 3,319 records. `/inbox/` redirected an anonymous visitor to the login page.
 - US27 was promoted to main through PR #78 on November 9. The PDF's earlier note that production promotion is pending is superseded by this update. End-to-end notification testing still requires a signed-in test session and an eligible event from another contributor.
-- Map clustering (PR #82) and forum moderation (PR #83) are merged into develop `5683888`. Main remains `ecb2093`; validate these new cases on the matching development/integration build, then repeat after production rollout.
+- Map clustering (PR #82) and forum moderation (PR #83) reached main through PR #85. Main `66c8c12` also includes the PR #86 asset-test repair; build #77 passes 294 tests. Production now serves the clustering script and stylesheet. Execute the supplemental cases on the production release and record actual outcomes.
 - Use designated test records for administrator import, retirement and content-removal scenarios. Keep ordinary project contributions intact.
 
 ## Supplemental cases for this week's changes
@@ -34,7 +34,7 @@ These six cases supplement the original 59-scenario document and cover the newly
 
 | ID | Action | Expected outcome |
 | --- | --- | --- |
-| W9-01 | Open the full map, select a numbered cluster and zoom in. | Nearby hotspots group at wider zoom levels and become individually accessible as the view expands. |
+| W9-01 | Open the full map, select a numbered cluster, zoom in/out, then apply a borough or provider filter. | All plotted locations participate in clustering; nearby markers group at wider zoom levels and become individually accessible as the view expands. After filtering, only matching locations appear in the clusters. |
 | W9-02 | Choose a hotspot from the result selector, then test records sharing coordinates. Open a hotspot profile. | The selected pin is revealed, each shared-location record remains selectable, and the profile retains its single marker. |
 | W9-03 | Submit forum content that triggers a configured hold; view it as its author and another user. | The author sees its held state, other users cannot read it, and an administrator can inspect it in the shared queue. |
 | W9-04 | Flag another user's forum post/comment/reply; try a self-flag and a duplicate. | Valid flags reach E05; invalid attempts are rejected. The same reporting policy applies across content types. |
