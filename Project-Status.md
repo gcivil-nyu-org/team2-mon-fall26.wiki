@@ -25,10 +25,12 @@
 | E04 — Maintain Official Hotspot Data | Import, browse, edit, retirement and source labels; closed. | Recheck import validation and contribution preservation using test records. |
 | E05 — Moderate Community Content | Review moderation Stories US19–US21 are closed. Shared forum moderation is now implemented and merged into develop through PR #83. | Promote, deploy and verify the forum integration; the wider Epic remains open for this release work. |
 | E06 — Availability & Reliability | US22–US24 are closed: reports, reliability/recency and sorting. | Optional seating/accessibility tags remain unimplemented in the broader Epic scope. They are not part of the completed 31-Story baseline. |
-| E07 — Follow Hotspots & Receive Updates | US25–US27 are closed; notifications are in main and the production Inbox route is available behind sign-in. | Recheck notification delivery, preferences and links during final regression testing. |
-| E08 — Discussion Forum | US28–US30 are closed: topics, comments/replies and helpful votes. | Include the discussion journey in final testing; shared moderation remains owned by E05. |
+| E07 — Follow Hotspots & Receive Updates | Epic and US25–US27 are closed; notifications are in main and the production Inbox route is available behind sign-in. | Recheck notification delivery, preferences and links during final regression testing. |
+| E08 — Discussion Forum | Epic and US28–US30 are closed: topics, comments/replies and helpful votes. | Include the discussion journey in final testing; shared moderation remains owned by E05. |
 
 ## Final delivery priorities
+
+Tracked in [Week 9 checklist #84](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/84).
 
 1. Validate and promote the latest develop increment, confirm production deployment, and verify clustering and forum moderation.
 2. Execute the prepared test scenarios, record actual outcomes and fix/retest high-impact defects.

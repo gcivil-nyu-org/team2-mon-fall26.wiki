@@ -4,6 +4,8 @@
 
 [Sprint Goal — Milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/5) · [ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) · [Retrospective](Week-9-Sprint-Retrospective) · [Testing Guide](Testing-Guide) · [Project Status](Project-Status)
 
+[Sprint Goal and Final-Delivery Checklist — #84](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/84)
+
 **Result:** testing preparation is complete. The team prepared 59 manual test scenarios covering all eight Epics and merged two final improvements into develop: map clustering and shared forum moderation. All 31 existing User Stories are closed. Releasing this week's develop changes and recording the testing-party results are the next steps.
 
 ## 1. CI and Coverage — Scrum Master

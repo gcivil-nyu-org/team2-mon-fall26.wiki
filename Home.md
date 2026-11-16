@@ -121,6 +121,7 @@ Prepare Connect NYC for the testing party and final delivery by documenting the 
 ### Links
 
 - [Week 9 Milestone — Sprint Goal and Checklist](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/5)
+- [Week 9 Sprint Goal and Final-Delivery To-do List](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/84)
 - [Week 9 Presentation — Required Eight-Part Sequence](Week-9-Sprint-Plan)
 - [Week 9 Retrospective](Week-9-Sprint-Retrospective)
 - [Testing Guide — Coverage and Supplemental Cases](Testing-Guide)
