@@ -2,6 +2,8 @@
 
 **Connect NYC · November 3–9, 2026**
 
+**Sprint closing update, reconciled November 16:** the team closed US27–US30 on November 9. All four Week 8 Stories are closed and unestimated; no points are added retrospectively. The sections below preserve the earlier November 9 review snapshot. Main CI subsequently passed on November 10 and 11, and the production Inbox route was available behind sign-in on November 16. See [Current Project Status](Project-Status) for the latest release state.
+
 [Sprint Plan and Results](Week-8-Sprint-Plan) · [Milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/4) · [All Sprint Retrospectives](Sprint-Retrospectives)
 
 **Outcome:** completed the notification development, review, regression testing and integration work. E07 US27 and two concurrency fixes are merged into main through PRs #77, #79 and #78. All 266 MySQL tests passed locally, and both PR #79 Travis checks passed. Main and develop have identical file contents. The remaining work is production rollout and acceptance, including the E08 carryover Stories.

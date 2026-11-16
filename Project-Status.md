@@ -1,33 +1,37 @@
 # Connect NYC — Current Project Status
 
-**Updated November 9, 2026.** [Weekly Project Log](Home) · [Week 8 Sprint](Week-8-Sprint-Plan) · [ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
+**Updated November 16, 2026.** [Weekly Log](Home) · [Week 9 Results](Week-9-Sprint-Plan) · [Testing Guide](Testing-Guide) · [ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
 
-## Release
+**All 31 existing User Stories are closed in GitHub.** US27–US30 closed on November 9, completing the Week 8 Story scope. This week's work improves existing features and prepares the project for testing and final delivery.
 
-- Main: `ecb2093`; develop: `0234449`. Their file contents match after PRs #79 and #78.
-- Validation: 266 tests passed on MySQL 8.4; formatting, lint, system and migration checks passed. PR #79's branch and pull-request CI builds passed.
-- Production: the map and forum return HTTP 200; `/inbox/` returns HTTP 404 as checked on November 9. Main build 279149355 was canceled for insufficient Travis credits. The notification release is merged but has not passed production acceptance.
+## Release and validation
+
+| Item | Current evidence |
+| --- | --- |
+| Main | `ecb2093`: includes notifications and the reviewed concurrency fixes. |
+| Develop | `5683888`: five commits ahead of main, including map clustering (PR #82) and forum moderation (PR #83). |
+| Main CI | Build #69 / 279172372 passed on November 11: 266 tests and 99% reported coverage. The later November 12 build #70 was canceled for insufficient credits. |
+| New increment | PR #82 reports 268 passing SQLite tests; PR #83's implementation commit reports 294, including 26 new forum-moderation tests. Current-develop CI and MySQL verification are not established by those reports. |
+| Production observations, November 16 | Map and forum HTTP 200; API returns 3,319 hotspots; anonymous Inbox request redirects to login. The map does not yet load the new clustering plugin. These are public-route checks, not a complete interactive acceptance run. |
+| Testing preparation | Completed 59-scenario Testing Document covering E01–E08; six supplemental map/forum-moderation cases are recorded in the Wiki. Manual execution results are still to be collected. |
 
 ## Epics and Stories
 
-| Epic | Implementation / recorded closure | Remaining work |
+| Epic | Completed scope | Final follow-up |
 | --- | --- | --- |
-| E01 — Finding a Wi-Fi Hotspot | Map, search, filters and profiles implemented; Epic and its Stories closed. | Preserve discovery regressions. |
-| E02 — Account Registration & Access | Account flows and permissions accepted and closed. | Preserve sign-in and ownership protections. |
-| E03 — Rate & Review Hotspots | Ratings, written reviews, editing/deletion and helpful votes accepted and closed. | Preserve review visibility and moderation boundaries. |
-| E04 — Maintain Official Hotspot Data | Import, browse, edit, retirement and source labels accepted and closed. | Preserve official/community labels and non-destructive retirement. |
-| E05 — Moderate Community Content | US19–US21 closed for the implemented hotspot-review workflow. | The Epic's broader forum moderation integration remains separate; do not describe it as delivered. |
-| E06 — Availability & Reliability | US22–US24 closed: status reports, reliability/recency and sorting. | Seating/accessibility tags in the wider Epic description are not implemented. |
-| E07 — Follow Hotspots & Receive Updates | US25/US26 accepted and closed. US27 notification code, review and tests complete; merged into main. | Deploy and accept US27. E07 remains open. |
-| E08 — Discussion Forum | US28–US30 implemented and merged in Week 7. | Complete production topic/reply/vote acceptance. All three Stories remain in Review/QA. |
+| E01 — Finding a Wi-Fi Hotspot | Map, search, filters and profiles; Epic and Stories closed. | Deploy and regression-test this week's map clustering. |
+| E02 — Account Registration & Access | Registration, login/logout, contribution access and administrator permissions; closed. | Include permissions and invalid input in final regression testing. |
+| E03 — Rate & Review Hotspots | Ratings, reviews, ownership, deletion and helpful votes; closed. | Preserve the distinction between experience ratings and availability. |
+| E04 — Maintain Official Hotspot Data | Import, browse, edit, retirement and source labels; closed. | Recheck import validation and contribution preservation using test records. |
+| E05 — Moderate Community Content | Review moderation Stories US19–US21 are closed. Shared forum moderation is now implemented and merged into develop through PR #83. | Promote, deploy and verify the forum integration; the wider Epic remains open for this release work. |
+| E06 — Availability & Reliability | US22–US24 are closed: reports, reliability/recency and sorting. | Optional seating/accessibility tags remain unimplemented in the broader Epic scope. They are not part of the completed 31-Story baseline. |
+| E07 — Follow Hotspots & Receive Updates | US25–US27 are closed; notifications are in main and the production Inbox route is available behind sign-in. | Recheck notification delivery, preferences and links during final regression testing. |
+| E08 — Discussion Forum | US28–US30 are closed: topics, comments/replies and helpful votes. | Include the discussion journey in final testing; shared moderation remains owned by E05. |
 
-The existing 31 User Stories have **27 closed and 4 open** (#37–#40). Epic child-story percentages do not establish delivery of requirements outside those Stories. The four open Stories are implemented; their remaining work is deployment/acceptance, not a second implementation.
+## Final delivery priorities
 
-## Immediate backlog
+1. Validate and promote the latest develop increment, confirm production deployment, and verify clustering and forum moderation.
+2. Execute the prepared test scenarios, record actual outcomes and fix/retest high-impact defects.
+3. Finalize the production demonstration and handoff documentation.
 
-1. Resolve CI capacity and deploy the verified main release.
-2. Accept US27's production notification journey, including preferences and access controls.
-3. Accept E08 topics, comments/replies and vote add/remove in production.
-4. Record estimates and the initial forecast before the next Sprint starts.
-
-Previous sprint totals remain unchanged: Week 6 recorded 19 closed points; Week 7 recorded 11. Week 8 has no recorded planning forecast or story estimates. No retrospective points are assigned to merged PRs.
+Week 6 retains 19 closed points; Week 7 retains 11. Week 8's four remaining Stories were unestimated and closed on November 9. No new estimated User Story points closed during November 10–16; improvements to earlier Stories are not counted twice.

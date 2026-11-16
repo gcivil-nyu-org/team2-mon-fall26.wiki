@@ -2,6 +2,8 @@
 
 **Connect NYC · November 3–9, 2026**
 
+**Sprint closing update, reconciled November 16:** the team closed US27–US30 on November 9. All four Week 8 Stories are closed and unestimated; no points are added retrospectively. The sections below preserve the earlier November 9 review snapshot. Main CI subsequently passed on November 10 and 11, and the production Inbox route was available behind sign-in on November 16. See [Current Project Status](Project-Status) for the latest release state.
+
 [Milestone — Sprint Goal](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/4) · [ZenHub — Week 8 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUx) · [Retrospective](Week-8-Sprint-Retrospective) · [Current Project Status](Project-Status)
 
 **Sprint result:** the notification development, review, regression testing and integration work is complete. US27 is merged into main, with 266 passing MySQL tests. Production rollout and acceptance remain release follow-up work.

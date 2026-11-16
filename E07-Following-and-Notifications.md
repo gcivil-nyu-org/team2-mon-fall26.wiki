@@ -2,7 +2,7 @@
 
 [Epic #7](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/7) · [US27 #37](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/37) · [Week 8 Results](Week-8-Sprint-Plan)
 
-Following and the personal hotspot list (US25/US26) passed production acceptance on November 2. Notifications (US27) are implemented, reviewed and merged into main; deployment and production acceptance remain pending as of November 9.
+Following and the personal hotspot list (US25/US26) passed production acceptance on November 2. Notifications (US27) are implemented, reviewed and merged into main. The team closed US27 on November 9; all three E07 Stories are closed.
 
 ## Implemented user interactions
 
@@ -25,4 +25,6 @@ The implemented alert thresholds are three distinct latest Unavailable reports w
 
 PR #79 fixed duplicate unread summaries and duplicate outage alerts under simultaneous MySQL requests. The two regressions fail before the fix and pass afterward; the complete suite passes 266 tests. PR #79 CI passed, and PR #78 promoted the same file contents to main.
 
-The production Inbox route returned 404 on November 9, and the new main build was canceled for insufficient Travis credits. US27 therefore remains in Review/QA until deployment and the production notification journey are verified.
+The earlier November 9 check returned 404 for the production Inbox. That observation is superseded: on November 16, `/inbox/` redirected anonymous visitors to the login page. Main build #69 passed 266 tests on November 11. Notification delivery and preferences are included in the final [Testing Guide](Testing-Guide); route availability alone is not a new end-to-end test result.
+
+The November 15 forum-moderation increment in develop extends moderation notices to discussion content and delays follower announcements for held discussions until approval. Its production promotion is tracked in [Week 9 Results](Week-9-Sprint-Plan).

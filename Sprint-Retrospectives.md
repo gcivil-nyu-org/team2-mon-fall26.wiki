@@ -9,5 +9,6 @@ The team records each sprint's outcome, what went well, difficulties and actions
 | Week 6 — October 20–26, 2026 | Account access, hotspot reviews and official-data administration | [Week 6 Retrospective](Week-6-Sprint-Retrospective) |
 | Week 7 — October 27–November 2, 2026 | Moderation, availability, following and discussions | [Week 7 Retrospective](Week-7-Sprint-Retrospective) |
 | Week 8 — November 3–9, 2026 | Followed-hotspot notifications, concurrency fixes and release validation | [Week 8 Retrospective](Week-8-Sprint-Retrospective) |
+| Week 9 — November 10–16, 2026 | Testing preparation, full-dataset map usability and shared forum moderation | [Week 9 Retrospective](Week-9-Sprint-Retrospective) |
 
 [Weekly Project Log](Home)

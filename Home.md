@@ -4,6 +4,7 @@ This page records each week's sprint goal and provides links to the team's work.
 
 - [Daily Scrum Notes](https://docs.google.com/spreadsheets/d/1Yp4W8BOdUJ5yKbNnxlUhwDWMsM6uHoPWwEsIgHyb_u8/edit?gid=0#gid=0)
 - [Current Project Status — Epics, Stories and Release](Project-Status)
+- [Testing Guide — Scenario Coverage and Final Validation](Testing-Guide)
 
 ## Week 3 — Requirements & User Stories
 
@@ -94,7 +95,7 @@ Enable contributors to receive relevant in-app updates for followed hotspots and
 
 ### Progress
 
-**Development, review, testing and integration are complete.** US27 notifications and two concurrency fixes are merged into main through PRs #77, #79 and #78. The 266-test MySQL suite and both PR #79 CI checks passed. Main and develop have identical file contents. US27 and E08 US28–US30 remain in Review/QA for production acceptance; release details and the unestimated Story totals are recorded in the Week 8 results.
+**Development, review, testing and integration are complete.** US27 notifications and two concurrency fixes are merged into main through PRs #77, #79 and #78. The 266-test MySQL suite and both PR #79 CI checks passed. The team closed US27 and E08 US28–US30 on November 9. All four Week 8 Stories are closed and unestimated. Main and develop matched at the Week 8 release; [current status](Project-Status) records subsequent changes.
 
 ### Links
 
@@ -106,3 +107,22 @@ Enable contributors to receive relevant in-app updates for followed hotspots and
 - [ZenHub — Week 8 Sprint and Story Status](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUx)
 - [ZenHub Board — Product Backlog](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
 - [Sprint Retrospectives — Weekly Archive](Sprint-Retrospectives)
+
+## Week 9 — Testing Preparation and Final Integration (November 10–16)
+
+### Sprint Goal
+
+Prepare Connect NYC for the testing party and final delivery by documenting the full user journey, improving map readability with the complete NYC dataset, and extending shared moderation to discussion content.
+
+### Progress
+
+**Testing preparation is complete:** the Testing Document contains 59 scenarios across all eight Epics. Map clustering (PR #82) and forum moderation (PR #83) are merged into develop. All 31 existing User Stories are closed; US27–US30 closed in Week 8. Main CI passed 266 tests with 99% reported coverage on November 11. The new develop increment still needs production promotion, followed by execution of the prepared test cases and resolution of testing-party feedback.
+
+### Links
+
+- [Week 9 Milestone — Sprint Goal and Checklist](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/5)
+- [Week 9 Presentation — Required Eight-Part Sequence](Week-9-Sprint-Plan)
+- [Week 9 Retrospective](Week-9-Sprint-Retrospective)
+- [Testing Guide — Coverage and Supplemental Cases](Testing-Guide)
+- [Current Project Status](Project-Status)
+- [ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
