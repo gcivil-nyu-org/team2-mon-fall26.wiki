@@ -120,16 +120,22 @@ Show the [Nov 10–16 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26
 
 ## 11. Team Velocity — Scrum Master
 
-Show [ZenHub → Reports → Team Velocity](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/velocity).
+Show [ZenHub → Reports → Team Velocity](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/velocity), followed by the delivery summary below.
 
-| Sprint | Recorded closed points | Interpretation |
-| --- | ---: | --- |
-| Week 6 | 19 | Estimated Stories completed in that sprint. |
-| Week 7 | 11 | Recorded estimates closed; other completed work was unestimated. |
-| Week 8 | 0 recorded | Four closed Stories were unestimated. |
-| Week 9 | 0 recorded | Feature improvements and testing preparation were unestimated. |
+**Report scope:** the five consecutive weekly implementation sprints from October 13 to November 16, with **Closed** as the completed pipeline. Display Sprint columns without the duplicate Milestone columns. The earlier two-week analysis cycle and future empty sprints are outside this implementation comparison; Weeks 8 and 9 remain visible.
 
-Velocity measures completed estimated work. Unestimated Stories, PRs and documentation remain visible in the work records but do not contribute points. Explain the live report with this context; PR counts, test counts and cumulative Story closure are separate metrics.
+**Read the chart correctly:** ZenHub's current Velocity view includes **assumed estimates** for unestimated items. In this workspace, those items contribute one default unit each. These display values are not estimates recorded during Sprint Planning. The Sprint Burndown still identifies the items as **Not estimated**.
+
+| Sprint | Recorded estimated points closed | ZenHub displayed closed value | Completed delivery |
+| --- | ---: | ---: | --- |
+| Week 6 | 19 | 21, including two assumed units | All 11 Stories closed: account access, review contributions and official-data administration. |
+| Week 7 | 11 | 16, including five assumed units | All eight milestone Stories closed: moderation, availability/reliability, sorting and hotspot following. |
+| Week 8 | 0 recorded | 4 assumed units | All four Stories closed: US27 notifications and US28–US30 discussion topics, replies and helpful votes. |
+| Week 9 | 0 recorded | See the live report; tracked unestimated PRs use assumed units. | Map clustering, forum moderation, release integration, the CI repair and testing-party preparation. |
+
+**Delivery position:** all **31 existing User Stories are closed**. This week's five merged PRs are **#80, #82, #83, #85 and #86**; they are integration and improvement records, not five new User Stories. Main build #77 passes **294 tests**, the main coverage badge reports **98%**, and the online testing document contains **57 scenarios**. Account verification, recorded manual execution and testing-party feedback remain follow-up work in #84.
+
+The point-based chart and the delivery summary together show the transition from core feature implementation to refinement, testing and release preparation. Preserve the original forecast records and capture estimates for future work during planning.
 
 ## 12. Lessons Learned — Scrum Master
 
