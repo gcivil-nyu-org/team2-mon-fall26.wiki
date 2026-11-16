@@ -2,7 +2,7 @@
 
 **Connect NYC · November 10–16, 2026**
 
-[Sprint Goal — Milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/5) · [ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) · [Retrospective](Week-9-Sprint-Retrospective) · [Testing Guide](Testing-Guide) · [Project Status](Project-Status)
+[Sprint Goal — Milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/5) · [ZenHub Week 9 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUy) · [Retrospective](Week-9-Sprint-Retrospective) · [Testing Guide](Testing-Guide) · [Project Status](Project-Status)
 
 [Sprint Goal and Final-Delivery Checklist — #84](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/84)
 
@@ -60,7 +60,7 @@ E08 continues to own discussions; E05 provides their shared moderation. No dupli
 
 **Original Week 9 Sprint Planning forecast: not recorded.** The week concentrated on improvements to existing functionality and testing preparation. No retrospective estimates are assigned to PRs or documentation tasks.
 
-Use the [Week 9 milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/5) and [ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) to show the work. US27–US30 closed on November 9 and stay in the Week 8 milestone.
+Use the [Week 9 milestone](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/5) and [ZenHub November 10–16 Sprint](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUy) to show the work. Sprint membership was reconciled on November 16: PRs #80, #82 and #83 are Closed; checklist #84 is In Progress for release validation and test execution. All four records are unestimated, so ZenHub cannot plot a point burndown. Completed PRs are not counted as new User Story points. US27–US30 closed on November 9 and stay in the Week 8 milestone.
 
 ## 6. Points Actually Closed — Scrum Master
 
