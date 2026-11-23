@@ -135,3 +135,19 @@ The current Google Testing Document lists **seven test accounts and 57 scenarios
 - [ZenHub — Team Velocity](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/velocity)
 - [Current Project Status](Project-Status)
 - [ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
+
+## Week 10 — Testing Party Feedback and Fixes (November 17–23)
+
+### Sprint Goal
+
+Improve Connect NYC from Testing Party feedback by fixing reported defects, evaluating usability suggestions against the product scope, and verifying the resulting changes.
+
+### Progress
+
+We reviewed 22 reports. Seventeen are completed, two duplicates are linked to the neighborhood-filter fix, and three reports record the HTTPS deployment handoff, the accepted registration trade-off, and deferred suggestions. The combined fixes passed 380 MySQL tests and were verified on integration. The report records the production release status and the three selected Kudos.
+
+### Links
+
+- [Week 10 Testing Party Review — Bugs, Fixes, Product Decisions and Kudos](Week-10-Testing-Party-Review)
+- [Verified Develop Build](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279246746)
+- [Testing Document — Application, Test Accounts and Scenarios](https://docs.google.com/document/d/1RbQKHzmnVlltGw1ojPHgFF4fweVBL6OCjVZ9zQqBzek/edit?usp=sharing)
