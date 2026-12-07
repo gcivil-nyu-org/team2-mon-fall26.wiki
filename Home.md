@@ -151,3 +151,22 @@ We reviewed 22 reports. Seventeen are completed, two duplicates are linked to th
 - [Week 10 Testing Party Review — Bugs, Fixes, Product Decisions and Kudos](Week-10-Testing-Party-Review)
 - [Verified Develop Build](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279246746)
 - [Testing Document — Application, Test Accounts and Scenarios](https://docs.google.com/document/d/1RbQKHzmnVlltGw1ojPHgFF4fweVBL6OCjVZ9zQqBzek/edit?usp=sharing)
+
+## Week 11 — Explore Nearby Places and Personal Features (November 24–December 7)
+
+### Sprint Goal
+
+Help users decide where to go around a Wi-Fi hotspot by showing nearby cafes, libraries, bookstores and arts venues, and complete the personal features — user profiles, Near me and notification settings — for the final demonstration.
+
+### Progress
+
+**This week we added Explore nearby to every hotspot:** from the map preview or a hotspot profile, users can browse nearby cafes, libraries, bookstores, and galleries and museums within 500 m to 10 km, compare them on a list and map, and open each venue's website, its OpenStreetMap entry or directions from the hotspot. The places come from a documented OpenStreetMap snapshot of 4,082 locations stored in our own database, so no paid map service or live third-party request is needed. Explore nearby merged into develop through PR #116, and the full suite passes **401 tests on MySQL 8.4**.
+
+Users can also open **public profiles** with contributions, badges and recent activity, sort hotspots with **Near me** by distance from their location, and control each **notification category** and **light/dark mode** from a Settings page. These features, together with review replies and helpful/not-helpful votes, were released through PRs #113 and #114. All 31 existing User Stories remain closed; this week's work extends existing Epics.
+
+### Links
+
+- [Week 11 Milestone — Sprint Goal and Scope](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/6)
+- [Week 11 Sprint Goal — To-do Checklist](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/120)
+- [Week 11 Sprint Plan — Results and Next Goal](Week‐11‐Sprint‐Plan)
+- [Sprint Retrospectives — Weekly Archive](Sprint-Retrospectives)
