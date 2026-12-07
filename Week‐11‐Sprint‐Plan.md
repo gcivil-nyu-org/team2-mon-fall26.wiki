@@ -30,10 +30,10 @@ Show the corresponding builds in the [Travis build history](https://app.travis-c
 
 | Scope | Delivered implementation | Acceptance state |
 | --- | --- | --- |
-| E01 extension — Explore nearby | Nearby cafes, libraries, bookstores, galleries and museums from the map preview and hotspot profile. Category and 500 m–10 km radius filters, a distance-sorted list linked to map markers, and website, OpenStreetMap and directions links. | Merged into develop; production release pending. |
-| Nearby-place data | 4,082 OpenStreetMap places in a separate `places` table, with an import command, documented provenance and attribution. No paid map API and no live third-party requests. | Merged into develop; production import to be confirmed. |
+| E01 extension — Explore nearby | Nearby cafes, libraries, bookstores, galleries and museums from the map preview and hotspot profile. Category and 500 m–10 km radius filters, a distance-sorted list linked to map markers, and website, OpenStreetMap and directions links. | Released to production. |
+| Nearby-place data | 4,082 OpenStreetMap places in a separate `places` table, with an import command, documented provenance and attribution. No paid map API and no live third-party requests. | Released to production. |
 | User profiles | Public profile with contribution totals, badges and recent activity, linked from author names across the site. | Released to production. |
-| Near me | Sort hotspots by distance from the user's location, with distances and a location marker on the map. | Released; needs HTTPS (#97) on production. |
+| Near me | Sort hotspots by distance from the user's location, with distances and a location marker on the map. | Released to production. |
 | Notification settings and dark mode | Settings page with a switch for each notification category, and Light / Dark / Match my device themes. | Released to production. |
 
 Delivery PRs: [#116 — Explore nearby](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/116), [#113 — profiles, Near me and Settings](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/113), [#114 — promotion to main](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/114).
