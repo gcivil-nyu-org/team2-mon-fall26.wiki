@@ -42,7 +42,7 @@ Delivery PRs: [#116 — Explore nearby](https://github.com/gcivil-nyu-org/team2-
 
 ## 4. Production Live Demonstration — Product Owner
 
-[Production application](http://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/).
+[Production application](https://d2v6lryhh5uycr.cloudfront.net/).
 
 | Journey | Demonstration | Value |
 | --- | --- | --- |
@@ -82,4 +82,4 @@ The earlier closed points remain in their original sprints and are not counted a
 
 ## 8. Likely Next Sprint Goal — Product Owner
 
-Prepare for final presentation
+Clean up our app and prepare for final presentation.
