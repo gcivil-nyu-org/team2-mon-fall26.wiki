@@ -80,6 +80,77 @@ The earlier closed points remain in their original sprints and are not counted a
 - Keep merge, release and production verification as separate states in the board and Wiki.
 - Record estimates during planning, rather than reconstructing them afterward.
 
-## 8. Likely Next Sprint Goal — Product Owner
+## 8. Original PRD Review — MVP, MLP and Gaps — Product Owner
+
+[Original Project Definition Document](https://docs.google.com/document/d/1Bpvyomq1KfOqbgKwaN3tcIswioq2IG5DRxG9ulynEm0/edit?usp=sharing)
+
+**Summary:** we delivered **all 8 MVP features** and **5 of 7 MLP features in full**. One MLP feature is partially met, and one (accessibility and seating tags) was not built. We also delivered several features beyond the PRD, including a discussion forum, nearby places and Near me.
+
+### MVP — Minimum Viable Product
+
+| PRD feature | Status | What we delivered |
+| --- | --- | --- |
+| Interactive map of official NYC Wi-Fi hotspots | ✅ Achieved | Map of 3,319 official NYC Open Data hotspots, with clustering and separate choices for shared locations. |
+| Search/filter by borough, neighborhood and provider | ✅ Achieved | Free-text search plus borough, neighborhood, provider and access-type filters. |
+| Hotspot profile with official info | ✅ Achieved | Profile with location, provider, type and source dates. |
+| User accounts (sign up/login) | ✅ Achieved | Sign up, log in, log out, contributor and administrator roles, login cooldown. |
+| Source labeling (official vs. community) | ✅ Achieved | Official data and community feedback are visibly labeled on every profile. |
+| Users can rate hotspots | ✅ Achieved | 1–5 star ratings, one per user per hotspot, editable. |
+| Users can leave reviews | ✅ Achieved | Written reviews with edit and delete. |
+| Average ratings and reviews on profiles | ✅ Achieved | Average rating, "No ratings yet" state, and community reviews on each profile. |
+
+### MLP — Minimum Lovable Product
+
+| PRD feature | Status | What we delivered |
+| --- | --- | --- |
+| "Report unavailable" / "report working" | ✅ Achieved | Contributors report Working or Unavailable on each hotspot. |
+| Reliability score | ✅ Achieved, design changed | The score is based on recent availability reports (three or more people within 30 days) rather than ratings and reviews. Keeping it separate means a hotspot's experience rating doesn't distort whether it actually works. |
+| Sort by rating or reliability | ✅ Achieved | Sort by highest rating, lowest rating, reliability, and nearest to me. |
+| Helpful/upvote for reviews | ✅ Achieved | Helpful and not-helpful votes on reviews, plus replies. |
+| Accessibility and seating tags | ❌ Not built | Deferred. Reviews and discussions can describe seating and accessibility, but there are no structured tags or filters. |
+| Recent activity indicators | ⚠️ Partially met | Profiles show the latest availability report date and dated reviews, but there is no single "last reviewed" indicator. |
+| Follow hotspots and get notifications | ✅ Achieved | Follow and unfollow, an Inbox with unread counts, outage alerts, and per-category notification settings. |
+
+### Nice-to-Haves
+
+| PRD feature | Status | Notes |
+| --- | --- | --- |
+| AI assistant for natural-language search | 🔄 In progress | An AI-assisted discovery prototype is in development and not yet merged. |
+| Neighborhood-level connectivity analytics | ❌ Not built | Out of scope for this semester. |
+| Read-only MCP server | ❌ Not built | Out of scope for this semester. |
+| Wi-Fi availability visualization by neighborhood | ❌ Not built | Map clustering shows hotspot density, but there is no availability heat map. |
+
+### CRUD Features
+
+| Role | Create | Read | Update | Delete |
+| --- | --- | --- | --- | --- |
+| Admin | ✅ CSV import of official data | ✅ Hotspots, reviews and flagged content | ✅ Edit official hotspot fields. Moderation uses approve/remove instead of editing user text, to keep user content authentic. | ✅ Retire outdated hotspots (reviews kept) and remove violating content |
+| User | ✅ Accounts, ratings, reviews, replies, reports, discussions | ✅ Hotspots, ratings, reviews, profiles | ✅ Own reviews, ratings and forum posts | ✅ Own reviews, replies and forum posts |
+
+### Persona Gaps
+
+| Persona | Covered | Gaps |
+| --- | --- | --- |
+| Students | Search, reliability, outage reports, review comments, nearby libraries and cafes | No crowding reports |
+| Remote workers | Reliability scores, follow and outage alerts, nearby cafes | No seating or quiet tags, no crowding |
+| Job seekers | Reliability scores, recent reports | No hotspot operating hours (not in the official dataset) |
+| Tourists / visitors | Public browsing without login, borough and name search, Near me | No dedicated landmark search or translated interface |
+| Community admins | Moderation queue, flags, data import and retirement | No neighborhood analytics or underserved-area export |
+
+### Beyond the Original PRD
+
+Features we added that the PRD did not plan:
+
+- **Discussion forum** with topics, threaded replies and votes
+- **Shared moderation** with automatic checks, community flags and an administrator queue for reviews, replies and forum content
+- **Explore nearby:** cafes, libraries, bookstores and arts venues around each hotspot
+- **Near me:** sort hotspots by distance from the user's location
+- **Public user profiles** with badges and activity
+- **Settings and dark mode**
+- **Map clustering** for the full 3,319-hotspot dataset
+
+**Main gaps for future work:** accessibility and seating tags, crowding reports, a "last reviewed" indicator, neighborhood analytics, and the AI assistant.
+
+## 9. Likely Next Sprint Goal — Product Owner
 
 Clean up our app and prepare for final presentation.
