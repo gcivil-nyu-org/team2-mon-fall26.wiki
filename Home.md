@@ -169,4 +169,4 @@ Users can also open **public profiles** with contributions, badges and recent ac
 - [Week 11 Milestone — Sprint Goal and Scope](https://github.com/gcivil-nyu-org/team2-mon-fall26/milestone/6)
 - [Week 11 Sprint Goal — To-do Checklist](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/120)
 - [Week 11 Sprint Plan — Results and Next Goal](Week‐11‐Sprint‐Plan)
-- [Sprint Retrospectives — Weekly Archive](Sprint-Retrospectives)
+- [Sprint Retrospectives — Weekly Archive](Week‐11‐Sprint‐Retrospective)
