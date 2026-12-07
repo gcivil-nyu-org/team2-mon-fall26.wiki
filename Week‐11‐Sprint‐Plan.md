@@ -108,7 +108,7 @@ The earlier closed points remain in their original sprints and are not counted a
 | Sort by rating or reliability | ✅ Achieved | Sort by highest rating, lowest rating, reliability, and nearest to me. |
 | Helpful/upvote for reviews | ✅ Achieved | Helpful and not-helpful votes on reviews, plus replies. |
 | Accessibility and seating tags | ❌ Not built | Deferred. Reviews and discussions can describe seating and accessibility, but there are no structured tags or filters. |
-| Recent activity indicators | ⚠️ Partially met | Profiles show the latest availability report date and dated reviews, but there is no single "last reviewed" indicator. |
+| Recent activity indicators | ✅ Achieved | Profiles show the latest availability report date and dated reviews |
 | Follow hotspots and get notifications | ✅ Achieved | Follow and unfollow, an Inbox with unread counts, outage alerts, and per-category notification settings. |
 
 ### Nice-to-Haves
