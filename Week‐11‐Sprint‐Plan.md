@@ -73,7 +73,7 @@ The earlier closed points remain in their original sprints and are not counted a
 
 ## 7. Lessons Learned — Scrum Master
 
-[Cumulative Sprint Retrospectives](Sprint-Retrospectives).
+[Cumulative Sprint Retrospectives](Week‐11‐Sprint‐Retrospective).
 
 - Storing third-party place data locally keeps pages fast and avoids paid APIs and rate limits; it needs documented provenance and a clear refresh process.
 - Features that depend on deployment settings, such as Near me and HTTPS, need the deployment work planned alongside them.
