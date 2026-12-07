@@ -127,16 +127,6 @@ The earlier closed points remain in their original sprints and are not counted a
 | Admin | ✅ CSV import of official data | ✅ Hotspots, reviews and flagged content | ✅ Edit official hotspot fields. Moderation uses approve/remove instead of editing user text, to keep user content authentic. | ✅ Retire outdated hotspots (reviews kept) and remove violating content |
 | User | ✅ Accounts, ratings, reviews, replies, reports, discussions | ✅ Hotspots, ratings, reviews, profiles | ✅ Own reviews, ratings and forum posts | ✅ Own reviews, replies and forum posts |
 
-### Persona Gaps
-
-| Persona | Covered | Gaps |
-| --- | --- | --- |
-| Students | Search, reliability, outage reports, review comments, nearby libraries and cafes | No crowding reports |
-| Remote workers | Reliability scores, follow and outage alerts, nearby cafes | No seating or quiet tags, no crowding |
-| Job seekers | Reliability scores, recent reports | No hotspot operating hours (not in the official dataset) |
-| Tourists / visitors | Public browsing without login, borough and name search, Near me | No dedicated landmark search or translated interface |
-| Community admins | Moderation queue, flags, data import and retirement | No neighborhood analytics or underserved-area export |
-
 ### Beyond the Original PRD
 
 Features we added that the PRD did not plan:
