@@ -204,3 +204,9 @@ We use three browser windows side by side: **Visitor** (private window, not sign
 | Project management | Balancing new functionality with technical debt, testing and existing commitments. |
 
 **Final takeaway:** Throughout the semester, we learned that software engineering involves much more than implementing individual features. Delivering a complete application requires planning, communication, testing, integration, deployment and continuously adapting to changing requirements.
+
+### Project Conclusion
+
+**Connect NYC helps people decide which public Wi-Fi hotspot is worth the trip.** We delivered all eight MVP features and mapped 3,319 hotspots from NYC Open Data. Each hotspot profile separates official location details, user ratings and recent availability reports.
+
+A student near Bryant Park might see a five-star review from last month and an outage report from this morning. Both can be accurate. The student can ask the AI assistant for another hotspot near a library and follow the first one for updates. After trying the connection, the student can report whether it worked and help the next person decide where to go.
