@@ -191,19 +191,7 @@ We use three browser windows side by side: **Visitor** (private window, not sign
 
 [Sprint Retrospectives](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Sprint-Retrospectives) · [Testing Party Review](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-10-Testing-Party-Review)
 
-| **Topic** | **Lesson Learned** |
-|---|---|
-| Agile development | Breaking down large features into manageable user stories and adjusting priorities based on sprint progress. |
-| Sprint estimation | Understanding the importance of realistic story point estimates and accounting for dependencies between tasks. |
-| Team collaboration | Communicating changes, reviewing pull requests and coordinating work across interconnected features. |
-| Continuous integration | Using automated testing and linting to identify regressions before integrating changes. |
-| Software testing | Testing edge cases, permissions and interactions between features rather than only testing individual components. |
-| System design | Designing maintainable components that support additional functionality as the application grows. |
-| Deployment | Understanding the differences between local development and production environments. |
-| User feedback | Using feedback from testing parties to identify usability issues and improve the application. |
-| Project management | Balancing new functionality with technical debt, testing and existing commitments. |
-
-**Final takeaway:** Throughout the semester, we learned that software engineering involves much more than implementing individual features. Delivering a complete application requires planning, communication, testing, integration, deployment and continuously adapting to changing requirements.
+**Final takeaway:** Throughout the semester, we learned that software engineering involves much more than implementing individual features. A lot of our time was spent collaborating with the team, coordinating work across features that intertwined with one another, and approving pull requests. Delivering a complete application requires planning, communication, testing, integration, deployment and continuously adapting to changing requirements.
 
 ### Project Conclusion
 
