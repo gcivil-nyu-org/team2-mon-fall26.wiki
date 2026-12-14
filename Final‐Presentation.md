@@ -15,22 +15,10 @@ The application combines official NYC hotspot data with community-generated revi
 
 ## 2. Continuous integration and test coverage
 
-| **Item** | **Link** |
-|---|---|
-| CI and coverage badges | [GitHub Repository](https://github.com/gcivil-nyu-org/team2-mon-fall26) |
-| Test coverage | [Coveralls](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26) |
-| Develop branch coverage | [Coveralls — Develop](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop) |
-| Travis builds | [Travis CI Build History](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) |
+**CI — main:** [![Travis main](https://app.travis-ci.com/gcivil-nyu-org/team2-mon-fall26.svg?branch=main)](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds)
 
-**Coverage requirement:** Above 85%.
+**Coverage — develop:** [![Coveralls develop](https://coveralls.io/repos/github/gcivil-nyu-org/team2-mon-fall26/badge.svg?branch=develop)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop)
 
-**Reported coverage:** 99%.
-
-**CI pipeline:** Automated testing, linting, formatting checks and coverage reporting.
-
-- Show CI and coverage badges on the repository.
-- Show test coverage exceeding the required 85%.
-- Show passing Travis builds.
 
 ## 3. ZenHub and sprint performance
 
