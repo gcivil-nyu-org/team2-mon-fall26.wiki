@@ -78,13 +78,12 @@ Additional functionality developed throughout the semester includes:
 
 ## 5. Application walkthrough
 
-**Deployment:** [Connect NYC — Production Environment](http://d2v6lryhh5uycr.cloudfront.net)
 
 **Demo scenario:** A student looking for a reliable public Wi-Fi hotspot discovers a location, contributes feedback and interacts with other members of the Connect NYC community.
 
 The walkthrough will use multiple browser sessions to demonstrate interactions between visitors, registered users and administrators.
 
-| **Application Link** |  [Link](http://d2v6lryhh5uycr.cloudfront.net/) |
+| **Application Link** |  [Connect NYC](http://d2v6lryhh5uycr.cloudfront.net/) |
 
 | **Feature** | **Demonstration** |
 |---|---|
