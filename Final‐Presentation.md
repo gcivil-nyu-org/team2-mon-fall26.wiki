@@ -83,7 +83,7 @@ Additional functionality developed throughout the semester includes:
 
 The walkthrough will use multiple browser sessions to demonstrate interactions between visitors, registered users and administrators.
 
-| **Application Link** |  [Connect NYC](http://d2v6lryhh5uycr.cloudfront.net/) |
+| **Application Link** |  [ConnectNYC](http://d2v6lryhh5uycr.cloudfront.net/) |
 
 | **Feature** | **Demonstration** |
 |---|---|
