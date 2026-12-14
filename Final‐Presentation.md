@@ -10,9 +10,9 @@ Travis builds | Travis CI Build History
 
 **Connect NYC · Team 2 · Final Project Demo (December 14, 2026)**
 [[ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)]
-[[High Level Analysis](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis)
-[[High Level Design](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design)
-[[Production Application](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
+[[High Level Analysis](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis)]
+[[High Level Design](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design)]
+[[Production Application](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)]
 
 ## 1. Project overview
 
@@ -94,7 +94,7 @@ Additional functionality developed throughout the semester includes:
 
 ## 5. Application walkthrough
 
-**Deployment:** [[Connect NYC — Production Environment](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
+**Deployment:** [[Connect NYC — Production Environment] (http://d2v6lryhh5uycr.cloudfront.net)
 
 **Demo scenario:** A student looking for a reliable public Wi-Fi hotspot discovers a location, contributes feedback and interacts with other members of the Connect NYC community.
 
