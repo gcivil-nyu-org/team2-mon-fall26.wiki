@@ -191,7 +191,8 @@ We use three browser windows side by side: **Visitor** (private window, not sign
 
 [Sprint Retrospectives](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Sprint-Retrospectives) · [Testing Party Review](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-10-Testing-Party-Review)
 
-**Final takeaway:** Throughout the semester, we learned that software engineering involves much more than implementing individual features. A lot of our time was spent collaborating with the team, coordinating work across features that intertwined with one another, and approving pull requests. Delivering a complete application requires planning, communication, testing, integration, deployment and continuously adapting to changing requirements.
+**Final takeaway:** Throughout the semester, we learned that software engineering involves much more than implementing individual features. A lot of our time was spent collaborating with the team, coordinating work across features that intertwined with one another, and approving pull requests. Delivering a complete application requires planning, communication, testing, integration, deployment and continuously adapting to changing requirements. 
+   One major lesson we learned was to always collaborate early. The breakout rooms after each class were incredibly helpful in scoping out our work for the week and learning how to split up work so each feature could be completed succesfully on time. 
 
 ### Project Conclusion
 
