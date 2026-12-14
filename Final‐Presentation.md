@@ -55,6 +55,7 @@
 ### 4.1 Original system context diagram
 
 [Original High-Level Context Diagram](High-Level-Analysis#high-level-context-diagram)
+<img width="590" height="721" alt="Screenshot 2026-10-05 at 3 16 44 PM" src="https://github.com/user-attachments/assets/74eda9d0-0561-4cd5-a939-d20341d7f36e" />
 
 The original diagram had three parts: **users** (visitors and contributors) use the product, **administrators** manage data and community content, and **NYC Open Data** supplies official hotspot records. E01–E05 and E08 were MVP, E06 was a planned MLP enhancement, and E07 (following and notifications) was not in the diagram at all.
 
