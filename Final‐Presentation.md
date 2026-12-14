@@ -24,12 +24,32 @@ The application combines official NYC hotspot data with community-generated revi
 
 ## 2. Continuous integration and test coverage
 
-| **Item** | **Link** |
-|---|---|
-| CI and coverage badges | [[GitHub Repository](https://github.com/gcivil-nyu-org/team2-mon-fall26)](https://github.com/gcivil-nyu-org/team2-mon-fall26) |
-| Test coverage | [[Coveralls](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26) |
-| Develop branch coverage | [[Coveralls — Develop](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop) |
-| Travis builds | [[Travis CI Build History](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds)](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) |
+<table>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CI and coverage badges</td>
+      <td><a href="https://github.com/gcivil-nyu-org/team2-mon-fall26">GitHub Repository</a></td>
+    </tr>
+    <tr>
+      <td>Test coverage</td>
+      <td><a href="https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26">Coveralls</a></td>
+    </tr>
+    <tr>
+      <td>Develop branch coverage</td>
+      <td><a href="https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop">Coveralls — Develop</a></td>
+    </tr>
+    <tr>
+      <td>Travis builds</td>
+      <td><a href="https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds">Travis CI Build History</a></td>
+    </tr>
+  </tbody>
+</table>
 
 **Coverage requirement:** Above 85%.
 
