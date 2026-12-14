@@ -19,6 +19,7 @@ The application combines official NYC hotspot data with community-generated revi
 
 **Coverage — develop:** [![Coveralls develop](https://coveralls.io/repos/github/gcivil-nyu-org/team2-mon-fall26/badge.svg?branch=develop)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop)
 
+| Travis builds | [Travis CI Build History](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) |
 
 ## 3. ZenHub and sprint performance
 
