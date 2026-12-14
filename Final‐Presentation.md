@@ -142,16 +142,3 @@ The walkthrough will use multiple browser sessions to demonstrate interactions b
 | Project management | Balancing new functionality with technical debt, testing and existing commitments. |
 
 **Final takeaway:** Throughout the semester, we learned that software engineering involves much more than implementing individual features. Delivering a complete application requires planning, communication, testing, integration, deployment and continuously adapting to changing requirements.
-
-## 7. Presentation schedule
-
-| **Section** | **Duration** |
-|---|---|
-| Project overview | 1 minute |
-| CI and coverage | 1 minute |
-| ZenHub and sprint performance | 2 minutes |
-| Original proposal and final implementation | 3 minutes |
-| Live application walkthrough | 10 minutes |
-| Conclusions and lessons learned | 2 minutes |
-| Buffer | 1 minute |
-| **Total** | **20 minutes** |
