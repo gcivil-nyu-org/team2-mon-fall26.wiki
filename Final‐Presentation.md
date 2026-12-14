@@ -5,21 +5,33 @@
 
 [GitHub Repository](https://github.com/gcivil-nyu-org/team2-mon-fall26) · [ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) · [High Level Analysis](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis) · [High Level Design](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design) · [Production Application](http://d2v6lryhh5uycr.cloudfront.net)
 
-## 1. Project overview
+## 1. Project Overview
 
-**Connect NYC** is a community-driven web application that helps New York City residents, students, remote workers and visitors discover reliable public Wi-Fi hotspots.
+**Connect NYC** helps people in New York City find public Wi-Fi they can actually rely on.
 
-The application combines official NYC hotspot data with community-generated reviews, ratings, availability reports and discussions to help users make informed decisions about where to access public Wi-Fi.
+**The problem:** NYC publishes thousands of official Wi-Fi hotspot locations, but the official data only says where a hotspot *is*, not whether it works, how good it is, or whether it is a good place to sit and work. People travel to a hotspot and find it down, slow or crowded.
 
-**Target user base:** NYC residents, students, tourists, remote workers and individuals who rely on public internet access.
+**Our solution:** Connect NYC combines the official NYC Open Data hotspot records with clearly labeled community information: ratings and reviews, Working/Unavailable reports, a reliability score, discussions and nearby places to work or study. Users can search by place, find hotspots near them, ask an AI assistant in plain English, and follow hotspots to get notified when something changes.
 
-## 2. Continuous integration and test coverage
+**Who it is for:**
 
-**CI — main:** [![Travis main](https://app.travis-ci.com/gcivil-nyu-org/team2-mon-fall26.svg?branch=main)](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds)
+| User | Why they need it |
+| --- | --- |
+| Students | Dependable Wi-Fi for studying and online classes near campus, libraries and cafes. |
+| Remote workers | Reliable connections and places to work outside the home. |
+| Job seekers | Current information before travelling to complete applications or attend virtual interviews. |
+| Tourists and visitors | Wi-Fi near landmarks, without needing an account. |
+| Community administrators | Maintain official data and moderate community content. |
 
-**Coverage — develop:** [![Coveralls develop](https://coveralls.io/repos/github/gcivil-nyu-org/team2-mon-fall26/badge.svg?branch=develop)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop)
+## 2. Continuous Integration and Test Coverage
 
-| Travis builds | [Travis CI Build History](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) |
+**Main:** [![build](https://app.travis-ci.com/gcivil-nyu-org/team2-mon-fall26.svg?branch=main)](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) [![coverage](https://coveralls.io/repos/github/gcivil-nyu-org/team2-mon-fall26/badge.svg?branch=main)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=main)
+
+**Develop:** [![build](https://app.travis-ci.com/gcivil-nyu-org/team2-mon-fall26.svg?branch=develop)](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) [![coverage](https://coveralls.io/repos/github/gcivil-nyu-org/team2-mon-fall26/badge.svg?branch=develop)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop)
+
+- Every pull request and every push to develop and main runs on [Travis CI](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds): Black formatting, Flake8 linting, Django system and migration checks, and the full test suite on MySQL 8.4.
+- The suite has over 430 Django tests, plus Node tests for the AI assistant service. Coverage is **99%**, well above the required 85%.
+- A successful main build deploys automatically to AWS.
 
 ## 3. ZenHub and sprint performance
 
