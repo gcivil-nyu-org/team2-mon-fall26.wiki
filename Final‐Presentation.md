@@ -25,28 +25,52 @@
 
 ## 2. Continuous Integration and Test Coverage
 
-**Main:** [![build](https://app.travis-ci.com/gcivil-nyu-org/team2-mon-fall26.svg?branch=main)](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) [![coverage](https://coveralls.io/repos/github/gcivil-nyu-org/team2-mon-fall26/badge.svg?branch=main)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=main)
+**Main** [![build](https://app.travis-ci.com/gcivil-nyu-org/team2-mon-fall26.svg?branch=main)](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) [![coverage](https://coveralls.io/repos/github/gcivil-nyu-org/team2-mon-fall26/badge.svg?branch=main)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=main)
 
-**Develop:** [![build](https://app.travis-ci.com/gcivil-nyu-org/team2-mon-fall26.svg?branch=develop)](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) [![coverage](https://coveralls.io/repos/github/gcivil-nyu-org/team2-mon-fall26/badge.svg?branch=develop)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop)
+**Develop** [![build](https://app.travis-ci.com/gcivil-nyu-org/team2-mon-fall26.svg?branch=develop)](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) [![coverage](https://coveralls.io/repos/github/gcivil-nyu-org/team2-mon-fall26/badge.svg?branch=develop)](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop)
 
-- Every pull request and every push to develop and main runs on [Travis CI](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds): Black formatting, Flake8 linting, Django system and migration checks, and the full test suite on MySQL 8.4.
-- The suite has over 430 Django tests, plus Node tests for the AI assistant service. Coverage is **99%**, well above the required 85%.
-- A successful main build deploys automatically to AWS.
+The [GitHub README](https://github.com/gcivil-nyu-org/team2-mon-fall26/tree/main#readme) shows a passing `main` build and **99% coverage** on Coveralls, above the **85%** course requirement.
+
+Travis runs Black and Flake8 before the automated tests. The [Travis build history](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) shows three green builds for the final release.
+
+| Stage | Passing build | What Travis checked |
+| --- | --- | --- |
+| Development | [#157](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279382606) | Agent location search, follow-up requests and streamed answers on `develop` |
+| Release review | [#158](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279382631) | [PR #127](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/127) before the merge into `main` |
+| Production | [#159](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds/279382756) | The merged commit [`59d25ab`](https://github.com/gcivil-nyu-org/team2-mon-fall26/commit/59d25abb3eda74f70ddf2efe2c513844def10ee3) on `main` before deployment to AWS |
+
+**All 516 tests passed** in build #159, including 472 Django tests on MySQL 8.4 and 44 Node.js tests for the AI assistant. The Python coverage report in the Travis log showed **98%**. Both coverage figures exceed the course requirement.
 
 ## 3. ZenHub and Sprint Performance
 
-[ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) · [Open Issues](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues?q=is%3Aissue+is%3Aopen) · [Closed Issues](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues?q=is%3Aissue+is%3Aclosed)
+[ZenHub Work Tracker](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) · [Team Velocity](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/velocity) · [Open issues](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues?q=is%3Aissue+is%3Aopen) · [Closed issues](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues?q=is%3Aissue+is%3Aclosed)
 
 ### Velocity
 
-| Sprint | Focus | Forecast | Closed |
-| --- | --- | --- | --- |
-| Week 5 | E01 discovery | 19 points | 16 points (one 3-point acceptance task carried over) |
-| Week 6 | E02 accounts, E03 reviews | 19 points | 19 points |
-| Week 7 | E05 moderation, E06 availability | Not recorded | 11 points, 8 of 8 Stories |
-| Weeks 8–11 | E07 notifications, testing-party fixes, extensions | Not estimated | All 31 User Stories closed |
+We closed **all 31 user stories (US01–US31)** by November 9. The sprint rows in Team Velocity show how the work progressed from hotspot discovery to community features.
 
-**What we learned:** estimates were most accurate when the team estimated during Sprint Planning (Weeks 5–6). Later sprints mixed Stories, bug fixes and extensions that we did not estimate, which makes velocity harder to compare. That is one of our main process lessons.
+| Sprint | Features delivered | Forecast | Estimated points closed | Velocity (closed / total) |
+| --- | --- | ---: | ---: | ---: |
+| [Week 5 · Oct 13–19](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTQ4) | Map, search, filters and hotspot profiles | 19 | 20 | 23 / 23 |
+| [Week 6 · Oct 20–26](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTQ5) | Accounts, reviews and hotspot data management | 19 | 19 | 21 / 21 |
+| [Week 7 · Oct 27–Nov 2](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUw) | Moderation, availability reports, reliability and following | Unrecorded | 11 | 16 / 16 |
+| [Week 8 · Nov 3–9](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/reports/burndown?milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC81MzIyOTUx) | Notifications, forum topics, replies and votes | Unrecorded | Unestimated | 4 / 4 |
+
+- In [Week 5](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-5-Sprint-Retrospective), we closed all 19 planned points, including [acceptance checks](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/43). [US18](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/28) added one point for labeling official and community information.
+- **Team Velocity** counts each unestimated item as one point in this report. That adds three points in Week 5. In [Week 6](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-6-Sprint-Retrospective), the 19 estimated points plus two unestimated admin stories brought the displayed total to 21. The table uses sprint rows only to avoid counting the same work again under milestones.
+
+Later releases included [testing-party fixes and nearby places](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/118), [place-based Wi-Fi search](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/122) and [AI assistant improvements](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/126). We tracked these changes through issues and pull requests without adding estimates after delivery.
+
+### Backlog review
+
+The **Product Backlog** and **Sprint Backlog** are empty. Two GitHub issues remain open.
+
+| Item | Current status | Remaining work |
+| --- | --- | --- |
+| [#5 · E05 Community moderation](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/5) | ZenHub shows 100% of linked stories complete. [Forum moderation](https://github.com/gcivil-nyu-org/team2-mon-fall26/pull/83) also shipped. | Confirm and record the production flow from a user flagging a forum post to an administrator resolving it. |
+| [#84 · Testing and final delivery](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/84) | ZenHub lists this Week 9 checklist as **In Progress**. | Update the checklist with verification of the seven test accounts, production acceptance results and defect retests. |
+
+To make velocity comparable across sprints, we learned to **record the initial forecast** during planning and track work added mid-sprint separately.
 
 ## 4. Original Proposal and Final Implementation
 
