@@ -109,13 +109,13 @@ The original diagram has three parts: **users** (visitors and contributors) use 
 
 ### 4.5 Personas and CRUD
 
-| Persona (PRD) | Delivered | Not delivered, and why |
-| --- | --- | --- |
-| Students | Search near campus or home, reliability before commuting, outage reports, review comments, nearby libraries and cafes | Crowding reports: deprioritized with seating tags. |
-| Remote workers | Reliability scores, follow and outage alerts, nearby cafes | Seating/quiet tags and crowding: see the MLP table. |
-| Job seekers | Reliability scores and recent reports | Operating hours: the official dataset has no hours to show. |
-| Tourists / visitors | Map search by borough or landmark, no login needed, icon- and rating-based interface, Near me | — |
-| Community admins | Moderation of flagged content, data import, editing and retirement | Neighborhood reliability analytics and underserved-area export: see the nice-to-haves table. |
+| Persona (PRD) | Delivered|
+| --- | --- |
+| Students | Search near campus or home, reliability before commuting, outage reports, review comments, nearby libraries and cafes |
+| Remote workers | Reliability scores, follow and outage alerts, nearby cafes |
+| Job seekers | Reliability scores and recent reports |
+| Tourists / visitors | Map search by borough or landmark, no login needed, icon- and rating-based interface, Near me |
+| Community admins | Moderation of flagged content, data import, editing and retirement |
 
 | Role | Create | Read | Update | Delete |
 | --- | --- | --- | --- | --- |
