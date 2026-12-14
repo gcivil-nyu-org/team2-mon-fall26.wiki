@@ -95,6 +95,8 @@ Additional functionality developed throughout the semester includes:
 
 The walkthrough will use multiple browser sessions to demonstrate interactions between visitors, registered users and administrators.
 
+| **Application Link** |  [Link](http://d2v6lryhh5uycr.cloudfront.net/) |
+
 | **Feature** | **Demonstration** |
 |---|---|
 | E01 — Hotspot discovery | Interactive map, location search, filters, hotspot profiles and average ratings |
@@ -106,21 +108,6 @@ The walkthrough will use multiple browser sessions to demonstrate interactions b
 | E07 — Following and notifications | Follow hotspots, receive notifications and manage notification preferences |
 | E08 — Community discussions | Create discussions, respond to posts and interact with other users |
 | Additional features | Dark mode, public profiles, badges and nearby locations |
-
-### 5.1 Application links
-
-| **Page** | **Link** |
-|---|---|
-| Homepage and interactive map | [Production Homepage](http://d2v6lryhh5uycr.cloudfront.net/) |
-| Account registration | [Sign Up](http://d2v6lryhh5uycr.cloudfront.net/accounts/signup/) |
-| Account login | [Login](http://d2v6lryhh5uycr.cloudfront.net/accounts/login/) |
-| Notifications | [Inbox](http://d2v6lryhh5uycr.cloudfront.net/inbox/) |
-| Notification preferences | [Preferences](http://d2v6lryhh5uycr.cloudfront.net/inbox/preferences/) |
-| Administrator dashboard | [Admin Dashboard](http://d2v6lryhh5uycr.cloudfront.net/manage/) |
-| Hotspot management | [Manage Hotspots](http://d2v6lryhh5uycr.cloudfront.net/manage/hotspots/) |
-| CSV import | [Import Hotspots](http://d2v6lryhh5uycr.cloudfront.net/manage/hotspots/import/) |
-| Content moderation | [Moderation Queue](http://d2v6lryhh5uycr.cloudfront.net/manage/moderation/) |
-| Moderation history | [Moderation Log](http://d2v6lryhh5uycr.cloudfront.net/manage/moderation/?tab=log) |
 
 ## 6. Conclusions, takeaways and lessons learned
 
