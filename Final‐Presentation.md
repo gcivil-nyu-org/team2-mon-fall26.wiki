@@ -140,26 +140,28 @@ The original diagram has three parts: **users** (visitors and contributors) use 
 - **Deprioritized:** accessibility/seating tags, crowding reports and the analytics nice-to-haves. Each needed either new agreed definitions or a large volume of real report data, so we put the time into features users could use right away.
 - **Added:** location-based search, nearby places and the AI assistant, which make finding a hotspot easier. All MVP features were delivered before any of these were started.
 
-## 5. Application walkthrough
+## 5. Application Walkthrough
 
+**Scenario:** a student looking for reliable Wi-Fi near Bryant Park discovers a hotspot, contributes feedback, and interacts with another user and an administrator.
 
-**Demo scenario:** A student looking for a reliable public Wi-Fi hotspot discovers a location, contributes feedback and interacts with other members of the Connect NYC community.
+We use three browser windows side by side: **Visitor** (private window, not signed in), **Student** (contributor account), and **Admin** (administrator account). A second contributor account replies and flags.
 
-The walkthrough will use multiple browser sessions to demonstrate interactions between visitors, registered users and administrators.
-
-| **Application Link** |  [ConnectNYC](http://d2v6lryhh5uycr.cloudfront.net/) |
-
-| **Feature** | **Demonstration** |
-|---|---|
-| E01 — Hotspot discovery | Interactive map, location search, filters, hotspot profiles and average ratings |
-| E02 — Account access | Registration, login, logout and contribution permissions |
-| E03 — Ratings and reviews | Create, edit and delete reviews, upvote reviews and reply to other users |
-| E04 — Official data management | Official source labels, hotspot management and CSV imports |
-| E05 — Content moderation | Flag content, review flagged content and demonstrate administrator actions |
-| E06 — Availability reporting | Report hotspot availability and view community-reported status |
-| E07 — Following and notifications | Follow hotspots, receive notifications and manage notification preferences |
-| E08 — Community discussions | Create discussions, respond to posts and interact with other users |
-| Additional features | Dark mode, public profiles, badges and nearby locations |
+| # | Window | Feature | Demonstration |
+| --- | --- | --- | --- |
+| 1 | Visitor | E01 Discovery | Map and clustering, search "Bryant Park", filters, a hotspot profile with official labels and average rating. Browsing needs no account. |
+| 2 | Visitor | Search near a place, Near me | Search near a landmark; then Near me sorts hotspots nearest first. |
+| 3 | Visitor | Explore nearby | Show cafes and libraries around the hotspot, change the radius, open directions. |
+| 4 | Visitor | AI assistant | Ask: "quiet hotspot near Bryant Park with a bookstore nearby"; show the live search, cards and map. |
+| 5 | Student | E02 Accounts | Sign up or log in; a visitor trying to contribute is sent to log in and returned. |
+| 6 | Student | E03 Reviews | Rate and review the hotspot, edit it, and show the average update. |
+| 7 | Student | E06 Availability | Report Working; show the reliability score and latest report. |
+| 8 | Student | E07 Following | Follow the hotspot. |
+| 9 | Second user | Replies and votes | Vote the student's review helpful and reply to it. |
+| 10 | Student | Notifications, profile | The Inbox shows the reply; open the student's public profile and badges; show Settings and dark mode. |
+| 11 | Student | E08 Discussions | Ask a question in the forum linked to the hotspot; the second user answers. |
+| 12 | Second user | E05 Flagging | Flag an inappropriate reply. |
+| 13 | Admin | E05 Moderation | Moderation queue: review the flag, remove the content with a reason, show the moderation log. |
+| 14 | Admin | E04 Official data | Hotspot management list, edit a record, and the CSV import page. 
 
 ## 6. Conclusions, takeaways and lessons learned
 
