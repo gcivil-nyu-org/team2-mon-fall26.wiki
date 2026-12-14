@@ -9,7 +9,7 @@ Travis builds | Travis CI Build History
 # Final Sprint Demo
 
 **Connect NYC · Team 2 · Final Project Demo (December 14, 2026)**
-[[ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)
+[[ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)]
 [[High Level Analysis](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis)
 [[High Level Design](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design)
 [[Production Application](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)
