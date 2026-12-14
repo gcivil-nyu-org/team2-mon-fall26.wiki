@@ -48,50 +48,80 @@
 
 **What we learned:** estimates were most accurate when the team estimated during Sprint Planning (Weeks 5–6). Later sprints mixed Stories, bug fixes and extensions that we did not estimate, which makes velocity harder to compare. That is one of our main process lessons.
 
-## 4. Original proposal and final implementation
+## 4. Original Proposal and Final Implementation
 
-[High Level Analysis](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis) · [High Level Design](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design) · [Project Status](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Project-Status)
+[Original Project Definition Document](https://docs.google.com/document/d/1Bpvyomq1KfOqbgKwaN3tcIswioq2IG5DRxG9ulynEm0/edit?usp=sharing) · [High Level Analysis](High-Level-Analysis) · [Project Status](Project-Status)
 
 ### 4.1 Original system context diagram
 
-[Original High-Level Context Diagram](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis#high-level-context-diagram)
+[Original High-Level Context Diagram](High-Level-Analysis#high-level-context-diagram)
 
-- Review the original project vision and system context diagram.
-- Compare the proposed system with the final application.
-- Discuss changes to system components, user interactions and external dependencies.
+The original diagram had three parts: **users** (visitors and contributors) use the product, **administrators** manage data and community content, and **NYC Open Data** supplies official hotspot records. E01–E05 and E08 were MVP, E06 was a planned MLP enhancement, and E07 (following and notifications) was not in the diagram at all.
 
-### 4.2 Proposed features and delivered features
+| | Original diagram | Delivered system |
+| --- | --- | --- |
+| Users and roles | Visitors, contributors, administrators | Same three roles, plus public user profiles. |
+| Official data | NYC Open Data hotspot records | Same, imported and maintained by administrators. |
+| Community features | Ratings, reviews, discussions, moderation | All delivered, plus review replies, votes and automated moderation. |
+| E06 availability | Planned enhancement | Delivered: Working/Unavailable reports and reliability score. |
+| E07 following and notifications | Not in the diagram | Delivered: follow hotspots, Inbox, outage alerts and notification settings. |
+| New external data | — | OpenStreetMap nearby-places snapshot and NYC street data, both stored in our own database. |
+| New external services | — | Place lookup (OpenStreetMap Nominatim), the user's browser location (Near me), and the DeepSeek AI model (AI assistant). |
+| Deployment | — | AWS, with automatic deployment from Travis and HTTPS through CloudFront. |
 
-| **Epic** | **Feature** | **Original Priority** | **Status** |
-|---|---|---|---|
-| [E01](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/1) | Discover and browse hotspots | MVP | Implemented |
-| [E02](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/2) | Account registration and access | MVP | Implemented |
-| [E03](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/3) | Rate and review hotspots | MVP | Implemented |
-| [E04](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/4) | Official hotspot data management | MVP | Implemented |
-| [E05](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/5) | Community content moderation | MVP | Implemented |
-| [E06](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/6) | Hotspot availability reporting | MLP | Implemented |
-| [E07](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/7) | Following and notifications | MLP | Implemented |
-| E08 | Community discussions | MVP | Implemented |
+### 4.2 Proposed and delivered features
 
-[Original Epics and User Stories](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis#epics) · [Final Implemented Features](https://github.com/gcivil-nyu-org/team2-mon-fall26#implemented-demo)
+**MVP: all 8 delivered.**
 
-### 4.3 Additional features
+| PRD feature | Status |
+| --- | --- |
+| Interactive map of official hotspots | ✅ All 3,319 official hotspots, with clustering |
+| Search and filter by borough, neighborhood, provider | ✅ Plus access type, place and address search |
+| Hotspot profile with official info | ✅ |
+| User accounts | ✅ Plus contributor/administrator roles and login cooldown |
+| Official vs. community source labels | ✅ |
+| Rate hotspots | ✅ |
+| Leave reviews | ✅ |
+| Average rating and reviews on profiles | ✅ |
 
-Additional functionality developed throughout the semester includes:
+**MLP: 6 of 7 delivered.**
 
-- Dark mode.
-- Public user profiles and badges.
-- Nearby points of interest.
-- User geolocation.
-- Review replies.
-- Notification preferences.
+| PRD feature | Status | Notes |
+| --- | --- | --- |
+| Report Working / Unavailable | ✅ | |
+| Reliability score | ✅ Design changed | Based on recent availability reports rather than star ratings, so a pleasant location with broken Wi-Fi isn't scored as reliable. |
+| Sort by rating or reliability | ✅ | Plus lowest rating and nearest. |
+| Helpful votes on reviews | ✅ | Plus not-helpful votes and replies. |
+| Recent activity indicators | ✅ | Latest report date and dated reviews. |
+| Follow hotspots and notifications | ✅ | Moved from "later" to delivered. |
+| Accessibility and seating tags | ❌ Deprioritized | See the remaining backlog. |
 
-### 4.4 Changes in project scope
+**Nice-to-haves: 1 of 4 delivered.**
 
-- Compare the original MVP, MLP and nice-to-have features with the delivered application.
-- Discuss additional features introduced throughout the semester and their value to users.
-- Review any incomplete or deprioritized user stories in ZenHub.
-- Explain the reasoning behind changes in scope and sprint priorities.
+| PRD feature | Status |
+| --- | --- |
+| AI assistant for natural-language search | ✅ Delivered |
+| Neighborhood analytics | ❌ Not built |
+| Read-only MCP server | ❌ Replaced by the AI assistant's read-only tools |
+| Availability visualization by neighborhood | ❌ Not built |
+
+### 4.3 Added beyond the original proposal
+
+| Feature | Why we added it |
+| --- | --- |
+| AI assistant | Lets users ask for a hotspot the way they would ask a person, e.g. "quiet hotspot near Bryant Park with a bookstore nearby". |
+| Search near a place and Near me | Users think in landmarks and their own location, not boroughs. |
+| Explore nearby places | Helps users choose where to sit and work around a hotspot. |
+| Review replies and not-helpful votes | Testers wanted to respond to each other, not only post separate reviews. |
+| Automated moderation | Keeps spam and personal information off the site before a moderator sees it. |
+| Public profiles and badges | Builds trust in who is contributing. |
+| Settings and dark mode | Users control their notifications and display. |
+
+### 4.4 Changes in scope
+
+- **Moved up:** following and notifications (E07) were added after the core features were stable, because returning users needed a reason to come back.
+- **Deprioritized:** accessibility and seating tags, and the analytics nice-to-haves, in favor of features that testers and users asked for.
+- **Design changes we made deliberately:** the reliability score uses availability reports, and review replies were added after the original analysis separated reviews from discussions. Both followed testing-party feedback.
 
 ## 5. Application walkthrough
 
