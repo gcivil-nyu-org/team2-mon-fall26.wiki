@@ -1,18 +1,9 @@
-<h1><span>Final Sprint Demo</span></h1><p><strong><span>Connect NYC · Team 2 · Final Project Demo (December 14, 2026)</span></strong></p><p><a href="https://github.com/gcivil-nyu-org/team2-mon-fall26"><span>GitHub Repository</span></a><span> · </span><a href="https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board"><span>ZenHub Board</span></a><span> · </span><a href="https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis"><span>High Level Analysis</span></a><span> · </span><a href="https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design"><span>High Level Design</span></a><span> · </span><a href="https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/"><span>Production Application</span></a></p><h2><span>1. Project overview</span></h2><p><strong><span>Connect NYC</span></strong><span> is a community-driven web application that helps New York City residents, students, remote workers and visitors discover reliable public Wi-Fi hotspots.</span></p><p><span>The application combines official NYC hotspot data with community-generated reviews, ratings, availability reports and discussions to help users make informed decisions about where to access public Wi-Fi.</span></p><p><strong><span>Target user base:</span></strong><span> NYC residents, students, tourists, remote workers and individuals who rely on public internet access.</span></p><h2><span>2. Continuous integration and test coverage</span></h2>
-Item | Link
--- | --
-CI and coverage badges | GitHub Repository
-Test coverage | Coveralls
-Develop branch coverage | Coveralls — Develop
-Travis builds | Travis CI Build History
 
 # Final Sprint Demo
 
 **Connect NYC · Team 2 · Final Project Demo (December 14, 2026)**
-[[ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)]
-[[High Level Analysis](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis)]
-[[High Level Design](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design)]
-[[Production Application](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)]
+
+[GitHub Repository](https://github.com/gcivil-nyu-org/team2-mon-fall26) · [ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) · [High Level Analysis](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis) · [High Level Design](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design) · [Production Application](http://d2v6lryhh5uycr.cloudfront.net)
 
 ## 1. Project overview
 
@@ -24,42 +15,26 @@ The application combines official NYC hotspot data with community-generated revi
 
 ## 2. Continuous integration and test coverage
 
-<table>
-  <thead>
-    <tr>
-      <th>Item</th>
-      <th>Link</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CI and coverage badges</td>
-      <td><a href="https://github.com/gcivil-nyu-org/team2-mon-fall26">GitHub Repository</a></td>
-    </tr>
-    <tr>
-      <td>Test coverage</td>
-      <td><a href="https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26">Coveralls</a></td>
-    </tr>
-    <tr>
-      <td>Develop branch coverage</td>
-      <td><a href="https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop">Coveralls — Develop</a></td>
-    </tr>
-    <tr>
-      <td>Travis builds</td>
-      <td><a href="https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds">Travis CI Build History</a></td>
-    </tr>
-  </tbody>
-</table>
+| **Item** | **Link** |
+|---|---|
+| CI and coverage badges | [GitHub Repository](https://github.com/gcivil-nyu-org/team2-mon-fall26) |
+| Test coverage | [Coveralls](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26) |
+| Develop branch coverage | [Coveralls — Develop](https://coveralls.io/github/gcivil-nyu-org/team2-mon-fall26?branch=develop) |
+| Travis builds | [Travis CI Build History](https://app.travis-ci.com/github/gcivil-nyu-org/team2-mon-fall26/builds) |
 
 **Coverage requirement:** Above 85%.
 
-**Reported coverage:** 99% (verify before presenting).
+**Reported coverage:** 99%.
 
 **CI pipeline:** Automated testing, linting, formatting checks and coverage reporting.
 
+- Show CI and coverage badges on the repository.
+- Show test coverage exceeding the required 85%.
+- Show passing Travis builds.
+
 ## 3. ZenHub and sprint performance
 
-[[ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board)](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) · [[Open Issues](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues?q=is%3Aissue+is%3Aopen)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues?q=is%3Aissue+is%3Aopen) · [[Closed Issues](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues?q=is%3Aissue+is%3Aclosed)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues?q=is%3Aissue+is%3Aclosed)
+[ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) · [Open Issues](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues?q=is%3Aissue+is%3Aopen) · [Closed Issues](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues?q=is%3Aissue+is%3Aclosed)
 
 - Review team velocity across the semester.
 - Compare sprint forecasts with completed story points.
@@ -69,11 +44,11 @@ The application combines official NYC hotspot data with community-generated revi
 
 ## 4. Original proposal and final implementation
 
-[[High Level Analysis](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis) · [[High Level Design](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design) · [[Project Status](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Project-Status)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Project-Status)
+[High Level Analysis](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis) · [High Level Design](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Design) · [Project Status](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Project-Status)
 
 ### 4.1 Original system context diagram
 
-[[Original High-Level Context Diagram](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis#high-level-context-diagram)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis#high-level-context-diagram)
+[Original High-Level Context Diagram](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis#high-level-context-diagram)
 
 - Review the original project vision and system context diagram.
 - Compare the proposed system with the final application.
@@ -83,16 +58,16 @@ The application combines official NYC hotspot data with community-generated revi
 
 | **Epic** | **Feature** | **Original Priority** | **Status** |
 |---|---|---|---|
-| [[E01](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/1)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/1) | Discover and browse hotspots | MVP | Implemented |
-| [[E02](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/2)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/2) | Account registration and access | MVP | Implemented |
-| [[E03](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/3)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/3) | Rate and review hotspots | MVP | Implemented |
-| [[E04](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/4)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/4) | Official hotspot data management | MVP | Implemented |
-| [[E05](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/5)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/5) | Community content moderation | MVP | Implemented |
-| [[E06](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/6)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/6) | Hotspot availability reporting | MLP | Implemented |
-| [[E07](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/7)](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/7) | Following and notifications | MLP | Implemented |
+| [E01](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/1) | Discover and browse hotspots | MVP | Implemented |
+| [E02](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/2) | Account registration and access | MVP | Implemented |
+| [E03](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/3) | Rate and review hotspots | MVP | Implemented |
+| [E04](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/4) | Official hotspot data management | MVP | Implemented |
+| [E05](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/5) | Community content moderation | MVP | Implemented |
+| [E06](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/6) | Hotspot availability reporting | MLP | Implemented |
+| [E07](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues/7) | Following and notifications | MLP | Implemented |
 | E08 | Community discussions | MVP | Implemented |
 
-[[Original Epics and User Stories](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis#epics)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis#epics) · [[Final Implemented Features](https://github.com/gcivil-nyu-org/team2-mon-fall26#implemented-demo)](https://github.com/gcivil-nyu-org/team2-mon-fall26#implemented-demo)
+[Original Epics and User Stories](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/High-Level-Analysis#epics) · [Final Implemented Features](https://github.com/gcivil-nyu-org/team2-mon-fall26#implemented-demo)
 
 ### 4.3 Additional features
 
@@ -114,7 +89,7 @@ Additional functionality developed throughout the semester includes:
 
 ## 5. Application walkthrough
 
-**Deployment:** [[Connect NYC — Production Environment] (http://d2v6lryhh5uycr.cloudfront.net)
+**Deployment:** [Connect NYC — Production Environment](http://d2v6lryhh5uycr.cloudfront.net)
 
 **Demo scenario:** A student looking for a reliable public Wi-Fi hotspot discovers a location, contributes feedback and interacts with other members of the Connect NYC community.
 
@@ -136,20 +111,20 @@ The walkthrough will use multiple browser sessions to demonstrate interactions b
 
 | **Page** | **Link** |
 |---|---|
-| Homepage and interactive map | [[Production Homepage](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/) |
-| Account registration | [[Sign Up](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/accounts/signup/)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/accounts/signup/) |
-| Account login | [[Login](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/accounts/login/)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/accounts/login/) |
-| Notifications | [[Inbox](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/inbox/)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/inbox/) |
-| Notification preferences | [[Preferences](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/inbox/preferences/)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/inbox/preferences/) |
-| Administrator dashboard | [[Admin Dashboard](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/manage/)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/manage/) |
-| Hotspot management | [[Manage Hotspots](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/manage/hotspots/)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/manage/hotspots/) |
-| CSV import | [[Import Hotspots](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/manage/hotspots/import/)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/manage/hotspots/import/) |
-| Content moderation | [[Moderation Queue](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/manage/moderation/)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/manage/moderation/) |
-| Moderation history | [[Moderation Log](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/manage/moderation/?tab=log)](https://connectnyc-production.eba-is8zkwpz.us-east-2.elasticbeanstalk.com/manage/moderation/?tab=log) |
+| Homepage and interactive map | [Production Homepage](http://d2v6lryhh5uycr.cloudfront.net/) |
+| Account registration | [Sign Up](http://d2v6lryhh5uycr.cloudfront.net/accounts/signup/) |
+| Account login | [Login](http://d2v6lryhh5uycr.cloudfront.net/accounts/login/) |
+| Notifications | [Inbox](http://d2v6lryhh5uycr.cloudfront.net/inbox/) |
+| Notification preferences | [Preferences](http://d2v6lryhh5uycr.cloudfront.net/inbox/preferences/) |
+| Administrator dashboard | [Admin Dashboard](http://d2v6lryhh5uycr.cloudfront.net/manage/) |
+| Hotspot management | [Manage Hotspots](http://d2v6lryhh5uycr.cloudfront.net/manage/hotspots/) |
+| CSV import | [Import Hotspots](http://d2v6lryhh5uycr.cloudfront.net/manage/hotspots/import/) |
+| Content moderation | [Moderation Queue](http://d2v6lryhh5uycr.cloudfront.net/manage/moderation/) |
+| Moderation history | [Moderation Log](http://d2v6lryhh5uycr.cloudfront.net/manage/moderation/?tab=log) |
 
 ## 6. Conclusions, takeaways and lessons learned
 
-[[Sprint Retrospectives](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Sprint-Retrospectives)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Sprint-Retrospectives) · [[Testing Party Review](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-10-Testing-Party-Review)](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-10-Testing-Party-Review)
+[Sprint Retrospectives](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Sprint-Retrospectives) · [Testing Party Review](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week-10-Testing-Party-Review)
 
 | **Topic** | **Lesson Learned** |
 |---|---|
