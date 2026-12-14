@@ -96,7 +96,7 @@ The original diagram has three parts: **users** (visitors and contributors) use 
 | Helpful/upvote for reviews | ✅ | Plus not-helpful votes and replies. |
 | Recent activity indicators | ✅ | Latest report date and dated reviews on each profile. |
 | Follow hotspots and receive notifications | ✅ | Follow, Inbox, outage alerts and per-category notification settings. |
-| Accessibility and seating tags | ❌ Not built | Deprioritized for notifications and forum moderation, which more user journeys depended on. Structured tags also need agreed definitions and moderation; for now, users describe seating and accessibility in reviews and discussions. |
+| Accessibility and seating tags | ❌ Not built | Deprioritized for notifications and forum moderation, which more user journeys depended on. Other data sets are required to obtain information about seating and accessibility. For now, users describe seating and accessibility in reviews and discussions. |
 
 ### 4.4 Nice-to-haves — 1 of 4 delivered
 
