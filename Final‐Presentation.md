@@ -33,15 +33,20 @@
 - The suite has over 430 Django tests, plus Node tests for the AI assistant service. Coverage is **99%**, well above the required 85%.
 - A successful main build deploys automatically to AWS.
 
-## 3. ZenHub and sprint performance
+## 3. ZenHub and Sprint Performance
 
 [ZenHub Board](https://app.zenhub.com/workspaces/team2-mon-fall26-6abac04191c8f10036678597/board) · [Open Issues](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues?q=is%3Aissue+is%3Aopen) · [Closed Issues](https://github.com/gcivil-nyu-org/team2-mon-fall26/issues?q=is%3Aissue+is%3Aclosed)
 
-- Review team velocity across the semester.
-- Compare sprint forecasts with completed story points.
-- Review completed epics and user stories.
-- Review remaining backlog items and explain why they were not completed.
-- Discuss changes in priorities throughout the semester.
+### Velocity
+
+| Sprint | Focus | Forecast | Closed |
+| --- | --- | --- | --- |
+| Week 5 | E01 discovery | 19 points | 16 points (one 3-point acceptance task carried over) |
+| Week 6 | E02 accounts, E03 reviews | 19 points | 19 points |
+| Week 7 | E05 moderation, E06 availability | Not recorded | 11 points, 8 of 8 Stories |
+| Weeks 8–11 | E07 notifications, testing-party fixes, extensions | Not estimated | All 31 User Stories closed |
+
+**What we learned:** estimates were most accurate when the team estimated during Sprint Planning (Weeks 5–6). Later sprints mixed Stories, bug fixes and extensions that we did not estimate, which makes velocity harder to compare. That is one of our main process lessons.
 
 ## 4. Original proposal and final implementation
 
