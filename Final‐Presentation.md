@@ -1,5 +1,5 @@
 
-# Final Sprint Demo
+# Final Presentation
 
 **Connect NYC · Team 2 · Final Project Demo (December 14, 2026)**
 
