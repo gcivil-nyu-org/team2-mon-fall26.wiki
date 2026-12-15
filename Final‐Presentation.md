@@ -190,7 +190,11 @@ We use three browser windows side by side: **Visitor** (private window, not sign
 ## 6. Conclusions, takeaways and lessons learned
 
 
-**Final conclusion and takeaways:** Throughout the semester, we learned that software engineering involves much more than implementing individual features. A lot of our time was spent collaborating with the team, coordinating work across features that intertwined with one another, and approving pull requests. Delivering a complete application requires planning, communication, testing, integration, deployment and continuously adapting to changing requirements. 
+**Final conclusion and takeaways:** 
+
+Connect NYC helps people decide which public Wi-Fi hotspot is worth the trip. We're really proud of our final product and find our application to be quite useful to visitors and people who are unfamiliar with the city. While there is always room for improvement and additional features, we believe we successfully accomplished what we initially set out to do and delivered a functional, intuitive, and useful application that we are all proud of.
+
+Throughout the semester, we learned that software engineering involves much more than implementing individual features. A lot of our time was spent collaborating with the team, coordinating work across features that intertwined with one another, and approving pull requests. Delivering a complete application requires planning, communication, testing, integration, deployment and continuously adapting to changing requirements. 
    One major lesson we learned was to always collaborate early. The breakout rooms after each class were incredibly helpful in scoping out our work for the week and learning how to split up work so each feature could be completed succesfully on time. Another important lesson or takeaway was also learning to prioritize functionality. I think we had to find the right balance of adding additional, unnecessary features that with delivering a stable and reliable application.
 
 
