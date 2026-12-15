@@ -10,6 +10,6 @@ The team records each sprint's outcome, what went well, difficulties and actions
 | Week 7 — October 27–November 2, 2026 | Moderation, availability, following and discussions | [Week 7 Retrospective](Week-7-Sprint-Retrospective) |
 | Week 8 — November 3–9, 2026 | Followed-hotspot notifications, concurrency fixes and release validation | [Week 8 Retrospective](Week-8-Sprint-Retrospective) |
 | Week 9 — November 10–16, 2026 | Testing preparation, full-dataset map usability and shared forum moderation | [Week 9 Retrospective](Week-9-Sprint-Retrospective) |
-| Week 11 | Final Presentation preparations | [Week‐11‐Sprint‐Retrospective](Week-11-Sprint-Retrospective) |
+| Week 11 | Final Presentation preparations | [Week‐11‐Sprint‐Retrospective](https://github.com/gcivil-nyu-org/team2-mon-fall26/wiki/Week%E2%80%9011%E2%80%90Sprint%E2%80%90Retrospective) |
 
 [Weekly Project Log](Home)
